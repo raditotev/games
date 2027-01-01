@@ -11,18 +11,13 @@ jobs = {}
 for d, g in lines.items():
     for h, text in g[lang]: jobs.setdefault((h, text), []).append(root / d / 'voice' / f'{h}.mp3')
 
-# + goes before the stressed vowel, where the model's own guess is wrong
-STRESS = [(r'\bнамери буквата', 'намер+и буквата'), (r'\bнамери пътя', 'нам+ери пътя'), (r'\bсложи\b', 'слож+и'), (r'\bчаса\b', 'час+а'), (r'\bкрава\b', 'кр+ава'), (r'\bоко\b', '+око'),
-          (r'\bпоправи\b', 'поправ+и'), (r'\bдобави\b', 'добав+и'), (r'\bсвири\b', 'свир+и'), (r'да се повтори\b', 'да се повт+ори')]
 # letter names, so Kokoro reads the letter and not a word that sounds like it
 NAMES = dict(zip('ay,bee,see,dee,ee,eff,gee,aitch,eye,jay,kay,ell,em,en,oh,pee,cue,are,ess,tee,you,vee,double you,ex,why,zed'.split(','), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'))
 # very short words that came out unclear: what to say instead, and how fast. These are recorded again on every run.
-CLEARER = {'гъба': ('Гъба!', .95), 'гъба!': ('Гъба!', .95), 'дъга!': ('Дъга.', .95), 'лале': ('Лале!', .8), 'коза!': ('Коза!', .8), 'пица!': ('Пица.', .95), 'око!': ('+Око.', .95),
+CLEARER = {'гъба': ('Гъба!', .95), 'гъба!': ('Гъба!', .95), 'дъга!': ('Дъга.', .95), 'лале': ('Лале!', .8), 'коза!': ('Коза!', .8), 'пица!': ('Пица.', .95), 'око!': ('Око.', .95),
            'eight': ('Eight.', .95), 'eff': ('F!', .95), 'eye': ('I.', .95), 'fox!': ("It's a fox!", .92), 'fish!': ("It's a fish!", .92), 'cake!': ("It's a cake!", .92)}
 def fix(t):
-    if lang == 'bg':
-        for a, b in STRESS: t = re.sub(a, lambda m: b[0].upper() + b[1:] if m[0][0].isupper() and b[0] != '+' else b, t, flags=re.I)
-        return t
+    if lang == 'bg': return t # the model places the stress itself
     m = re.fullmatch(r'(Find the letter |That is |We need |)(.+?)(\.?)', t)
     if m and m[2] in NAMES: return m[1] + ('zed' if m[2] == 'zed' else NAMES[m[2]]) + '.'
     return t

@@ -18,7 +18,7 @@
     'bloop-paths'() { nums(1, 5); for (const d in DIR) add(T(DIR[d][3], DIR[d][4])); },
     'letter-reef'() {
       for (const w in WORDS[K.lang]) add(T('Това е ', 'This is: ') + w + '.', w + '!');
-      for (const c of ABC[K.lang]) { const s = sound(c); add(s, T(`Намери буквата ${s}.`, `Find the letter ${s}.`), T(`Това е ${s}.`, `That is ${s}.`), T(`Търсим ${s}.`, `We need ${s}.`)); }
+      for (const c of ABC[K.lang]) { const s = sound(c); add(s, T(`Намерѝ буквата ${s}.`, `Find the letter ${s}.`), T(`Това е ${s}.`, `That is ${s}.`), T(`Търсим ${s}.`, `We need ${s}.`)); }
     },
     'bridge-builders'() {
       nums(1, 20);

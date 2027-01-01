@@ -22,5 +22,6 @@ $('nav').addEventListener('click', async ev => {
   ev.preventDefault(); if ($('.going')) return;
   a.classList.add('going'); K.sfx.tap(); await Promise.race([K.say(a.querySelector('b').textContent), wait(1600)]); location.href = a.href;
 });
+if (window.caches) caches.delete('bloop-island').catch(() => {}); // old stored copy of Bloop Island that hid its fixes; the new one is 'bloop-island-2'
 addEventListener('pageshow', paint);
 paint();

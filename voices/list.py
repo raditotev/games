@@ -10,7 +10,7 @@ threading.Thread(target=srv.serve_forever, daemon=True).start()
 out = {}
 with sync_playwright() as pw:
     page = pw.chromium.launch(channel='chrome').new_page()
-    for g in ['games', 'bloop-shop', 'bloop-paths', 'letter-reef', 'bridge-builders', 'bloop-garden', 'echo-cave', 'clock-town']:
+    for g in ['games', 'bloop-shop', 'bloop-paths', 'letter-reef', 'bridge-builders', 'bloop-garden', 'echo-cave', 'clock-town', 'bloop-bakery']:
         d = 'portal' if g == 'games' else g
         page.goto(f'http://127.0.0.1:{srv.server_port}/{d}/')
         src = (root / d / ('portal.js' if g == 'games' else 'game.js')).read_text()

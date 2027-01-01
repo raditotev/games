@@ -35,6 +35,25 @@
       for (const p of PLACES) { add(T(...p.yes)); for (const h of seq(p.from, p.to)) for (const m of seq(0, 11)) add(T(...p.ask).replace('{t}', words(h * 60 + m * 5))); }
       add(T('Нагласи часовника.', 'Set the clock.'));
     },
+    'bloop-bakery'() {
+      const both = m => add(m, m + ',', T('и ', 'and ') + m + '.');
+      for (const e in FOOD) {
+        const g = FOOD[e];
+        for (const n of seq(1, 4)) both(many(g, n));
+        for (const n of seq(1, 6)) { const m = T(n === 1 ? 'Трябва ни ' : 'Трябват ни ', 'We need ') + many(g, n); add(m + '.', m + ','); }
+        for (const n of seq(1, 12)) add(K.num(n, g[1]), T(`а в купата ${n === 1 ? 'е' : 'са'} ${K.num(n, g[1])}.`, `but the bowl has ${K.num(n)}.`));
+        add(T(`Тази рецепта е без ${g[5]}.`, `This recipe has no ${g[6]}.`));
+      }
+      for (const e in TOPS) {
+        const g = TOPS[e];
+        for (const n of seq(1, 12)) { const m = many(g, n); add(K.num(n, g[1]), T(`а на тортата ${n === 1 ? 'е' : 'са'} ${K.num(n, g[1])}.`, `but the cake has ${K.num(n)}.`)); if (n > 1) add(m, T('и ', 'and ') + m + '.', T('Искам ', 'I want ') + m + '.', T('Искам ', 'I want ') + m + ',', T('На тортата има ', 'The cake has ') + m + '.'); if (n < 5) add(each(e, n)); }
+        add(T(`Не искам ${g[0]}.`, `I don't want any ${g[3]}.`));
+      }
+      CREAM.forEach((_, c) => { const m = decorate(c); add(cream(c), m, m + ',', T(`Искам ${cream(c)}.`, `I want ${cream(c)}.`)); });
+      for (const n of [2, 3, 4, 6]) add(T(`Тортата е за ${friends(n)}.`, `The cake is for ${friends(n)}.`), T(`Тук има ${K.num(n)} парчета,`, `This one has ${K.num(n)} pieces,`), T(`а приятелите са ${PEOPLE[n]}.`, `but there are ${friends(n)}.`), part(n));
+      for (const s of [1, 2, 5]) for (const n of seq(1, 5)) add(K.num(n * s));
+      add(T('Сложи в купата', 'Put in the bowl'), T('Рецептата за малка торта е:', 'The recipe for a small cake is:'));
+    },
     games() { add(T('Игрите на Блуп', 'Bloop Games'), ...GAMES.map(g => T(g[1], g[2]))); }
   };
   return (game, source) => {

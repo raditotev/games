@@ -10,10 +10,10 @@
         for (const n of seq(1, 20)) add(T(`а в кошницата ${n === 1 ? 'е' : 'са'} ${K.num(n, GOODS[e][2])}.`, `but the basket has ${K.num(n)}.`), K.num(n, GOODS[e][2]));
         add(T(`Не искам ${GOODS[e][0]}. Върни ги на рафта.`, `I don't want any ${GOODS[e][4]}. Put them back.`));
       }
-      for (const n of seq(1, 5)) add(T(`Струва ${euro(n)}. Сложи монетите.`, `That is ${euro(n)}. Put in the coins.`));
+      for (const n of seq(1, 5)) add(T(`Струва ${euro(n)}. Сложѝ монетите.`, `That is ${euro(n)}. Put in the coins.`));
       for (const n of seq(1, 30)) { const E = euro(n).replace(/^./, c => c.toUpperCase()); add(T(`Трябват още ${euro(n)}.`, `You need ${euro(n)} more.`), T(`Върни ${euro(n)}.`, `Take back ${euro(n)}.`)); if (n <= 20) add(E + T('. Точно! Благодаря!', '. Just right! Thank you!')); }
       nums(1, 30);
-      add(T('Колко струва всичко? Сметни и сложи парите.', 'How much is it all together? Add it up and put in the money.'), T('Не стигат. Сложи още.', 'Not enough yet. Add some more.'), T('Това е повече. Върни малко.', 'That is too much. Take some back.'), T('Обслужи десет клиенти!', 'You served ten customers!'));
+      add(T('Колко струва всичко? Сметни и сложѝ парите.', 'How much is it all together? Add it up and put in the money.'), T('Не стигат. Сложѝ още.', 'Not enough yet. Add some more.'), T('Това е повече. Върни малко.', 'That is too much. Take some back.'), T('Обслужи десет клиенти!', 'You served ten customers!'));
     },
     'bloop-paths'() { nums(1, 5); for (const d in DIR) add(T(DIR[d][3], DIR[d][4])); },
     'letter-reef'() {
@@ -23,10 +23,10 @@
     'bridge-builders'() {
       nums(1, 20);
       for (const n of seq(1, 20)) add(T(`Дупката е ${blocks(n)}.`, `The gap is ${blocks(n)} long.`), T(`Остава място за още ${blocks(n)}.`, `There is room for ${blocks(n)} more.`), T(`Остава място за ${blocks(n)}.`, `There is room for ${blocks(n)}.`), K.num(n) + T(' плюс', ' plus'), T('е ', 'makes ') + K.num(n) + '!');
-      add(T('Сложи парчета, които я запълват точно.', 'Add pieces that fill it exactly.'), T('Твърде дълго!', 'Too long!'));
+      add(T('Сложѝ парчета, които я запълват точно.', 'Add pieces that fill it exactly.'), T('Твърде дълго!', 'Too long!'));
     },
     'bloop-garden'() {
-      for (const p in PLANTS) { const n = called(p); add(n, T(`Порасна ${n}! Сложи растението в кошницата.`, `The ${n} is fully grown! Put it in the basket.`), T(`Браво! Ти отгледа ${n}!`, `Well done! You grew a ${n}!`)); }
+      for (const p in PLANTS) { const n = called(p); add(n, T(`Порасна ${n}! Сложѝ растението в кошницата.`, `The ${n} is fully grown! Put it in the basket.`), T(`Браво! Ти отгледа ${n}!`, `Well done! You grew a ${n}!`)); }
       for (const n of seq(1, 3)) add(K.num(n, 'f') + T(n === 1 ? ' капка' : ' капки', n === 1 ? ' drop' : ' drops'), K.num(n, 'n') + T(n === 1 ? ' слънце' : ' слънца', n === 1 ? ' sun' : ' suns'));
     },
     'echo-cave'() {},
@@ -36,23 +36,28 @@
       add(T('Нагласи часовника.', 'Set the clock.'));
     },
     'bloop-bakery'() {
-      const both = m => add(m, m + ',', T('и ', 'and ') + m + '.');
       for (const e in FOOD) {
         const g = FOOD[e];
-        for (const n of seq(1, 4)) both(many(g, n));
+        for (const n of seq(1, 4)) { const m = many(g, n); add(m, m + ',', T('и ', 'and ') + m + '.'); }
         for (const n of seq(1, 6)) { const m = T(n === 1 ? 'Трябва ни ' : 'Трябват ни ', 'We need ') + many(g, n); add(m + '.', m + ','); }
         for (const n of seq(1, 12)) add(K.num(n, g[1]), T(`а в купата ${n === 1 ? 'е' : 'са'} ${K.num(n, g[1])}.`, `but the bowl has ${K.num(n)}.`));
         add(T(`Тази рецепта е без ${g[5]}.`, `This recipe has no ${g[6]}.`));
       }
       for (const e in TOPS) {
         const g = TOPS[e];
-        for (const n of seq(1, 12)) { const m = many(g, n); add(K.num(n, g[1]), T(`а на тортата ${n === 1 ? 'е' : 'са'} ${K.num(n, g[1])}.`, `but the cake has ${K.num(n)}.`)); if (n > 1) add(m, T('и ', 'and ') + m + '.', T('Искам ', 'I want ') + m + '.', T('Искам ', 'I want ') + m + ',', T('На тортата има ', 'The cake has ') + m + '.'); if (n < 5) add(each(e, n)); }
+        for (const n of seq(1, 12)) { const m = many(g, n), I = T('Искам ', 'I want ') + m; add(K.num(n, g[1]), now(n, g[1]), m, T('и ', 'and ') + m + '.', I + '.', I + ','); if (n > 1) add(T('Има ', 'There are ') + m + '.'); if (n < 5) add(SAY.each(g, n)); }
         add(T(`Не искам ${g[0]}.`, `I don't want any ${g[3]}.`));
       }
-      CREAM.forEach((_, c) => { const m = decorate(c); add(cream(c), m, m + ',', T(`Искам ${cream(c)}.`, `I want ${cream(c)}.`)); });
-      for (const n of [2, 3, 4, 6]) add(T(`Тортата е за ${friends(n)}.`, `The cake is for ${friends(n)}.`), T(`Тук има ${K.num(n)} парчета,`, `This one has ${K.num(n)} pieces,`), T(`а приятелите са ${PEOPLE[n]}.`, `but there are ${friends(n)}.`), part(n));
+      CREAM.forEach((_, c) => add(cream(c), T(`Искам ${cream(c)}.`, `I want ${cream(c)}.`)));
+      for (const g in GOODS) {
+        add(SAY.hello(g), SAY.hello(g, true), SAY.recipe(g), ...SAY.bake(g).split('|'), SAY.pale(g), SAY.burnt(g));
+        for (const c of GOODS[g].creams) add(decorate(g, c), decorate(g, c) + ',');
+        if (tray(g)) { for (const n of [4, 6, 8, 9, 12]) add(SAY.have(g, n)); for (const n of [2, 3, 4]) add(SAY.each(GOODS[g].one, n)); for (const n of seq(1, 12)) add(K.num(n, GOODS[g].one[1])); }
+        else { add(SAY.cut(g)); for (const n of [2, 3, 4, 6]) add(SAY.whose(g, n), SAY.part(g, n)); }
+      }
+      for (const n of [2, 3, 4, 6]) add(SAY.forAll(n), T(`Тук има ${K.num(n)} парчета,`, `This one has ${K.num(n)} pieces,`), T(`а приятелите са ${PEOPLE[n]}.`, `but there are ${friends(n)}.`));
       for (const s of [1, 2, 5]) for (const n of seq(1, 5)) add(K.num(n * s));
-      add(T('Сложи в купата', 'Put in the bowl'), T('Рецептата за малка торта е:', 'The recipe for a small cake is:'));
+      add(T('Сложѝ в купата', 'Put in the bowl'));
     },
     games() { add(T('Игрите на Блуп', 'Bloop Games'), ...GAMES.map(g => T(g[1], g[2]))); }
   };

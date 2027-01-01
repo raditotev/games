@@ -1,4 +1,4 @@
-"""Step 2: record the lines in lines.json as small mp3 files in each game's voice/ folder. Existing files are kept.
+"""Step 2: record the lines in lines.json as small mp3 files in each game's voice/ folder. Existing files are kept: delete one to record it again.
 Bulgarian: bgmtts3 (MIT), voice woman3.   uv pip install <bgmtts3 wheel from huggingface.co/monydochev/bgmtts3>
 English:   Kokoro-82M (Apache 2.0), voice af_bella.   uv pip install 'kokoro>=0.9' 'torch==2.7.*' pip
 python record.py bg|en [part parts]"""
@@ -13,7 +13,7 @@ for d, g in lines.items():
 
 # letter names, so Kokoro reads the letter and not a word that sounds like it
 NAMES = dict(zip('ay,bee,see,dee,ee,eff,gee,aitch,eye,jay,kay,ell,em,en,oh,pee,cue,are,ess,tee,you,vee,double you,ex,why,zed'.split(','), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'))
-# very short words that came out unclear: what to say instead, and how fast. These are recorded again on every run.
+# very short words that came out unclear: what to say instead, and how fast
 CLEARER = {'гъба': ('Гъба!', .95), 'гъба!': ('Гъба!', .95), 'дъга!': ('Дъга.', .95), 'лале': ('Лале!', .8), 'коза!': ('Коза!', .8), 'пица!': ('Пица.', .95), 'око!': ('Око.', .95),
            'eight': ('Eight.', .95), 'eff': ('F!', .95), 'eye': ('I.', .95), 'fox!': ("It's a fox!", .92), 'fish!': ("It's a fish!", .92), 'cake!': ("It's a cake!", .92)}
 def fix(t):
@@ -35,7 +35,7 @@ def tidy(y):
     e = np.sqrt(np.mean(y[:len(y) // f * f].reshape(-1, f) ** 2, axis=1)); y *= .13 / np.sqrt(np.mean(e[e > e.max() * .15] ** 2))
     return np.tanh(y * 1.02) if np.abs(y).max() > .95 else y
 for (h, text), paths in sorted(jobs.items())[part::parts]:
-    todo = [p for p in paths if text in CLEARER or not p.exists()]
+    todo = [p for p in paths if not p.exists()]
     if not todo: continue
     y = tidy(np.asarray(say(*CLEARER[text], 1.1) if text in CLEARER else say(fix(text)), dtype=np.float32))
     for p in todo:

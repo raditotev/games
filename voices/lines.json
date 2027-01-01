@@ -1,0 +1,12314 @@
+{
+"portal": {
+"bg": [
+[
+"36m23hnxaz",
+"Игрите на Блуп"
+],
+[
+"15cy0a4yofl",
+"Островът на Блуп"
+],
+[
+"dzo2i6de1j",
+"Магазин Блуп"
+],
+[
+"uq9j6x1ef1",
+"Пътеките на Блуп"
+],
+[
+"14dy32nhxu9",
+"Рифът на буквите"
+],
+[
+"1onfck4a15r",
+"Строители на мостове"
+],
+[
+"1qb4lar3aq6",
+"Градината на Блуп"
+],
+[
+"tnp4q8pezb",
+"Пещерата на ехото"
+],
+[
+"15ikhjg7bkb",
+"Градът на часовника"
+]
+],
+"en": [
+[
+"263q0vrxvcm",
+"Bloop Games"
+],
+[
+"uou9je811p",
+"Bloop Island"
+],
+[
+"v4iqpuqt41",
+"Bloop Shop"
+],
+[
+"5wyxsnlr64",
+"Bloop Paths"
+],
+[
+"hbwzwggrs",
+"Letter Reef"
+],
+[
+"1ajrlh9n9a0",
+"Bridge Builders"
+],
+[
+"1877j5fcrne",
+"Bloop Garden"
+],
+[
+"1mnh5e68lft",
+"Echo Cave"
+],
+[
+"w1c8163q79",
+"Clock Town"
+]
+]
+},
+"bloop-shop": {
+"bg": [
+[
+"tjow8ljy0x",
+"Здравей! Искам една ябълка."
+],
+[
+"1e0lg6pihei",
+"Здравей! Искам една ябълка,"
+],
+[
+"16hkubj9l2j",
+"една ябълка,"
+],
+[
+"1drbyk2x5h2",
+"и една ябълка."
+],
+[
+"21kl422zemt",
+"Искам една ябълка."
+],
+[
+"3ltivmyzuy",
+"Искам една ябълка,"
+],
+[
+"24s2yqr52ud",
+"Здравей! Искам две ябълки."
+],
+[
+"qmu610fral",
+"Здравей! Искам две ябълки,"
+],
+[
+"2fub8nm3slx",
+"две ябълки,"
+],
+[
+"df31suo0tq",
+"и две ябълки."
+],
+[
+"tchadzucqe",
+"Искам две ябълки."
+],
+[
+"2ewa96uhuac",
+"Искам две ябълки,"
+],
+[
+"1ocsc1zwwms",
+"Здравей! Искам три ябълки."
+],
+[
+"6g4nbo2yh",
+"Здравей! Искам три ябълки,"
+],
+[
+"1ffepekdtre",
+"три ябълки,"
+],
+[
+"10ka9lwmjp7",
+"и три ябълки."
+],
+[
+"1ckbq8zltx",
+"Искам три ябълки."
+],
+[
+"e0d72lb228",
+"Искам три ябълки,"
+],
+[
+"1iafctu3jql",
+"Здравей! Искам четири ябълки."
+],
+[
+"1tzhkqbtgd",
+"Здравей! Искам четири ябълки,"
+],
+[
+"1xtc1kw6z49",
+"четири ябълки,"
+],
+[
+"28bclu60pkj",
+"и четири ябълки."
+],
+[
+"1v5rxw0xh2g",
+"Искам четири ябълки."
+],
+[
+"1usjd8uaern",
+"Искам четири ябълки,"
+],
+[
+"1mw17aw91r9",
+"Здравей! Искам пет ябълки."
+],
+[
+"1u048w320s9",
+"Здравей! Искам пет ябълки,"
+],
+[
+"27adztv3w9i",
+"пет ябълки,"
+],
+[
+"12d2a4zp8nn",
+"и пет ябълки."
+],
+[
+"hcidvzsnhz",
+"Искам пет ябълки."
+],
+[
+"71410olhhz",
+"Искам пет ябълки,"
+],
+[
+"d5d12auh2y",
+"а в кошницата е една."
+],
+[
+"1xt4uwiaolb",
+"една"
+],
+[
+"caslc87qjj",
+"а в кошницата са две."
+],
+[
+"2aqkd22o3u",
+"две"
+],
+[
+"14xh6ci41g5",
+"а в кошницата са три."
+],
+[
+"s1hjewvlb7",
+"три"
+],
+[
+"1rg3qox1906",
+"а в кошницата са четири."
+],
+[
+"lj01q7rzry",
+"четири"
+],
+[
+"zmbld1snmh",
+"а в кошницата са пет."
+],
+[
+"148njuzf3st",
+"пет"
+],
+[
+"8uhlb0g7cf",
+"а в кошницата са шест."
+],
+[
+"76g9e5gq4m",
+"шест"
+],
+[
+"1pj07o4h7aa",
+"а в кошницата са седем."
+],
+[
+"zdss0wihss",
+"седем"
+],
+[
+"20yfc9kmq4t",
+"а в кошницата са осем."
+],
+[
+"zsxd67uqc8",
+"осем"
+],
+[
+"1tjwpmsrf3",
+"а в кошницата са девет."
+],
+[
+"91b7rge3aj",
+"девет"
+],
+[
+"25hggc556k4",
+"а в кошницата са десет."
+],
+[
+"tz6bcq2yfm",
+"десет"
+],
+[
+"16b1dyzoq1f",
+"а в кошницата са единайсет."
+],
+[
+"1ouxl2frkk1",
+"единайсет"
+],
+[
+"g9uhsqmlki",
+"а в кошницата са дванайсет."
+],
+[
+"2dqn6brjaei",
+"дванайсет"
+],
+[
+"c2u1xoi09w",
+"а в кошницата са тринайсет."
+],
+[
+"g1tayg11q5",
+"тринайсет"
+],
+[
+"1na83f2wb5z",
+"а в кошницата са четиринайсет."
+],
+[
+"2enby0mvmm1",
+"четиринайсет"
+],
+[
+"4pjkzv9m6f",
+"а в кошницата са петнайсет."
+],
+[
+"94co0qc7ls",
+"петнайсет"
+],
+[
+"8sddxtd2r8",
+"а в кошницата са шестнайсет."
+],
+[
+"13n9cxw5xb6",
+"шестнайсет"
+],
+[
+"23ldpqlq00r",
+"а в кошницата са седемнайсет."
+],
+[
+"8fnoqsygsg",
+"седемнайсет"
+],
+[
+"8789swegbh",
+"а в кошницата са осемнайсет."
+],
+[
+"q3y4zf7x41",
+"осемнайсет"
+],
+[
+"1gc4uhatg5h",
+"а в кошницата са деветнайсет."
+],
+[
+"7l1mjxp2pg",
+"деветнайсет"
+],
+[
+"1ilrp60iuim",
+"а в кошницата са двайсет."
+],
+[
+"w3vnqaspk2",
+"двайсет"
+],
+[
+"p45yiwzaf0",
+"Не искам ябълки. Върни ги на рафта."
+],
+[
+"ockdwc4xlr",
+"Здравей! Искам една круша."
+],
+[
+"233zr8iog37",
+"Здравей! Искам една круша,"
+],
+[
+"xb2atkx4kj",
+"една круша,"
+],
+[
+"5sa4sz8k7r",
+"и една круша."
+],
+[
+"3bu2grwuws",
+"Искам една круша."
+],
+[
+"1s4kfrbbmdb",
+"Искам една круша,"
+],
+[
+"1mr44j5xhv8",
+"Здравей! Искам две круши."
+],
+[
+"1o4ov2mq46p",
+"Здравей! Искам две круши,"
+],
+[
+"1zkrd59pv7x",
+"две круши,"
+],
+[
+"ynsf79eh9j",
+"и две круши."
+],
+[
+"1jh81rkwbjh",
+"Искам две круши."
+],
+[
+"28etuz4wkwg",
+"Искам две круши,"
+],
+[
+"1kpms6uk1bn",
+"Здравей! Искам три круши."
+],
+[
+"1wye70p3zfg",
+"Здравей! Искам три круши,"
+],
+[
+"1momycg4fli",
+"три круши,"
+],
+[
+"1h2zmkc75nz",
+"и три круши."
+],
+[
+"1fuvecx2ilt",
+"Искам три круши."
+],
+[
+"gyobttkzno",
+"Искам три круши,"
+],
+[
+"u8ykqnf33g",
+"Здравей! Искам четири круши."
+],
+[
+"ljpvkfbciv",
+"Здравей! Искам четири круши,"
+],
+[
+"ju963iz6gp",
+"четири круши,"
+],
+[
+"k6wzk5uqs",
+"и четири круши."
+],
+[
+"i0nfjkmyi6",
+"Искам четири круши."
+],
+[
+"1dnzymbicwa",
+"Искам четири круши,"
+],
+[
+"2bjsxll1r9e",
+"Здравей! Искам пет круши."
+],
+[
+"mvh1r2sf2r",
+"Здравей! Искам пет круши,"
+],
+[
+"3tn54p34pu",
+"пет круши,"
+],
+[
+"193bjeltgts",
+"и пет круши."
+],
+[
+"15ntc8uwxah",
+"Искам пет круши."
+],
+[
+"2gbf97k2apu",
+"Искам пет круши,"
+],
+[
+"25yz59ly4co",
+"Не искам круши. Върни ги на рафта."
+],
+[
+"p4n2huyyzb",
+"Здравей! Искам един банан."
+],
+[
+"112jad5gvuu",
+"Здравей! Искам един банан,"
+],
+[
+"1zt2u7g82r1",
+"един банан,"
+],
+[
+"1nkjmjil8s1",
+"и един банан."
+],
+[
+"19zvdrq90dj",
+"Искам един банан."
+],
+[
+"sm7ijivkeo",
+"Искам един банан,"
+],
+[
+"ifvvhdg3j9",
+"Здравей! Искам два банана."
+],
+[
+"1m3gegdy30l",
+"Здравей! Искам два банана,"
+],
+[
+"16oqu2ct5bw",
+"два банана,"
+],
+[
+"yu98csuwx1",
+"и два банана."
+],
+[
+"h8evz6974q",
+"Искам два банана."
+],
+[
+"1bpjuhrzez4",
+"Искам два банана,"
+],
+[
+"dwij58vh58",
+"Здравей! Искам три банана."
+],
+[
+"1iwpnlno9eb",
+"Здравей! Искам три банана,"
+],
+[
+"233nx8gv6wb",
+"три банана,"
+],
+[
+"epwfsf9xb2",
+"и три банана."
+],
+[
+"121thrpa2kg",
+"Искам три банана."
+],
+[
+"4kqayx3a1o",
+"Искам три банана,"
+],
+[
+"u7by8tjido",
+"Здравей! Искам четири банана."
+],
+[
+"3l1uiskk2p",
+"Здравей! Искам четири банана,"
+],
+[
+"n1bmnmalan",
+"четири банана,"
+],
+[
+"1ryjkufue65",
+"и четири банана."
+],
+[
+"6y62gvl9xy",
+"Искам четири банана."
+],
+[
+"1ndw3zrrn2x",
+"Искам четири банана,"
+],
+[
+"1bvx0eofdlr",
+"Здравей! Искам пет банана."
+],
+[
+"27nj3zp0wur",
+"Здравей! Искам пет банана,"
+],
+[
+"un4j9kaw25",
+"пет банана,"
+],
+[
+"pg45vuxtt3",
+"и пет банана."
+],
+[
+"16wpqbwp94m",
+"Искам пет банана."
+],
+[
+"lgj0umzpc9",
+"Искам пет банана,"
+],
+[
+"1b6o7hf9ocm",
+"а в кошницата е един."
+],
+[
+"2cg4r39rt52",
+"един"
+],
+[
+"56p3w5u3u9",
+"а в кошницата са два."
+],
+[
+"1qj9jmn03gm",
+"два"
+],
+[
+"pk65e5e07r",
+"Не искам банани. Върни ги на рафта."
+],
+[
+"o5dtzwmmpv",
+"Здравей! Искам един морков."
+],
+[
+"i1h2hbpmt3",
+"Здравей! Искам един морков,"
+],
+[
+"19ag1b11p7k",
+"един морков,"
+],
+[
+"2ceoa9su85r",
+"и един морков."
+],
+[
+"16gwlmfskjb",
+"Искам един морков."
+],
+[
+"1qy4wl46mda",
+"Искам един морков,"
+],
+[
+"4bwt1ycirb",
+"Здравей! Искам два моркова."
+],
+[
+"1pw93g6f847",
+"Здравей! Искам два моркова,"
+],
+[
+"g1u4xcblan",
+"два моркова,"
+],
+[
+"1hbbaixh6ub",
+"и два моркова."
+],
+[
+"1nxldhfpcm8",
+"Искам два моркова."
+],
+[
+"288dlyw41h1",
+"Искам два моркова,"
+],
+[
+"2dat70hc7b2",
+"Здравей! Искам три моркова."
+],
+[
+"dnfgi5jbu4",
+"Здравей! Искам три моркова,"
+],
+[
+"1qygulvr2l8",
+"три моркова,"
+],
+[
+"3xu2u15u96",
+"и три моркова."
+],
+[
+"2g69u2h53os",
+"Искам три моркова."
+],
+[
+"2elhdlai7vn",
+"Искам три моркова,"
+],
+[
+"est61x0vv1",
+"Здравей! Искам четири моркова."
+],
+[
+"1kakyg2772g",
+"Здравей! Искам четири моркова,"
+],
+[
+"1djl3rs3xh4",
+"четири моркова,"
+],
+[
+"sfwv47fcko",
+"и четири моркова."
+],
+[
+"258bkcv1eoo",
+"Искам четири моркова."
+],
+[
+"1zj5fep7xqd",
+"Искам четири моркова,"
+],
+[
+"1fbpb2i5mgi",
+"Здравей! Искам пет моркова."
+],
+[
+"13sphoin2er",
+"Здравей! Искам пет моркова,"
+],
+[
+"119ccjlkwpa",
+"пет моркова,"
+],
+[
+"1zp7kx1mz39",
+"и пет моркова."
+],
+[
+"v4qutbs6h3",
+"Искам пет моркова."
+],
+[
+"1yvq8143rqu",
+"Искам пет моркова,"
+],
+[
+"4wx3eq03sr",
+"Не искам моркови. Върни ги на рафта."
+],
+[
+"1rmmdo54pvj",
+"Здравей! Искам една ягода."
+],
+[
+"17zttqzb394",
+"Здравей! Искам една ягода,"
+],
+[
+"1os9hpy3xif",
+"една ягода,"
+],
+[
+"1hkakulqf44",
+"и една ягода."
+],
+[
+"18g40h7pk5k",
+"Искам една ягода."
+],
+[
+"u1x9vspl7r",
+"Искам една ягода,"
+],
+[
+"vq542zoe9m",
+"Здравей! Искам две ягоди."
+],
+[
+"1pwfeuhbklt",
+"Здравей! Искам две ягоди,"
+],
+[
+"22q1ydw35ly",
+"две ягоди,"
+],
+[
+"27l94a6viel",
+"и две ягоди."
+],
+[
+"270833esu9e",
+"Искам две ягоди."
+],
+[
+"r66mp0zqsy",
+"Искам две ягоди,"
+],
+[
+"1m4yez5llsi",
+"Здравей! Искам три ягоди."
+],
+[
+"ppad082rpf",
+"Здравей! Искам три ягоди,"
+],
+[
+"1ds0bzuq9ph",
+"три ягоди,"
+],
+[
+"18r9wl2533b",
+"и три ягоди."
+],
+[
+"d7nbzo1ugo",
+"Искам три ягоди."
+],
+[
+"12bq6k9pd5e",
+"Искам три ягоди,"
+],
+[
+"1imgoj6a6zg",
+"Здравей! Искам четири ягоди."
+],
+[
+"1ixbwaguf63",
+"Здравей! Искам четири ягоди,"
+],
+[
+"f9rimclw87",
+"четири ягоди,"
+],
+[
+"gbppzcyx8j",
+"и четири ягоди."
+],
+[
+"17o9c1wfwn7",
+"Искам четири ягоди."
+],
+[
+"2683dzuludk",
+"Искам четири ягоди,"
+],
+[
+"1ib1uaomgd2",
+"Здравей! Искам пет ягоди."
+],
+[
+"28p2abrhn8n",
+"Здравей! Искам пет ягоди,"
+],
+[
+"uizxpsvjsv",
+"пет ягоди,"
+],
+[
+"1wam958mxc3",
+"и пет ягоди."
+],
+[
+"28kc628y3y5",
+"Искам пет ягоди."
+],
+[
+"og43bm8808",
+"Искам пет ягоди,"
+],
+[
+"kpvsdptat5",
+"Не искам ягоди. Върни ги на рафта."
+],
+[
+"jawu7m2s5a",
+"Здравей! Искам една риба."
+],
+[
+"12ahnppjrvg",
+"Здравей! Искам една риба,"
+],
+[
+"zlu5vnolb4",
+"една риба,"
+],
+[
+"1wz3g62usdv",
+"и една риба."
+],
+[
+"12ys05pur4v",
+"Искам една риба."
+],
+[
+"1mrgv6b0390",
+"Искам една риба,"
+],
+[
+"124hpenqpft",
+"Здравей! Искам две риби."
+],
+[
+"1hm6sxkxj7a",
+"Здравей! Искам две риби,"
+],
+[
+"f48wridvx4",
+"две риби,"
+],
+[
+"ytua672sem",
+"и две риби."
+],
+[
+"d3mrjjnuro",
+"Искам две риби."
+],
+[
+"152045jo0ai",
+"Искам две риби,"
+],
+[
+"173dbsojpz5",
+"Здравей! Искам три риби."
+],
+[
+"25u04wqtjmk",
+"Здравей! Искам три риби,"
+],
+[
+"25xckxd3oo7",
+"три риби,"
+],
+[
+"126gyb56rgr",
+"и три риби."
+],
+[
+"1q5nsd6qr0q",
+"Искам три риби."
+],
+[
+"21f7m9hmx7",
+"Искам три риби,"
+],
+[
+"2fx5kmtqp01",
+"Здравей! Искам четири риби."
+],
+[
+"2awmgc60wta",
+"Здравей! Искам четири риби,"
+],
+[
+"1brh8n55jnt",
+"четири риби,"
+],
+[
+"19i1evw2tr9",
+"и четири риби."
+],
+[
+"1mn0jy5t1at",
+"Искам четири риби."
+],
+[
+"1l2z9agfiw5",
+"Искам четири риби,"
+],
+[
+"2c6571z1op6",
+"Здравей! Искам пет риби."
+],
+[
+"20cfpf5iind",
+"Здравей! Искам пет риби,"
+],
+[
+"1ueu2beon91",
+"пет риби,"
+],
+[
+"rsud36m5r5",
+"и пет риби."
+],
+[
+"25jxdbv41yo",
+"Искам пет риби."
+],
+[
+"2c09mrqdpnx",
+"Искам пет риби,"
+],
+[
+"1zauolqeu38",
+"Не искам риби. Върни ги на рафта."
+],
+[
+"1ngyxq33wtu",
+"Здравей! Искам едно яйце."
+],
+[
+"8f7727ymi0",
+"Здравей! Искам едно яйце,"
+],
+[
+"26p4iv5s4ey",
+"едно яйце,"
+],
+[
+"unj1it00o0",
+"и едно яйце."
+],
+[
+"461lzi85il",
+"Искам едно яйце."
+],
+[
+"l7g4x47vu",
+"Искам едно яйце,"
+],
+[
+"1i1ueljnd56",
+"Здравей! Искам две яйца."
+],
+[
+"gb1pve207f",
+"Здравей! Искам две яйца,"
+],
+[
+"23m3gmzqchq",
+"две яйца,"
+],
+[
+"1fdfd09w59m",
+"и две яйца."
+],
+[
+"2986falznvr",
+"Искам две яйца."
+],
+[
+"7ka6xwrf77",
+"Искам две яйца,"
+],
+[
+"2a9096cxqwy",
+"Здравей! Искам три яйца."
+],
+[
+"buyvsf1tgc",
+"Здравей! Искам три яйца,"
+],
+[
+"tugoo531d8",
+"три яйца,"
+],
+[
+"z399efl8r1",
+"и три яйца."
+],
+[
+"1vyqfifgisp",
+"Искам три яйца."
+],
+[
+"1ecgqz2x9d",
+"Искам три яйца,"
+],
+[
+"1agcwyvj4z2",
+"Здравей! Искам четири яйца."
+],
+[
+"2db09pd6u47",
+"Здравей! Искам четири яйца,"
+],
+[
+"1byag2zd1h",
+"четири яйца,"
+],
+[
+"t8z8t9me8p",
+"и четири яйца."
+],
+[
+"2bdz633si63",
+"Искам четири яйца."
+],
+[
+"z303kmmb2y",
+"Искам четири яйца,"
+],
+[
+"f22t9q6mo0",
+"Здравей! Искам пет яйца."
+],
+[
+"1k3udo8vht9",
+"Здравей! Искам пет яйца,"
+],
+[
+"2eh8ney0ynv",
+"пет яйца,"
+],
+[
+"24kv9lrc9r8",
+"и пет яйца."
+],
+[
+"2b7ubjnb1bc",
+"Искам пет яйца."
+],
+[
+"4bm1oxgd31",
+"Искам пет яйца,"
+],
+[
+"ru4y46cerl",
+"а в кошницата е едно."
+],
+[
+"1viy1xllo70",
+"едно"
+],
+[
+"sgqqmxilkj",
+"Не искам яйца. Върни ги на рафта."
+],
+[
+"21sdj0dqvw6",
+"Здравей! Искам едно кексче."
+],
+[
+"4mghkgtfjz",
+"Здравей! Искам едно кексче,"
+],
+[
+"154mtblnszw",
+"едно кексче,"
+],
+[
+"45q1xop7at",
+"и едно кексче."
+],
+[
+"2clkubnwd8s",
+"Искам едно кексче."
+],
+[
+"1nly5mt1xq",
+"Искам едно кексче,"
+],
+[
+"27t2gb7v8g1",
+"Здравей! Искам две кексчета."
+],
+[
+"757n9pnghl",
+"Здравей! Искам две кексчета,"
+],
+[
+"2ba9fosowzp",
+"две кексчета,"
+],
+[
+"28ymbwta7o4",
+"и две кексчета."
+],
+[
+"1lg1d561h7w",
+"Искам две кексчета."
+],
+[
+"2ez05stwo86",
+"Искам две кексчета,"
+],
+[
+"cew9z2745s",
+"Здравей! Искам три кексчета."
+],
+[
+"27n8l6kc0h9",
+"Здравей! Искам три кексчета,"
+],
+[
+"fh9qr9h7gt",
+"три кексчета,"
+],
+[
+"2bninih5rkc",
+"и три кексчета."
+],
+[
+"vjxvfjl1o4",
+"Искам три кексчета."
+],
+[
+"9551qva32h",
+"Искам три кексчета,"
+],
+[
+"xhx9ysjiw0",
+"Здравей! Искам четири кексчета."
+],
+[
+"bfw42hdze3",
+"Здравей! Искам четири кексчета,"
+],
+[
+"2bshz7k33np",
+"четири кексчета,"
+],
+[
+"32j2rrb2jz",
+"и четири кексчета."
+],
+[
+"1vsubzg58ij",
+"Искам четири кексчета."
+],
+[
+"27olt74v1e2",
+"Искам четири кексчета,"
+],
+[
+"zcbryoxupq",
+"Здравей! Искам пет кексчета."
+],
+[
+"12jlsvnrwi0",
+"Здравей! Искам пет кексчета,"
+],
+[
+"x87mnmitku",
+"пет кексчета,"
+],
+[
+"20id7ylrnp1",
+"и пет кексчета."
+],
+[
+"ecouumdl6k",
+"Искам пет кексчета."
+],
+[
+"282aymvkqj3",
+"Искам пет кексчета,"
+],
+[
+"e2lww60iqj",
+"Не искам кексчета. Върни ги на рафта."
+],
+[
+"1c7hiff4zb7",
+"Струва едно евро. Сложи монетите."
+],
+[
+"26d2p2ez74h",
+"Струва две евро. Сложи монетите."
+],
+[
+"11vftzu38yy",
+"Струва три евро. Сложи монетите."
+],
+[
+"em7fe9wzvs",
+"Струва четири евро. Сложи монетите."
+],
+[
+"269lcjb96t7",
+"Струва пет евро. Сложи монетите."
+],
+[
+"m8c39m18r0",
+"Трябват още едно евро."
+],
+[
+"1n4k2ahe0yy",
+"Върни едно евро."
+],
+[
+"1uvi8yutpge",
+"Едно евро. Точно! Благодаря!"
+],
+[
+"mavmqbxn75",
+"Трябват още две евро."
+],
+[
+"228g3dh7aza",
+"Върни две евро."
+],
+[
+"1w4fwpm9fr",
+"Две евро. Точно! Благодаря!"
+],
+[
+"1uk59ungo3n",
+"Трябват още три евро."
+],
+[
+"m7r6s28vc6",
+"Върни три евро."
+],
+[
+"1vv2shjw7kj",
+"Три евро. Точно! Благодаря!"
+],
+[
+"blqcc8meyw",
+"Трябват още четири евро."
+],
+[
+"ew1f37mzvf",
+"Върни четири евро."
+],
+[
+"295nm0ktwu0",
+"Четири евро. Точно! Благодаря!"
+],
+[
+"obepbbcdsu",
+"Трябват още пет евро."
+],
+[
+"62osca4xc7",
+"Върни пет евро."
+],
+[
+"283gm0q7fpp",
+"Пет евро. Точно! Благодаря!"
+],
+[
+"22u1tporfzb",
+"Трябват още шест евро."
+],
+[
+"148sep1clqh",
+"Върни шест евро."
+],
+[
+"1bti6ciszpw",
+"Шест евро. Точно! Благодаря!"
+],
+[
+"1io4b54e2th",
+"Трябват още седем евро."
+],
+[
+"11upaf3ewoa",
+"Върни седем евро."
+],
+[
+"1qmreb1adnb",
+"Седем евро. Точно! Благодаря!"
+],
+[
+"jlq2y8wwu5",
+"Трябват още осем евро."
+],
+[
+"9qsvp8k13l",
+"Върни осем евро."
+],
+[
+"1x12ehe3yjg",
+"Осем евро. Точно! Благодаря!"
+],
+[
+"1j05l5cosea",
+"Трябват още девет евро."
+],
+[
+"1muoc2lrswp",
+"Върни девет евро."
+],
+[
+"12crjk2mogy",
+"Девет евро. Точно! Благодаря!"
+],
+[
+"11b6r0rcoo0",
+"Трябват още десет евро."
+],
+[
+"15d2s238f63",
+"Върни десет евро."
+],
+[
+"1fa5uur8d2q",
+"Десет евро. Точно! Благодаря!"
+],
+[
+"hi4gibdv3",
+"Трябват още единайсет евро."
+],
+[
+"1s6kbdchr04",
+"Върни единайсет евро."
+],
+[
+"evkp8qm7bm",
+"Единайсет евро. Точно! Благодаря!"
+],
+[
+"rogtv3in3u",
+"Трябват още дванайсет евро."
+],
+[
+"fqut25oag1",
+"Върни дванайсет евро."
+],
+[
+"1fz8yxjtjpk",
+"Дванайсет евро. Точно! Благодаря!"
+],
+[
+"hpxunb9zoh",
+"Трябват още тринайсет евро."
+],
+[
+"24xv5dxail8",
+"Върни тринайсет евро."
+],
+[
+"tfkd3sgrdt",
+"Тринайсет евро. Точно! Благодаря!"
+],
+[
+"gwuvyef2b8",
+"Трябват още четиринайсет евро."
+],
+[
+"2234t1vi4kk",
+"Върни четиринайсет евро."
+],
+[
+"12enrtmrmsh",
+"Четиринайсет евро. Точно! Благодаря!"
+],
+[
+"1lvzmavcw8d",
+"Трябват още петнайсет евро."
+],
+[
+"kk164zx396",
+"Върни петнайсет евро."
+],
+[
+"1sva7ffevxg",
+"Петнайсет евро. Точно! Благодаря!"
+],
+[
+"1n3h5vrbxpj",
+"Трябват още шестнайсет евро."
+],
+[
+"uu6b3mn432",
+"Върни шестнайсет евро."
+],
+[
+"a6hap6ewya",
+"Шестнайсет евро. Точно! Благодаря!"
+],
+[
+"2a1ivsrsfcl",
+"Трябват още седемнайсет евро."
+],
+[
+"a26ikgax64",
+"Върни седемнайсет евро."
+],
+[
+"1dbvv4adh27",
+"Седемнайсет евро. Точно! Благодаря!"
+],
+[
+"161wzgp3ksn",
+"Трябват още осемнайсет евро."
+],
+[
+"purkdu347e",
+"Върни осемнайсет евро."
+],
+[
+"s416llb7fr",
+"Осемнайсет евро. Точно! Благодаря!"
+],
+[
+"1lj9pojnb75",
+"Трябват още деветнайсет евро."
+],
+[
+"12bum9cr4tr",
+"Върни деветнайсет евро."
+],
+[
+"yherpgaye7",
+"Деветнайсет евро. Точно! Благодаря!"
+],
+[
+"1s7yr0m4xme",
+"Трябват още двайсет евро."
+],
+[
+"1ui0uj5dme5",
+"Върни двайсет евро."
+],
+[
+"1wdd1l6uy5r",
+"Двайсет евро. Точно! Благодаря!"
+],
+[
+"12s9bq720c5",
+"Трябват още двайсет и едно евро."
+],
+[
+"nntzly4wg9",
+"Върни двайсет и едно евро."
+],
+[
+"1cg59wmde5d",
+"Трябват още двайсет и две евро."
+],
+[
+"31cvyd834h",
+"Върни двайсет и две евро."
+],
+[
+"1ozyzbvhplz",
+"Трябват още двайсет и три евро."
+],
+[
+"6fy97s5s96",
+"Върни двайсет и три евро."
+],
+[
+"v2iu0lmaoq",
+"Трябват още двайсет и четири евро."
+],
+[
+"2dgr0x2esad",
+"Върни двайсет и четири евро."
+],
+[
+"2djf6i8b6vi",
+"Трябват още двайсет и пет евро."
+],
+[
+"1vl3d5rvj7a",
+"Върни двайсет и пет евро."
+],
+[
+"1948mf0vms4",
+"Трябват още двайсет и шест евро."
+],
+[
+"13eosllk145",
+"Върни двайсет и шест евро."
+],
+[
+"1s0ixsoesyi",
+"Трябват още двайсет и седем евро."
+],
+[
+"1r2l32195rr",
+"Върни двайсет и седем евро."
+],
+[
+"1tj036dels2",
+"Трябват още двайсет и осем евро."
+],
+[
+"goaegqbcx7",
+"Върни двайсет и осем евро."
+],
+[
+"1whr6tw83pl",
+"Трябват още двайсет и девет евро."
+],
+[
+"urdhwm8cad",
+"Върни двайсет и девет евро."
+],
+[
+"1ta7ajdeery",
+"Трябват още трийсет евро."
+],
+[
+"168i81w0s6c",
+"Върни трийсет евро."
+],
+[
+"2b6edev6jgt",
+"двайсет и едно"
+],
+[
+"1vhjys5nc56",
+"двайсет и две"
+],
+[
+"ksd4evuzf1",
+"двайсет и три"
+],
+[
+"v55m0emjvr",
+"двайсет и четири"
+],
+[
+"1dgj35xvfxf",
+"двайсет и пет"
+],
+[
+"1t4i117nj9j",
+"двайсет и шест"
+],
+[
+"1bcvwm69vkm",
+"двайсет и седем"
+],
+[
+"1bf1zxgefao",
+"двайсет и осем"
+],
+[
+"1sn6wc34rbj",
+"двайсет и девет"
+],
+[
+"1o6kd18fo84",
+"трийсет"
+],
+[
+"fwaiws4262",
+"Колко струва всичко? Сметни и сложи парите."
+],
+[
+"5axf8t0dcg",
+"Не стигат. Сложи още."
+],
+[
+"1n4dtxp9p6g",
+"Това е повече. Върни малко."
+],
+[
+"1clx38vaezs",
+"Обслужи десет клиенти!"
+],
+[
+"dzo2i6de1j",
+"Магазин Блуп"
+]
+],
+"en": [
+[
+"15ztj3kk2j3",
+"Hello! I would like one apple."
+],
+[
+"3maafirn0u",
+"Hello! I would like one apple,"
+],
+[
+"1oau50bb6ra",
+"one apple,"
+],
+[
+"fay0cyyg2u",
+"and one apple."
+],
+[
+"1ko29itol9b",
+"I want one apple."
+],
+[
+"1lru4x66nt4",
+"I want one apple,"
+],
+[
+"p4a87glir0",
+"Hello! I would like two apples."
+],
+[
+"2f8buk9l73y",
+"Hello! I would like two apples,"
+],
+[
+"1vua6q8ik6d",
+"two apples,"
+],
+[
+"r9uj1gd5c5",
+"and two apples."
+],
+[
+"1v6ck1e2rdw",
+"I want two apples."
+],
+[
+"1163ooyjy7l",
+"I want two apples,"
+],
+[
+"1lr6nubhkz3",
+"Hello! I would like three apples."
+],
+[
+"hfp2z94yr4",
+"Hello! I would like three apples,"
+],
+[
+"fgpe1z7lse",
+"three apples,"
+],
+[
+"2gi3xdhlb8f",
+"and three apples."
+],
+[
+"2b44niqy9xn",
+"I want three apples."
+],
+[
+"18u7q9j5nq0",
+"I want three apples,"
+],
+[
+"1z7gfl6wu69",
+"Hello! I would like four apples."
+],
+[
+"1wxdnciath8",
+"Hello! I would like four apples,"
+],
+[
+"1h05cwiz6k1",
+"four apples,"
+],
+[
+"4x635d7e69",
+"and four apples."
+],
+[
+"1kzmejbsim3",
+"I want four apples."
+],
+[
+"264lvtczhe8",
+"I want four apples,"
+],
+[
+"wtgfj968vl",
+"Hello! I would like five apples."
+],
+[
+"17zipg8gr2h",
+"Hello! I would like five apples,"
+],
+[
+"27w1992mw02",
+"five apples,"
+],
+[
+"mox5v7ymyo",
+"and five apples."
+],
+[
+"1zw7oyp6o8",
+"I want five apples."
+],
+[
+"2dvgrpj592t",
+"I want five apples,"
+],
+[
+"1iaa88tnj5a",
+"but the basket has one."
+],
+[
+"oyna1dtzo2",
+"one"
+],
+[
+"1ov1j2hb5op",
+"but the basket has two."
+],
+[
+"136fk41lc3g",
+"two"
+],
+[
+"h0zuqqjj40",
+"but the basket has three."
+],
+[
+"1j6c3xpl32",
+"three"
+],
+[
+"22cn8lmr0oj",
+"but the basket has four."
+],
+[
+"rsur833cov",
+"four"
+],
+[
+"ycn6nartq",
+"but the basket has five."
+],
+[
+"a0wz503jjw",
+"five"
+],
+[
+"1p5j0asc6n",
+"but the basket has six."
+],
+[
+"r2us5ajd6d",
+"six"
+],
+[
+"15cs0c5eq6",
+"but the basket has seven."
+],
+[
+"13etyfx4w6j",
+"seven"
+],
+[
+"1jl4dyzspm8",
+"but the basket has eight."
+],
+[
+"1fbvgpwb41a",
+"eight"
+],
+[
+"djbzwz2oqi",
+"but the basket has nine."
+],
+[
+"6rrvo4xzdd",
+"nine"
+],
+[
+"1qfy46laje7",
+"but the basket has ten."
+],
+[
+"2a14dn4al9y",
+"ten"
+],
+[
+"yu4lbaa73b",
+"but the basket has eleven."
+],
+[
+"q7sqs3xgac",
+"eleven"
+],
+[
+"drmily17o9",
+"but the basket has twelve."
+],
+[
+"1bzyqc89exi",
+"twelve"
+],
+[
+"17oeoby1jrz",
+"but the basket has thirteen."
+],
+[
+"1fd756tgz60",
+"thirteen"
+],
+[
+"11vx25ov5qg",
+"but the basket has fourteen."
+],
+[
+"18m4jpayei",
+"fourteen"
+],
+[
+"cguo50nl8j",
+"but the basket has fifteen."
+],
+[
+"1c3oh8gnv27",
+"fifteen"
+],
+[
+"22dy3ety1a9",
+"but the basket has sixteen."
+],
+[
+"1soy1t7cx77",
+"sixteen"
+],
+[
+"12m1hv4vp57",
+"but the basket has seventeen."
+],
+[
+"1n54fzct1qi",
+"seventeen"
+],
+[
+"iplsao0zcq",
+"but the basket has eighteen."
+],
+[
+"b0o8xkfwsf",
+"eighteen"
+],
+[
+"uqu2f9gz59",
+"but the basket has nineteen."
+],
+[
+"rs5uyr5x92",
+"nineteen"
+],
+[
+"1a9wez2raw2",
+"but the basket has twenty."
+],
+[
+"195g7qmbhn5",
+"twenty"
+],
+[
+"1s77agtownk",
+"I don't want any apples. Put them back."
+],
+[
+"lzv1a72ows",
+"Hello! I would like one pear."
+],
+[
+"22lpdka2cmy",
+"Hello! I would like one pear,"
+],
+[
+"22vjn3yt4wh",
+"one pear,"
+],
+[
+"1l5kmyvh2hh",
+"and one pear."
+],
+[
+"29yys47eqoo",
+"I want one pear."
+],
+[
+"1jovromrufx",
+"I want one pear,"
+],
+[
+"u0vjpfj861",
+"Hello! I would like two pears."
+],
+[
+"pmberpnhvu",
+"Hello! I would like two pears,"
+],
+[
+"ex9u9ugd4w",
+"two pears,"
+],
+[
+"1pi2ioyzfo3",
+"and two pears."
+],
+[
+"sar1g7bgog",
+"I want two pears."
+],
+[
+"19izq2xc38a",
+"I want two pears,"
+],
+[
+"10jghk1ia5i",
+"Hello! I would like three pears."
+],
+[
+"1dylcwzh62v",
+"Hello! I would like three pears,"
+],
+[
+"1orwnvwdvh5",
+"three pears,"
+],
+[
+"2aojtwea5o0",
+"and three pears."
+],
+[
+"60z2bsj0mm",
+"I want three pears."
+],
+[
+"1hlyvcfxj89",
+"I want three pears,"
+],
+[
+"28gwuxkh2jr",
+"Hello! I would like four pears."
+],
+[
+"10m4yv35spy",
+"Hello! I would like four pears,"
+],
+[
+"46tjpcsfrp",
+"four pears,"
+],
+[
+"1036e8qmvg3",
+"and four pears."
+],
+[
+"1fsev2ka1zq",
+"I want four pears."
+],
+[
+"palgn0tjy7",
+"I want four pears,"
+],
+[
+"160sx0vwb9",
+"Hello! I would like five pears."
+],
+[
+"1q63gj5qr6d",
+"Hello! I would like five pears,"
+],
+[
+"8qvj0hosdm",
+"five pears,"
+],
+[
+"3v8156gz5f",
+"and five pears."
+],
+[
+"1fxen3ic4mq",
+"I want five pears."
+],
+[
+"dyu8gmfft8",
+"I want five pears,"
+],
+[
+"1jz69tf0lys",
+"I don't want any pears. Put them back."
+],
+[
+"1qbkwenaxf0",
+"Hello! I would like one banana."
+],
+[
+"1z97965bw3y",
+"Hello! I would like one banana,"
+],
+[
+"yqxfsbopdm",
+"one banana,"
+],
+[
+"113vmopy9gk",
+"and one banana."
+],
+[
+"18ikq6mxnrc",
+"I want one banana."
+],
+[
+"160sallq1gt",
+"I want one banana,"
+],
+[
+"nb29ykw6cg",
+"Hello! I would like two bananas."
+],
+[
+"fqcj31yb7p",
+"Hello! I would like two bananas,"
+],
+[
+"1a82a053ghp",
+"two bananas,"
+],
+[
+"udnblulejk",
+"and two bananas."
+],
+[
+"aobbfek3m",
+"I want two bananas."
+],
+[
+"ujcmdmn4z1",
+"I want two bananas,"
+],
+[
+"rokf8rbgxu",
+"Hello! I would like three bananas."
+],
+[
+"hjv8cw8b4d",
+"Hello! I would like three bananas,"
+],
+[
+"tdy9b6oknm",
+"three bananas,"
+],
+[
+"uoyjcd6sgx",
+"and three bananas."
+],
+[
+"16rhyexrwhe",
+"I want three bananas."
+],
+[
+"f8crci1qml",
+"I want three bananas,"
+],
+[
+"2b4bunsqqar",
+"Hello! I would like four bananas."
+],
+[
+"1qr0j521442",
+"Hello! I would like four bananas,"
+],
+[
+"10aop5hi5la",
+"four bananas,"
+],
+[
+"21z1l3hoqov",
+"and four bananas."
+],
+[
+"1ckg5yzq1i8",
+"I want four bananas."
+],
+[
+"2baf1h3f28d",
+"I want four bananas,"
+],
+[
+"1gnotellowe",
+"Hello! I would like five bananas."
+],
+[
+"ywhbslglat",
+"Hello! I would like five bananas,"
+],
+[
+"bgrqdjsxmm",
+"five bananas,"
+],
+[
+"2czni6ku5rs",
+"and five bananas."
+],
+[
+"1w8k03zak0t",
+"I want five bananas."
+],
+[
+"lrddi9vo14",
+"I want five bananas,"
+],
+[
+"vejzzt4c36",
+"I don't want any bananas. Put them back."
+],
+[
+"mq6al0twyy",
+"Hello! I would like one carrot."
+],
+[
+"1q81mcmz870",
+"Hello! I would like one carrot,"
+],
+[
+"q4haxcvxja",
+"one carrot,"
+],
+[
+"2fueq532d3p",
+"and one carrot."
+],
+[
+"2b0blmi61gf",
+"I want one carrot."
+],
+[
+"1u7u9wqz5zj",
+"I want one carrot,"
+],
+[
+"1zi0musffuw",
+"Hello! I would like two carrots."
+],
+[
+"1gzjmod1c3r",
+"Hello! I would like two carrots,"
+],
+[
+"13muzlxs7on",
+"two carrots,"
+],
+[
+"clr2mkprlp",
+"and two carrots."
+],
+[
+"22vrbox0eqm",
+"I want two carrots."
+],
+[
+"f9lg8fj45a",
+"I want two carrots,"
+],
+[
+"t1uilz9nim",
+"Hello! I would like three carrots."
+],
+[
+"29bo2gz5y1",
+"Hello! I would like three carrots,"
+],
+[
+"1lm7yjcnp19",
+"three carrots,"
+],
+[
+"1r1zjczfvfw",
+"and three carrots."
+],
+[
+"bgdi3w0s8v",
+"I want three carrots."
+],
+[
+"22vws7pt3pw",
+"I want three carrots,"
+],
+[
+"sa8xn0sfv2",
+"Hello! I would like four carrots."
+],
+[
+"tnylq44wls",
+"Hello! I would like four carrots,"
+],
+[
+"2azv3olohg4",
+"four carrots,"
+],
+[
+"182jvkqduvk",
+"and four carrots."
+],
+[
+"dyq9b8xrte",
+"I want four carrots."
+],
+[
+"213dblby2bc",
+"I want four carrots,"
+],
+[
+"1o035iv3zwr",
+"Hello! I would like five carrots."
+],
+[
+"kzwsm94d9z",
+"Hello! I would like five carrots,"
+],
+[
+"2b1y07pc09s",
+"five carrots,"
+],
+[
+"15kn0ou5dea",
+"and five carrots."
+],
+[
+"2cv1zk8k687",
+"I want five carrots."
+],
+[
+"shuhs2ksew",
+"I want five carrots,"
+],
+[
+"2g26nzitpkf",
+"I don't want any carrots. Put them back."
+],
+[
+"1oqn2qe1xvk",
+"Hello! I would like one strawberry."
+],
+[
+"27y2e5q4uwn",
+"Hello! I would like one strawberry,"
+],
+[
+"5799v6ff94",
+"one strawberry,"
+],
+[
+"2zbqa8cm0n",
+"and one strawberry."
+],
+[
+"goi5jz2dbu",
+"I want one strawberry."
+],
+[
+"ei9e4od1fh",
+"I want one strawberry,"
+],
+[
+"27jctm1llzt",
+"Hello! I would like two strawberries."
+],
+[
+"1ml6aiuuviq",
+"Hello! I would like two strawberries,"
+],
+[
+"1btk9ygcc0y",
+"two strawberries,"
+],
+[
+"1pvxc5vmr5o",
+"and two strawberries."
+],
+[
+"6ndgpky2er",
+"I want two strawberries."
+],
+[
+"1ubv7hzim3",
+"I want two strawberries,"
+],
+[
+"eh91ha41cf",
+"Hello! I would like three strawberries."
+],
+[
+"2deyhccv746",
+"Hello! I would like three strawberries,"
+],
+[
+"1lmmvhumfd9",
+"three strawberries,"
+],
+[
+"1a1vjc0b364",
+"and three strawberries."
+],
+[
+"2d9vbdk24kw",
+"I want three strawberries."
+],
+[
+"1wo0ytw6j4n",
+"I want three strawberries,"
+],
+[
+"10ld2n2tskf",
+"Hello! I would like four strawberries."
+],
+[
+"bwuzrkmil2",
+"Hello! I would like four strawberries,"
+],
+[
+"4evdcumcw4",
+"four strawberries,"
+],
+[
+"lsc3v76e86",
+"and four strawberries."
+],
+[
+"1rvf5pepvax",
+"I want four strawberries."
+],
+[
+"1lctd9qrir0",
+"I want four strawberries,"
+],
+[
+"161uyumlzwn",
+"Hello! I would like five strawberries."
+],
+[
+"s61bj0745y",
+"Hello! I would like five strawberries,"
+],
+[
+"1vk4mqewe5r",
+"five strawberries,"
+],
+[
+"ewernw98dn",
+"and five strawberries."
+],
+[
+"23rtpknwylx",
+"I want five strawberries."
+],
+[
+"1qf8udh2ypc",
+"I want five strawberries,"
+],
+[
+"f7l8lu8e0y",
+"I don't want any strawberries. Put them back."
+],
+[
+"1z3houab33u",
+"Hello! I would like one fish."
+],
+[
+"2a1w3n3wxwb",
+"Hello! I would like one fish,"
+],
+[
+"9mytkbpqbk",
+"one fish,"
+],
+[
+"17zqumtphzn",
+"and one fish."
+],
+[
+"ebsaglvwqx",
+"I want one fish."
+],
+[
+"1fzj90rsar8",
+"I want one fish,"
+],
+[
+"297p6h0zg8t",
+"Hello! I would like two fish."
+],
+[
+"23nt971c2r6",
+"Hello! I would like two fish,"
+],
+[
+"119ah3jx0by",
+"two fish,"
+],
+[
+"oknxwnwahg",
+"and two fish."
+],
+[
+"1m0x3zg5mxy",
+"I want two fish."
+],
+[
+"138xjrgxacn",
+"I want two fish,"
+],
+[
+"2c4pmo2po0g",
+"Hello! I would like three fish."
+],
+[
+"1aroy8q2j5r",
+"Hello! I would like three fish,"
+],
+[
+"kzwhuj4glc",
+"three fish,"
+],
+[
+"1jb3rw82i12",
+"and three fish."
+],
+[
+"15isfx5repx",
+"I want three fish."
+],
+[
+"if0zogqos1",
+"I want three fish,"
+],
+[
+"2fokvahmr64",
+"Hello! I would like four fish."
+],
+[
+"1ljyidl0idn",
+"Hello! I would like four fish,"
+],
+[
+"21fp5j6z6gg",
+"four fish,"
+],
+[
+"1hq5tdf9ssy",
+"and four fish."
+],
+[
+"nkbetz48wy",
+"I want four fish."
+],
+[
+"9b45bzowyb",
+"I want four fish,"
+],
+[
+"13nq8057q4l",
+"Hello! I would like five fish."
+],
+[
+"1m5wxwzcgw",
+"Hello! I would like five fish,"
+],
+[
+"a9jc77h2t9",
+"five fish,"
+],
+[
+"2k643jyi1s",
+"and five fish."
+],
+[
+"1vb7vt410g4",
+"I want five fish."
+],
+[
+"1c20a6469u1",
+"I want five fish,"
+],
+[
+"1ok7ldetbt2",
+"I don't want any fish. Put them back."
+],
+[
+"18j56orls8e",
+"Hello! I would like one egg."
+],
+[
+"2doidkq3tmp",
+"Hello! I would like one egg,"
+],
+[
+"2cr7tq5d4v4",
+"one egg,"
+],
+[
+"axixwxtncf",
+"and one egg."
+],
+[
+"vudakk0tls",
+"I want one egg."
+],
+[
+"259dyeus9il",
+"I want one egg,"
+],
+[
+"1eszgwt37r",
+"Hello! I would like two eggs."
+],
+[
+"617w53mtmu",
+"Hello! I would like two eggs,"
+],
+[
+"d5ck71krwc",
+"two eggs,"
+],
+[
+"27ovxzw3002",
+"and two eggs."
+],
+[
+"1edcqcopxb",
+"I want two eggs."
+],
+[
+"nabjdtsygo",
+"I want two eggs,"
+],
+[
+"xzh1fum3m2",
+"Hello! I would like three eggs."
+],
+[
+"1jl61dm0ygb",
+"Hello! I would like three eggs,"
+],
+[
+"tjbal3l822",
+"three eggs,"
+],
+[
+"12krkgk0ir0",
+"and three eggs."
+],
+[
+"xesg5wxslu",
+"I want three eggs."
+],
+[
+"2ffwtl8oy1d",
+"I want three eggs,"
+],
+[
+"29cf5zh13bi",
+"Hello! I would like four eggs."
+],
+[
+"1uz7drmfjph",
+"Hello! I would like four eggs,"
+],
+[
+"165kv027uge",
+"four eggs,"
+],
+[
+"2cqlbeho6m3",
+"and four eggs."
+],
+[
+"si6y3al7ny",
+"I want four eggs."
+],
+[
+"dfh9b34li5",
+"I want four eggs,"
+],
+[
+"27bqr95a9kz",
+"Hello! I would like five eggs."
+],
+[
+"1qa73l6tyto",
+"Hello! I would like five eggs,"
+],
+[
+"1niqfzcqm2o",
+"five eggs,"
+],
+[
+"257iibxgxv9",
+"and five eggs."
+],
+[
+"1q0vf5ufotk",
+"I want five eggs."
+],
+[
+"1xuosj37kob",
+"I want five eggs,"
+],
+[
+"m44exlolt1",
+"I don't want any eggs. Put them back."
+],
+[
+"2dxl5l7pvmr",
+"Hello! I would like one cupcake."
+],
+[
+"11hy3ojvfc8",
+"Hello! I would like one cupcake,"
+],
+[
+"1fxbq51psms",
+"one cupcake,"
+],
+[
+"u5dus9yhiu",
+"and one cupcake."
+],
+[
+"1415d8k1ty8",
+"I want one cupcake."
+],
+[
+"qwc0rgmnqj",
+"I want one cupcake,"
+],
+[
+"1bfgcwoweoj",
+"Hello! I would like two cupcakes."
+],
+[
+"lysfdyp324",
+"Hello! I would like two cupcakes,"
+],
+[
+"178hcq5tcsq",
+"two cupcakes,"
+],
+[
+"1kqns3jsufk",
+"and two cupcakes."
+],
+[
+"1aaumk8pxut",
+"I want two cupcakes."
+],
+[
+"o189c6pjdh",
+"I want two cupcakes,"
+],
+[
+"13hi0ls8184",
+"Hello! I would like three cupcakes."
+],
+[
+"53r643i1c6",
+"Hello! I would like three cupcakes,"
+],
+[
+"a4gymw5rhc",
+"three cupcakes,"
+],
+[
+"hrrpmjsfkp",
+"and three cupcakes."
+],
+[
+"179btdepufm",
+"I want three cupcakes."
+],
+[
+"7cjlknrx6t",
+"I want three cupcakes,"
+],
+[
+"4l962rudjv",
+"Hello! I would like four cupcakes."
+],
+[
+"bpn7xj35rk",
+"Hello! I would like four cupcakes,"
+],
+[
+"28ogy2ye54z",
+"four cupcakes,"
+],
+[
+"n2t5fsg6ww",
+"and four cupcakes."
+],
+[
+"14ynxiw29xu",
+"I want four cupcakes."
+],
+[
+"1tkbhmhnf37",
+"I want four cupcakes,"
+],
+[
+"1a6xin2uu2f",
+"Hello! I would like five cupcakes."
+],
+[
+"106keqs7bqs",
+"Hello! I would like five cupcakes,"
+],
+[
+"qhbrsht7oi",
+"five cupcakes,"
+],
+[
+"x58oyunvh7",
+"and five cupcakes."
+],
+[
+"17cbqm9mbi6",
+"I want five cupcakes."
+],
+[
+"nfgra5xlx9",
+"I want five cupcakes,"
+],
+[
+"w3j1d7gyxi",
+"I don't want any cupcakes. Put them back."
+],
+[
+"1yxoo65wzoe",
+"That is one euro. Put in the coins."
+],
+[
+"pho9c1ywnp",
+"That is two euros. Put in the coins."
+],
+[
+"ddleurgcpv",
+"That is three euros. Put in the coins."
+],
+[
+"zg6qt9ibv1",
+"That is four euros. Put in the coins."
+],
+[
+"jsqv4wu4ge",
+"That is five euros. Put in the coins."
+],
+[
+"1e12pqzedsa",
+"You need one euro more."
+],
+[
+"tsjg328lpb",
+"Take back one euro."
+],
+[
+"26zbuery2jq",
+"One euro. Just right! Thank you!"
+],
+[
+"tmogj5qyn1",
+"You need two euros more."
+],
+[
+"15hxxg0pafj",
+"Take back two euros."
+],
+[
+"11lywcyvh0x",
+"Two euros. Just right! Thank you!"
+],
+[
+"7b5vkh7tyz",
+"You need three euros more."
+],
+[
+"1einhr4hbu4",
+"Take back three euros."
+],
+[
+"2chdswkvlg8",
+"Three euros. Just right! Thank you!"
+],
+[
+"1hmtp8kanl6",
+"You need four euros more."
+],
+[
+"azfxpzl09k",
+"Take back four euros."
+],
+[
+"1vp1952chfx",
+"Four euros. Just right! Thank you!"
+],
+[
+"6bno716ar4",
+"You need five euros more."
+],
+[
+"1zk42y533rz",
+"Take back five euros."
+],
+[
+"22x6z6l9v0g",
+"Five euros. Just right! Thank you!"
+],
+[
+"i8zuvp2qyl",
+"You need six euros more."
+],
+[
+"190yvsv7juj",
+"Take back six euros."
+],
+[
+"1105h9v226d",
+"Six euros. Just right! Thank you!"
+],
+[
+"2eaxt4arepy",
+"You need seven euros more."
+],
+[
+"17f9tade51y",
+"Take back seven euros."
+],
+[
+"tseq4heooj",
+"Seven euros. Just right! Thank you!"
+],
+[
+"1nq8f9kf27d",
+"You need eight euros more."
+],
+[
+"pn7kye5pe5",
+"Take back eight euros."
+],
+[
+"q6tthzmchh",
+"Eight euros. Just right! Thank you!"
+],
+[
+"ahoxn0zgw4",
+"You need nine euros more."
+],
+[
+"15xga0lgt44",
+"Take back nine euros."
+],
+[
+"c6xc8b3rys",
+"Nine euros. Just right! Thank you!"
+],
+[
+"1irdc34cfln",
+"You need ten euros more."
+],
+[
+"233uqvhd5wn",
+"Take back ten euros."
+],
+[
+"15bbec8xbor",
+"Ten euros. Just right! Thank you!"
+],
+[
+"eaq4tl4y4u",
+"You need eleven euros more."
+],
+[
+"pb473t61sc",
+"Take back eleven euros."
+],
+[
+"2esoejdh0m3",
+"Eleven euros. Just right! Thank you!"
+],
+[
+"2bnuiinihd3",
+"You need twelve euros more."
+],
+[
+"u5kmyj8gnl",
+"Take back twelve euros."
+],
+[
+"61oc00uzgl",
+"Twelve euros. Just right! Thank you!"
+],
+[
+"26t6xts3i33",
+"You need thirteen euros more."
+],
+[
+"1clqxrmpbfv",
+"Take back thirteen euros."
+],
+[
+"2amecykqf3j",
+"Thirteen euros. Just right! Thank you!"
+],
+[
+"2051nvvdvxy",
+"You need fourteen euros more."
+],
+[
+"ij850h15zp",
+"Take back fourteen euros."
+],
+[
+"rujthub04k",
+"Fourteen euros. Just right! Thank you!"
+],
+[
+"2cv4biqtutz",
+"You need fifteen euros more."
+],
+[
+"10wa43wpw1r",
+"Take back fifteen euros."
+],
+[
+"tdzpkjuo9i",
+"Fifteen euros. Just right! Thank you!"
+],
+[
+"2fbiedxr57j",
+"You need sixteen euros more."
+],
+[
+"1mv0vdetdz0",
+"Take back sixteen euros."
+],
+[
+"4zpvgvfnyw",
+"Sixteen euros. Just right! Thank you!"
+],
+[
+"klm95zkl63",
+"You need seventeen euros more."
+],
+[
+"k15be0315m",
+"Take back seventeen euros."
+],
+[
+"7wto89yd3f",
+"Seventeen euros. Just right! Thank you!"
+],
+[
+"20g3l3v93yq",
+"You need eighteen euros more."
+],
+[
+"1jm2q7byxrs",
+"Take back eighteen euros."
+],
+[
+"19mtumr447d",
+"Eighteen euros. Just right! Thank you!"
+],
+[
+"cy9m32o7cu",
+"You need nineteen euros more."
+],
+[
+"1diw9f1fr6",
+"Take back nineteen euros."
+],
+[
+"1ud7e6f1e6k",
+"Nineteen euros. Just right! Thank you!"
+],
+[
+"1yvgwpii011",
+"You need twenty euros more."
+],
+[
+"lzc67j7jqj",
+"Take back twenty euros."
+],
+[
+"28twea8sb7o",
+"Twenty euros. Just right! Thank you!"
+],
+[
+"yh1npothhq",
+"You need twenty-one euros more."
+],
+[
+"1f5xdiht86p",
+"Take back twenty-one euros."
+],
+[
+"1cbqt2ed9ll",
+"You need twenty-two euros more."
+],
+[
+"qbq5kau84c",
+"Take back twenty-two euros."
+],
+[
+"1stpxsxh3rs",
+"You need twenty-three euros more."
+],
+[
+"1jgc2ye1bb1",
+"Take back twenty-three euros."
+],
+[
+"otp01lakhy",
+"You need twenty-four euros more."
+],
+[
+"ilpby9bgb3",
+"Take back twenty-four euros."
+],
+[
+"jxdmcaetzt",
+"You need twenty-five euros more."
+],
+[
+"718mlzyhk5",
+"Take back twenty-five euros."
+],
+[
+"1b1rup02rzr",
+"You need twenty-six euros more."
+],
+[
+"p31cuhogs5",
+"Take back twenty-six euros."
+],
+[
+"13bq9nibkv7",
+"You need twenty-seven euros more."
+],
+[
+"ji9cx4fi06",
+"Take back twenty-seven euros."
+],
+[
+"hr6b8r2s49",
+"You need twenty-eight euros more."
+],
+[
+"2ce9orfhol3",
+"Take back twenty-eight euros."
+],
+[
+"27gw3006q3c",
+"You need twenty-nine euros more."
+],
+[
+"16trwpljho3",
+"Take back twenty-nine euros."
+],
+[
+"r3bozzqu9z",
+"You need thirty euros more."
+],
+[
+"22623cmw0vc",
+"Take back thirty euros."
+],
+[
+"2bf8p6dgvsj",
+"twenty-one"
+],
+[
+"w8z0gyaxc7",
+"twenty-two"
+],
+[
+"1ar9lwi3smr",
+"twenty-three"
+],
+[
+"9ggbqxahxc",
+"twenty-four"
+],
+[
+"3k45wxr970",
+"twenty-five"
+],
+[
+"kq7xatvrlh",
+"twenty-six"
+],
+[
+"2831ixc56q0",
+"twenty-seven"
+],
+[
+"mlgh5sflmo",
+"twenty-eight"
+],
+[
+"1s0gszxzun1",
+"twenty-nine"
+],
+[
+"109gnilslbc",
+"thirty"
+],
+[
+"21axyrbwshj",
+"How much is it all together? Add it up and put in the money."
+],
+[
+"r4mj0si6pw",
+"Not enough yet. Add some more."
+],
+[
+"17c7z0gz4uq",
+"That is too much. Take some back."
+],
+[
+"1s8b5lma125",
+"You served ten customers!"
+],
+[
+"v4iqpuqt41",
+"Bloop Shop"
+]
+]
+},
+"bloop-paths": {
+"bg": [
+[
+"1viy1xllo70",
+"едно"
+],
+[
+"2aqkd22o3u",
+"две"
+],
+[
+"s1hjewvlb7",
+"три"
+],
+[
+"lj01q7rzry",
+"четири"
+],
+[
+"148njuzf3st",
+"пет"
+],
+[
+"2a7k89hpeg9",
+"нагоре"
+],
+[
+"nqilrife6z",
+"надолу"
+],
+[
+"10gk4f9ksy2",
+"наляво"
+],
+[
+"l2u1d0va7",
+"надясно"
+],
+[
+"1gbrmufhwia",
+"Тук има малко място за стрелки. Докосни стрелка, за да се повтори: два пъти, три пъти, до пет."
+],
+[
+"186w1ept4q7",
+"Нареди стрелки, за да събере Блуп всички звезди. После натисни червеното копче."
+],
+[
+"ai8lynf9xd",
+"Нареди стрелки, за да стигне Блуп до звездата. После натисни червеното копче."
+],
+[
+"1smoiwfttku",
+"Опа, дърво! Поправи червената стрелка."
+],
+[
+"23hgxlazjhu",
+"Цоп! Вода. Поправи червената стрелка."
+],
+[
+"v1qqyiuxuk",
+"Почти! Остана още звезда. Добави или смени стрелки."
+],
+[
+"z8yxse1s2q",
+"Браво! Намери пътя!"
+],
+[
+"19gtp8ipl0r",
+"Премина през всички пътеки!"
+],
+[
+"264j7lshmt",
+"Няма повече място. Докосни стрелка, за да се повтори."
+],
+[
+"dykc9scf8n",
+"Няма повече място. Махни някоя стрелка."
+],
+[
+"uq9j6x1ef1",
+"Пътеките на Блуп"
+]
+],
+"en": [
+[
+"oyna1dtzo2",
+"one"
+],
+[
+"136fk41lc3g",
+"two"
+],
+[
+"1j6c3xpl32",
+"three"
+],
+[
+"rsur833cov",
+"four"
+],
+[
+"a0wz503jjw",
+"five"
+],
+[
+"g3dgyd02ke",
+"up"
+],
+[
+"lr3d4qlil7",
+"down"
+],
+[
+"1ntij1kuiic",
+"left"
+],
+[
+"24nhw5ftfkv",
+"right"
+],
+[
+"1eb5efo38po",
+"There is little room for arrows here. Tap an arrow to repeat it: two times, three times, up to five."
+],
+[
+"1c2iburdcd6",
+"Line up arrows so Bloop can collect all the stars. Then press the red button."
+],
+[
+"11usni2z0gi",
+"Line up arrows to take Bloop to the star. Then press the red button."
+],
+[
+"1wf2imnwhce",
+"Oops, a tree! Fix the red arrow."
+],
+[
+"1tppm2hjn4l",
+"Splash! Water. Fix the red arrow."
+],
+[
+"r2vjmvy6e8",
+"Nearly! There is still a star left. Add or change some arrows."
+],
+[
+"2ftb0nf9b5n",
+"Well done! You found the way!"
+],
+[
+"1hjfge63xct",
+"You finished every path!"
+],
+[
+"1vqi6pidjmi",
+"No more room. Tap an arrow to repeat it."
+],
+[
+"2b19m30ywtu",
+"No more room. Take an arrow away."
+],
+[
+"5wyxsnlr64",
+"Bloop Paths"
+]
+]
+},
+"letter-reef": {
+"bg": [
+[
+"2nfppd7yqr",
+"Това е лъв."
+],
+[
+"13qlez3t1ew",
+"лъв!"
+],
+[
+"1o6hbhdrxgf",
+"Това е мед."
+],
+[
+"1nf8hbmd6oi",
+"мед!"
+],
+[
+"1uwt0cebkj",
+"Това е нос."
+],
+[
+"24woivbvkbc",
+"нос!"
+],
+[
+"26orw978m7a",
+"Това е сок."
+],
+[
+"24v7o2krpbv",
+"сок!"
+],
+[
+"21biomjpmwo",
+"Това е кон."
+],
+[
+"10g1r6qxazw",
+"кон!"
+],
+[
+"23uk78jxxtt",
+"Това е рак."
+],
+[
+"7a2401u4bf",
+"рак!"
+],
+[
+"1qy2dsqowiu",
+"Това е зъб."
+],
+[
+"p8712y002m",
+"зъб!"
+],
+[
+"rflw6t89wa",
+"Това е око."
+],
+[
+"8x60nsl7qa",
+"око!"
+],
+[
+"13u36lyqba2",
+"Това е ухо."
+],
+[
+"bdi09a7d9h",
+"ухо!"
+],
+[
+"1lwu1gk41gj",
+"Това е дъга."
+],
+[
+"28hmqqwhxpa",
+"дъга!"
+],
+[
+"wxdm931nol",
+"Това е риба."
+],
+[
+"lh7s12x57c",
+"риба!"
+],
+[
+"lfsnaknqjc",
+"Това е жаба."
+],
+[
+"8046s2kt0j",
+"жаба!"
+],
+[
+"1jph0exxzg5",
+"Това е коза."
+],
+[
+"1g4vgloa4ea",
+"коза!"
+],
+[
+"u9o2xz1rai",
+"Това е пица."
+],
+[
+"2il6ur3p1k",
+"пица!"
+],
+[
+"1zjlv6putor",
+"Това е луна."
+],
+[
+"25sh8kqfj0",
+"луна!"
+],
+[
+"1ptqzmcn5q4",
+"Това е роза."
+],
+[
+"1khmyyoyva4",
+"роза!"
+],
+[
+"1mrpblv0koh",
+"Това е куче."
+],
+[
+"tcoo4d5x8o",
+"куче!"
+],
+[
+"24j9me7smjy",
+"Това е слон."
+],
+[
+"v8icsg7wrz",
+"слон!"
+],
+[
+"24644eow0hf",
+"Това е влак."
+],
+[
+"vvfde2w77t",
+"влак!"
+],
+[
+"1s2wpb1ss3o",
+"Това е кола."
+],
+[
+"1t0200lpld9",
+"кола!"
+],
+[
+"12a1sbuzgt2",
+"Това е гъба."
+],
+[
+"oukjamkisq",
+"гъба!"
+],
+[
+"vuwaeffe0",
+"Това е ключ."
+],
+[
+"1epz1c3uoed",
+"ключ!"
+],
+[
+"1na2yx4x320",
+"Това е яйце."
+],
+[
+"1tpc6462hh",
+"яйце!"
+],
+[
+"l4ngyvmfjd",
+"Това е котка."
+],
+[
+"25ckuizp3hc",
+"котка!"
+],
+[
+"c3c8zhaqyp",
+"Това е торта."
+],
+[
+"2ejktge2z2m",
+"торта!"
+],
+[
+"d162j0wwdb",
+"Това е лодка."
+],
+[
+"227xm53dwh4",
+"лодка!"
+],
+[
+"1fkhpejo8ar",
+"Това е крава."
+],
+[
+"j1yw6u5lz",
+"крава!"
+],
+[
+"l3fqotrgar",
+"Това е банан."
+],
+[
+"1gkrp3k285t",
+"банан!"
+],
+[
+"1qjspc9dn3k",
+"Това е круша."
+],
+[
+"ds86y6jv8j",
+"круша!"
+],
+[
+"zg8489oo3f",
+"Това е цвете."
+],
+[
+"1mdmi82gjvv",
+"цвете!"
+],
+[
+"1uj514bjk89",
+"Това е къща."
+],
+[
+"5aqix79fte",
+"къща!"
+],
+[
+"1869vw6yxke",
+"Това е ябълка."
+],
+[
+"2028augk6t9",
+"ябълка!"
+],
+[
+"1dcx47e7kwf",
+"Това е звезда."
+],
+[
+"k5m73aevz4",
+"звезда!"
+],
+[
+"kludch33iy",
+"Това е морков."
+],
+[
+"1wn3a4pubva",
+"морков!"
+],
+[
+"1z21vl9pejp",
+"Това е ракета."
+],
+[
+"2ktb149yim",
+"ракета!"
+],
+[
+"w80d2voev8",
+"Това е чадър."
+],
+[
+"vtr4ytdepq",
+"чадър!"
+],
+[
+"drefqzdy87",
+"а"
+],
+[
+"qumq9rmff1",
+"Намери буквата а."
+],
+[
+"t5a9b3epqz",
+"Това е а."
+],
+[
+"1nz84eq5bx3",
+"Търсим а."
+],
+[
+"20bean0bbo8",
+"бъ"
+],
+[
+"230ptzcaxg5",
+"Намери буквата бъ."
+],
+[
+"27r5o17od8k",
+"Това е бъ."
+],
+[
+"1hzw0oqhclo",
+"Търсим бъ."
+],
+[
+"1ze7ucr8lr0",
+"въ"
+],
+[
+"202eih9n68e",
+"Намери буквата въ."
+],
+[
+"ylly5qvk8l",
+"Това е въ."
+],
+[
+"2b84lm3ce2t",
+"Търсим въ."
+],
+[
+"2aiu8zou241",
+"гъ"
+],
+[
+"11p7d2yqf9r",
+"Намери буквата гъ."
+],
+[
+"o4vcr9jpsm",
+"Това е гъ."
+],
+[
+"ao16to4igr",
+"Търсим гъ."
+],
+[
+"ffm8f7nmp9",
+"дъ"
+],
+[
+"20ntgx42e40",
+"Намери буквата дъ."
+],
+[
+"oop0emxjcs",
+"Това е дъ."
+],
+[
+"6ajstedpxg",
+"Търсим дъ."
+],
+[
+"1ma51yljrks",
+"е"
+],
+[
+"apk0tyg3zc",
+"Намери буквата е."
+],
+[
+"2dzcb8cd83m",
+"Това е е."
+],
+[
+"cuoqaq9w95",
+"Търсим е."
+],
+[
+"sj6seb0565",
+"жъ"
+],
+[
+"23dgao9sqdb",
+"Намери буквата жъ."
+],
+[
+"18riqwubrws",
+"Това е жъ."
+],
+[
+"2937v5kgo3l",
+"Търсим жъ."
+],
+[
+"252cjtzm0rc",
+"зъ"
+],
+[
+"1ykkfpadsev",
+"Намери буквата зъ."
+],
+[
+"b7a3pouomt",
+"Това е зъ."
+],
+[
+"1adg440722u",
+"Търсим зъ."
+],
+[
+"122fvlo4uo8",
+"и"
+],
+[
+"6nx4qb7wee",
+"Намери буквата и."
+],
+[
+"14stnxfbqxm",
+"Това е и."
+],
+[
+"4u2o4c491b",
+"Търсим и."
+],
+[
+"10u927hcxip",
+"и кратко"
+],
+[
+"mq7er9hry9",
+"Намери буквата и кратко."
+],
+[
+"oo8oha8354",
+"Това е и кратко."
+],
+[
+"1tena389wwi",
+"Търсим и кратко."
+],
+[
+"wbbuhljfeg",
+"къ"
+],
+[
+"178qmg7vwf",
+"Намери буквата къ."
+],
+[
+"16qj3yxcnp8",
+"Това е къ."
+],
+[
+"1xtp9swx3ua",
+"Търсим къ."
+],
+[
+"1bgd9rxf7j4",
+"лъ"
+],
+[
+"26pvu8xp107",
+"Намери буквата лъ."
+],
+[
+"8edobvmsnt",
+"Това е лъ."
+],
+[
+"u13wh6jifp",
+"Търсим лъ."
+],
+[
+"r1rltjr732",
+"мъ"
+],
+[
+"12vzhzfv5st",
+"Намери буквата мъ."
+],
+[
+"jnf0mcwuuz",
+"Това е мъ."
+],
+[
+"gtzw1fo2jn",
+"Търсим мъ."
+],
+[
+"29tpmiln84p",
+"нъ"
+],
+[
+"g7v4c7f6de",
+"Намери буквата нъ."
+],
+[
+"1rom9byfjw2",
+"Това е нъ."
+],
+[
+"cgwig5yaz7",
+"Търсим нъ."
+],
+[
+"lkdj1rzwqj",
+"о"
+],
+[
+"1pxiwwlhjqt",
+"Намери буквата о."
+],
+[
+"1w7rnfyqpg9",
+"Това е о."
+],
+[
+"2161r0fyzth",
+"Търсим о."
+],
+[
+"5p2ks87n0s",
+"пъ"
+],
+[
+"105pnf6uj7u",
+"Намери буквата пъ."
+],
+[
+"1m5gmawlbo4",
+"Това е пъ."
+],
+[
+"aibc0ucff1",
+"Търсим пъ."
+],
+[
+"29agq1ooheh",
+"ръ"
+],
+[
+"rs5waxr3uo",
+"Намери буквата ръ."
+],
+[
+"ljw2m3a1jy",
+"Това е ръ."
+],
+[
+"21dtatr6nvz",
+"Търсим ръ."
+],
+[
+"1b2codfbcrn",
+"съ"
+],
+[
+"15zfg1bhcms",
+"Намери буквата съ."
+],
+[
+"124mb935ehn",
+"Това е съ."
+],
+[
+"1voq1i8eekd",
+"Търсим съ."
+],
+[
+"sh2gv08x41",
+"тъ"
+],
+[
+"1h7m4nu02n8",
+"Намери буквата тъ."
+],
+[
+"21x4t2frdcx",
+"Това е тъ."
+],
+[
+"148pbgyjkld",
+"Търсим тъ."
+],
+[
+"wwxrfkur4f",
+"у"
+],
+[
+"2qgp7tnel4",
+"Намери буквата у."
+],
+[
+"22wtds9ta6t",
+"Това е у."
+],
+[
+"iv8nds5df3",
+"Търсим у."
+],
+[
+"1r38dmmf8pz",
+"фъ"
+],
+[
+"8nh5t0m6au",
+"Намери буквата фъ."
+],
+[
+"uqlbpk263r",
+"Това е фъ."
+],
+[
+"1cajdyz6t89",
+"Търсим фъ."
+],
+[
+"umjti6vxmy",
+"хъ"
+],
+[
+"1tg6zcqi3an",
+"Намери буквата хъ."
+],
+[
+"2g949nfp44z",
+"Това е хъ."
+],
+[
+"235cep3k843",
+"Търсим хъ."
+],
+[
+"298tz3282so",
+"цъ"
+],
+[
+"njo0jnuwzr",
+"Намери буквата цъ."
+],
+[
+"19zrijeej4b",
+"Това е цъ."
+],
+[
+"1w8sldonb82",
+"Търсим цъ."
+],
+[
+"di5hjpjd69",
+"чъ"
+],
+[
+"26snk1ze5gi",
+"Намери буквата чъ."
+],
+[
+"787z2l76yj",
+"Това е чъ."
+],
+[
+"11ymnqe7mi8",
+"Търсим чъ."
+],
+[
+"eywkw547x5",
+"шъ"
+],
+[
+"xmtic8setu",
+"Намери буквата шъ."
+],
+[
+"24hjs1pqr3v",
+"Това е шъ."
+],
+[
+"1f4y7taisuk",
+"Търсим шъ."
+],
+[
+"1hm7ghu391o",
+"щъ"
+],
+[
+"wxhtoscl47",
+"Намери буквата щъ."
+],
+[
+"cn0bsa6cvp",
+"Това е щъ."
+],
+[
+"riwr9dmkf8",
+"Търсим щъ."
+],
+[
+"1ttjr91aam5",
+"ъ"
+],
+[
+"1yo8jni8eid",
+"Намери буквата ъ."
+],
+[
+"bmswoxjsdr",
+"Това е ъ."
+],
+[
+"15xexethto4",
+"Търсим ъ."
+],
+[
+"2796ctblg4o",
+"ю"
+],
+[
+"27z3mp73kyo",
+"Намери буквата ю."
+],
+[
+"1uln3zry5e0",
+"Това е ю."
+],
+[
+"1a459358fqt",
+"Търсим ю."
+],
+[
+"px577gd919",
+"я"
+],
+[
+"lqrzcwogwr",
+"Намери буквата я."
+],
+[
+"k2q361qb4y",
+"Това е я."
+],
+[
+"8zn88i70tv",
+"Търсим я."
+],
+[
+"h209z72yfu",
+"Написа осем думи!"
+],
+[
+"14dy32nhxu9",
+"Рифът на буквите"
+]
+],
+"en": [
+[
+"1satkfns3qd",
+"This is: cat."
+],
+[
+"xgrttywrcl",
+"cat!"
+],
+[
+"1ws8jaf53sg",
+"This is: dog."
+],
+[
+"17icu07yds6",
+"dog!"
+],
+[
+"d0zf8o6p0j",
+"This is: sun."
+],
+[
+"1065jttisej",
+"sun!"
+],
+[
+"11ry5aw6ggg",
+"This is: pig."
+],
+[
+"1oijusv781t",
+"pig!"
+],
+[
+"iyrrzd9yi8",
+"This is: bee."
+],
+[
+"82jmixmpfa",
+"bee!"
+],
+[
+"rzukvss8u5",
+"This is: key."
+],
+[
+"9jzoty0pu7",
+"key!"
+],
+[
+"pquy3awfrk",
+"This is: egg."
+],
+[
+"1qgdq6ew0i8",
+"egg!"
+],
+[
+"m6fueqbgpg",
+"This is: car."
+],
+[
+"29r3y33jmzt",
+"car!"
+],
+[
+"14r2j6fifps",
+"This is: cow."
+],
+[
+"4sf06k9qx",
+"cow!"
+],
+[
+"1qy8mv7sml8",
+"This is: fox."
+],
+[
+"24qs1kxcrbv",
+"fox!"
+],
+[
+"1bs80mxtt4u",
+"This is: ant."
+],
+[
+"1w48mnqpoa6",
+"ant!"
+],
+[
+"10kyhtg5179",
+"This is: bus."
+],
+[
+"qf81r7niji",
+"bus!"
+],
+[
+"2fsumw9mek6",
+"This is: fish."
+],
+[
+"1xjgguwy786",
+"fish!"
+],
+[
+"e8o6j90bxu",
+"This is: frog."
+],
+[
+"br66y5zt7o",
+"frog!"
+],
+[
+"2dkdxyjke8o",
+"This is: moon."
+],
+[
+"iib3gukyry",
+"moon!"
+],
+[
+"1v8ghuobkpk",
+"This is: star."
+],
+[
+"hqf5p8ebjq",
+"star!"
+],
+[
+"2alt2u6um65",
+"This is: cake."
+],
+[
+"2265om18tmj",
+"cake!"
+],
+[
+"2dumyylk3g1",
+"This is: duck."
+],
+[
+"1hscllpg1ui",
+"duck!"
+],
+[
+"23hhbak5gno",
+"This is: bear."
+],
+[
+"1gecg5xixgu",
+"bear!"
+],
+[
+"1qnz191hlb",
+"This is: lion."
+],
+[
+"awhddgiuoq",
+"lion!"
+],
+[
+"2fq5gb1aqhu",
+"This is: boat."
+],
+[
+"2g3dl2ca79f",
+"boat!"
+],
+[
+"359iyad0oy",
+"This is: tree."
+],
+[
+"e96wxxgroo",
+"tree!"
+],
+[
+"11diqelri9l",
+"This is: rose."
+],
+[
+"1sdjiul89rr",
+"rose!"
+],
+[
+"rgv7ljn8yh",
+"This is: goat."
+],
+[
+"2e65jo9zjuk",
+"goat!"
+],
+[
+"1er2n9j1tge",
+"This is: apple."
+],
+[
+"2doag9pabir",
+"apple!"
+],
+[
+"1h6695suwyq",
+"This is: horse."
+],
+[
+"tofgyawdwp",
+"horse!"
+],
+[
+"b09fi2xtpf",
+"This is: snail."
+],
+[
+"1v26ozpglqh",
+"snail!"
+],
+[
+"1dz05h228tp",
+"This is: pizza."
+],
+[
+"449ihclkym",
+"pizza!"
+],
+[
+"2acht14cqgd",
+"This is: house."
+],
+[
+"2d9i3elczs0",
+"house!"
+],
+[
+"1zhmng19fr4",
+"This is: train."
+],
+[
+"zs4dgxxi7k",
+"train!"
+],
+[
+"4p1erybrh5",
+"This is: banana."
+],
+[
+"2ff8iqzc5jc",
+"banana!"
+],
+[
+"1q8x7uspv5l",
+"This is: carrot."
+],
+[
+"18z0t4pnc7u",
+"carrot!"
+],
+[
+"5mh82esd4x",
+"This is: flower."
+],
+[
+"2esa240hx5q",
+"flower!"
+],
+[
+"4wlthzexly",
+"This is: rocket."
+],
+[
+"ta1tcwhdl7",
+"rocket!"
+],
+[
+"8yp79daf5u",
+"ay"
+],
+[
+"1f4hylkb8m0",
+"Find the letter ay."
+],
+[
+"xnixl1vmtz",
+"That is ay."
+],
+[
+"1407ziphrx5",
+"We need ay."
+],
+[
+"29pddcrxo1v",
+"bee"
+],
+[
+"1lwot04w1uy",
+"Find the letter bee."
+],
+[
+"1knr8xxts56",
+"That is bee."
+],
+[
+"280egh7akcp",
+"We need bee."
+],
+[
+"1a64jfnkku5",
+"see"
+],
+[
+"1vqfisp0mou",
+"Find the letter see."
+],
+[
+"1fxchr2ts19",
+"That is see."
+],
+[
+"c5pohhq0h0",
+"We need see."
+],
+[
+"ja6fjqx5g8",
+"dee"
+],
+[
+"y16u6rebmy",
+"Find the letter dee."
+],
+[
+"p9bgdqimom",
+"That is dee."
+],
+[
+"pzw0wikhi5",
+"We need dee."
+],
+[
+"2bs8cl0p3bf",
+"ee"
+],
+[
+"29xc2qqgqw1",
+"Find the letter ee."
+],
+[
+"lexxaj2mwl",
+"That is ee."
+],
+[
+"49hax782yc",
+"We need ee."
+],
+[
+"pa9e0v50n1",
+"eff"
+],
+[
+"lfjoppl42k",
+"Find the letter eff."
+],
+[
+"2aoqil7wmnj",
+"That is eff."
+],
+[
+"ehrlz9wo0v",
+"We need eff."
+],
+[
+"1v43rrxdalh",
+"gee"
+],
+[
+"mkj4r8p9ao",
+"Find the letter gee."
+],
+[
+"netsqh92al",
+"That is gee."
+],
+[
+"1gxljdtv5u2",
+"We need gee."
+],
+[
+"bxql4i45zr",
+"aitch"
+],
+[
+"16jhlt6658x",
+"Find the letter aitch."
+],
+[
+"ik3n6t5vby",
+"That is aitch."
+],
+[
+"1uif7i8dnm9",
+"We need aitch."
+],
+[
+"2cc9bnko78c",
+"eye"
+],
+[
+"1f01dxflbgr",
+"Find the letter eye."
+],
+[
+"18a63rfo2rg",
+"That is eye."
+],
+[
+"1akk27v4uko",
+"We need eye."
+],
+[
+"1322su2eh9g",
+"jay"
+],
+[
+"1zuqogjeher",
+"Find the letter jay."
+],
+[
+"1brxj3x22fq",
+"That is jay."
+],
+[
+"1zd1g2f25di",
+"We need jay."
+],
+[
+"ta17pg7s12",
+"kay"
+],
+[
+"16kt6263pym",
+"Find the letter kay."
+],
+[
+"1o3zz4dltzg",
+"That is kay."
+],
+[
+"718l3rolkw",
+"We need kay."
+],
+[
+"fzme002goo",
+"ell"
+],
+[
+"29r37vk2m00",
+"Find the letter ell."
+],
+[
+"1aj4wr7cul5",
+"That is ell."
+],
+[
+"27u9kf570xg",
+"We need ell."
+],
+[
+"1j47oj7o12d",
+"em"
+],
+[
+"di8pksge4t",
+"Find the letter em."
+],
+[
+"1k4xtai7yh4",
+"That is em."
+],
+[
+"nwi7v85e9v",
+"We need em."
+],
+[
+"1jqnu9h4703",
+"en"
+],
+[
+"174ldpp94yx",
+"Find the letter en."
+],
+[
+"18wvwp1h8xd",
+"That is en."
+],
+[
+"1byeio9kmuc",
+"We need en."
+],
+[
+"1jwb8fsu7kg",
+"oh"
+],
+[
+"21sonbd4iqw",
+"Find the letter oh."
+],
+[
+"n7bsni39j0",
+"That is oh."
+],
+[
+"1l4ketesdfv",
+"We need oh."
+],
+[
+"13rne3sn9l1",
+"pee"
+],
+[
+"6yqbk1ijo8",
+"Find the letter pee."
+],
+[
+"1e783mv561b",
+"That is pee."
+],
+[
+"1ugp3qlc6n",
+"We need pee."
+],
+[
+"17x2ejz4k9n",
+"cue"
+],
+[
+"ei8a70m41r",
+"Find the letter cue."
+],
+[
+"1wwdjftd4vk",
+"That is cue."
+],
+[
+"2gibln333c4",
+"We need cue."
+],
+[
+"1k139x866xo",
+"are"
+],
+[
+"1nnz3nbplm3",
+"Find the letter are."
+],
+[
+"57umwwupr0",
+"That is are."
+],
+[
+"1zgdcc5g4uh",
+"We need are."
+],
+[
+"1u5sno03ep9",
+"ess"
+],
+[
+"5ligd02azj",
+"Find the letter ess."
+],
+[
+"1gh0jfzdbb3",
+"That is ess."
+],
+[
+"1f61o4quiy2",
+"We need ess."
+],
+[
+"17lsey3iii0",
+"tee"
+],
+[
+"2fswe4fxd3o",
+"Find the letter tee."
+],
+[
+"l3rbcof5du",
+"That is tee."
+],
+[
+"zv1n1fbsc3",
+"We need tee."
+],
+[
+"r9c3kkezmv",
+"you"
+],
+[
+"fnxnq3uql1",
+"Find the letter you."
+],
+[
+"18o2k7ha49m",
+"That is you."
+],
+[
+"10hb4h0fgdg",
+"We need you."
+],
+[
+"25k3it65pqs",
+"vee"
+],
+[
+"1atxf59kctm",
+"Find the letter vee."
+],
+[
+"6o93tjajb",
+"That is vee."
+],
+[
+"8omn6y2f2v",
+"We need vee."
+],
+[
+"zt6is43ha2",
+"double you"
+],
+[
+"23cll624ohk",
+"Find the letter double you."
+],
+[
+"1aq76q47qfh",
+"That is double you."
+],
+[
+"tr65b8h3rb",
+"We need double you."
+],
+[
+"1rbqzx4thw0",
+"ex"
+],
+[
+"1x59d6a7voc",
+"Find the letter ex."
+],
+[
+"un0804i4j4",
+"That is ex."
+],
+[
+"1bqbfctx12z",
+"We need ex."
+],
+[
+"f4u1e0g5qy",
+"why"
+],
+[
+"1l33hbkenxd",
+"Find the letter why."
+],
+[
+"1m6hbbr2vwr",
+"That is why."
+],
+[
+"h025l8y3sr",
+"We need why."
+],
+[
+"u45xpdsemt",
+"zed"
+],
+[
+"pasusytd6q",
+"Find the letter zed."
+],
+[
+"2f708kis9zr",
+"That is zed."
+],
+[
+"1m58dvdsrgz",
+"We need zed."
+],
+[
+"10lgtpbyd69",
+"You spelled eight words!"
+],
+[
+"hbwzwggrs",
+"Letter Reef"
+]
+]
+},
+"bridge-builders": {
+"bg": [
+[
+"1viy1xllo70",
+"едно"
+],
+[
+"2aqkd22o3u",
+"две"
+],
+[
+"s1hjewvlb7",
+"три"
+],
+[
+"lj01q7rzry",
+"четири"
+],
+[
+"148njuzf3st",
+"пет"
+],
+[
+"76g9e5gq4m",
+"шест"
+],
+[
+"zdss0wihss",
+"седем"
+],
+[
+"zsxd67uqc8",
+"осем"
+],
+[
+"91b7rge3aj",
+"девет"
+],
+[
+"tz6bcq2yfm",
+"десет"
+],
+[
+"1ouxl2frkk1",
+"единайсет"
+],
+[
+"2dqn6brjaei",
+"дванайсет"
+],
+[
+"g1tayg11q5",
+"тринайсет"
+],
+[
+"2enby0mvmm1",
+"четиринайсет"
+],
+[
+"94co0qc7ls",
+"петнайсет"
+],
+[
+"13n9cxw5xb6",
+"шестнайсет"
+],
+[
+"8fnoqsygsg",
+"седемнайсет"
+],
+[
+"q3y4zf7x41",
+"осемнайсет"
+],
+[
+"7l1mjxp2pg",
+"деветнайсет"
+],
+[
+"w3vnqaspk2",
+"двайсет"
+],
+[
+"23kmd6xcx8e",
+"Дупката е едно блокче."
+],
+[
+"tkxbaorjay",
+"Остава място за още едно блокче."
+],
+[
+"8u10l5veiv",
+"Остава място за едно блокче."
+],
+[
+"bdlwaf7wrl",
+"едно плюс"
+],
+[
+"157wkg7pigd",
+"е едно!"
+],
+[
+"vsedhem7xd",
+"Дупката е две блокчета."
+],
+[
+"21qno521vjj",
+"Остава място за още две блокчета."
+],
+[
+"dsrd18bgvj",
+"Остава място за две блокчета."
+],
+[
+"1oicy88nkrz",
+"две плюс"
+],
+[
+"1kavl275b4v",
+"е две!"
+],
+[
+"1kpd9hsh66s",
+"Дупката е три блокчета."
+],
+[
+"a6wv5mrby7",
+"Остава място за още три блокчета."
+],
+[
+"23di16imyfh",
+"Остава място за три блокчета."
+],
+[
+"1p3y6t3rssj",
+"три плюс"
+],
+[
+"9dazcq1ko",
+"е три!"
+],
+[
+"1uy12uurn3o",
+"Дупката е четири блокчета."
+],
+[
+"1g1kno4wwzy",
+"Остава място за още четири блокчета."
+],
+[
+"ks77kvmmvt",
+"Остава място за четири блокчета."
+],
+[
+"z1q3ae104v",
+"четири плюс"
+],
+[
+"a46u7g01zd",
+"е четири!"
+],
+[
+"1etv2ja1h95",
+"Дупката е пет блокчета."
+],
+[
+"5rd51qf8zi",
+"Остава място за още пет блокчета."
+],
+[
+"1yenfv211i2",
+"Остава място за пет блокчета."
+],
+[
+"25sf7reyvgi",
+"пет плюс"
+],
+[
+"1sq9843lak0",
+"е пет!"
+],
+[
+"2acex8tt2vu",
+"Дупката е шест блокчета."
+],
+[
+"2fnhbj8prcr",
+"Остава място за още шест блокчета."
+],
+[
+"rlv9fbq2oi",
+"Остава място за шест блокчета."
+],
+[
+"375zyu8mm4",
+"шест плюс"
+],
+[
+"d0k3rgfyrc",
+"е шест!"
+],
+[
+"20k4k31ro0q",
+"Дупката е седем блокчета."
+],
+[
+"215say5c34g",
+"Остава място за още седем блокчета."
+],
+[
+"1q6qtbmj3ci",
+"Остава място за седем блокчета."
+],
+[
+"ryvv1kfwgq",
+"седем плюс"
+],
+[
+"2g1btyh1xjg",
+"е седем!"
+],
+[
+"1in0eich11v",
+"Дупката е осем блокчета."
+],
+[
+"7cxdv7c316",
+"Остава място за още осем блокчета."
+],
+[
+"2ajk3we6tfv",
+"Остава място за осем блокчета."
+],
+[
+"1gxdu2c9745",
+"осем плюс"
+],
+[
+"1o1i9kxeoun",
+"е осем!"
+],
+[
+"zjj0s60d1s",
+"Дупката е девет блокчета."
+],
+[
+"ldvjuxads2",
+"Остава място за още девет блокчета."
+],
+[
+"w83c9tcsln",
+"Остава място за девет блокчета."
+],
+[
+"yll0g7ko1e",
+"девет плюс"
+],
+[
+"2317duxrec3",
+"е девет!"
+],
+[
+"24dwrv6yo04",
+"Дупката е десет блокчета."
+],
+[
+"75qtk21b6o",
+"Остава място за още десет блокчета."
+],
+[
+"1d5bdor6u7e",
+"Остава място за десет блокчета."
+],
+[
+"4fd1rwarc7",
+"десет плюс"
+],
+[
+"xikc7d1nm0",
+"е десет!"
+],
+[
+"1bupnggkfs",
+"Дупката е единайсет блокчета."
+],
+[
+"16e3f92vpqy",
+"Остава място за още единайсет блокчета."
+],
+[
+"1tydfxdaeld",
+"Остава място за единайсет блокчета."
+],
+[
+"206frrd2s14",
+"единайсет плюс"
+],
+[
+"njneeq29e4",
+"е единайсет!"
+],
+[
+"1uetvpiq461",
+"Дупката е дванайсет блокчета."
+],
+[
+"1hqgw76q8z1",
+"Остава място за още дванайсет блокчета."
+],
+[
+"8qjbrgykff",
+"Остава място за дванайсет блокчета."
+],
+[
+"2dotpez1o47",
+"дванайсет плюс"
+],
+[
+"qc0ahaibkp",
+"е дванайсет!"
+],
+[
+"1lncdbijiko",
+"Дупката е тринайсет блокчета."
+],
+[
+"2r71l0b0b5",
+"Остава място за още тринайсет блокчета."
+],
+[
+"1257onf45gx",
+"Остава място за тринайсет блокчета."
+],
+[
+"1exygw8ofbt",
+"тринайсет плюс"
+],
+[
+"1nibdxpv4ov",
+"е тринайсет!"
+],
+[
+"184e049qdhk",
+"Дупката е четиринайсет блокчета."
+],
+[
+"f4fup2ni40",
+"Остава място за още четиринайсет блокчета."
+],
+[
+"7umnej03ov",
+"Остава място за четиринайсет блокчета."
+],
+[
+"21u8zevq2vc",
+"четиринайсет плюс"
+],
+[
+"1b0wdouu3n4",
+"е четиринайсет!"
+],
+[
+"q5cjkpjynj",
+"Дупката е петнайсет блокчета."
+],
+[
+"1u5fglmref7",
+"Остава място за още петнайсет блокчета."
+],
+[
+"1taj4im0rm7",
+"Остава място за петнайсет блокчета."
+],
+[
+"r1mrtxbhj9",
+"петнайсет плюс"
+],
+[
+"2fkgyiy3wnl",
+"е петнайсет!"
+],
+[
+"2a6szetzow3",
+"Дупката е шестнайсет блокчета."
+],
+[
+"wk3k48g3cm",
+"Остава място за още шестнайсет блокчета."
+],
+[
+"hh4jxsr342",
+"Остава място за шестнайсет блокчета."
+],
+[
+"26iitzmzfsy",
+"шестнайсет плюс"
+],
+[
+"y4hmumqia9",
+"е шестнайсет!"
+],
+[
+"245vwmk3xnf",
+"Дупката е седемнайсет блокчета."
+],
+[
+"23q422oombq",
+"Остава място за още седемнайсет блокчета."
+],
+[
+"b8a7x65ppc",
+"Остава място за седемнайсет блокчета."
+],
+[
+"515h0sbvkl",
+"седемнайсет плюс"
+],
+[
+"24mj8afyfll",
+"е седемнайсет!"
+],
+[
+"1ti03hun92b",
+"Дупката е осемнайсет блокчета."
+],
+[
+"1ojw0umlcnp",
+"Остава място за още осемнайсет блокчета."
+],
+[
+"1swjkxb158c",
+"Остава място за осемнайсет блокчета."
+],
+[
+"2ctwn38xrl6",
+"осемнайсет плюс"
+],
+[
+"1jl49qtp9b5",
+"е осемнайсет!"
+],
+[
+"3cka9d476f",
+"Дупката е деветнайсет блокчета."
+],
+[
+"1crt0fcam9n",
+"Остава място за още деветнайсет блокчета."
+],
+[
+"2epgte2abre",
+"Остава място за деветнайсет блокчета."
+],
+[
+"1g3llomcxua",
+"деветнайсет плюс"
+],
+[
+"1lpzairpgeo",
+"е деветнайсет!"
+],
+[
+"1o9y0wqmcn8",
+"Дупката е двайсет блокчета."
+],
+[
+"18phf72vfu6",
+"Остава място за още двайсет блокчета."
+],
+[
+"18rimf21s13",
+"Остава място за двайсет блокчета."
+],
+[
+"1ycwngdvdpu",
+"двайсет плюс"
+],
+[
+"hh8ns1tyic",
+"е двайсет!"
+],
+[
+"2147nax13o5",
+"Сложи парчета, които я запълват точно."
+],
+[
+"tnaixi221n",
+"Твърде дълго!"
+],
+[
+"23adfbd9jg4",
+"Построи десет моста!"
+],
+[
+"1onfck4a15r",
+"Строители на мостове"
+]
+],
+"en": [
+[
+"oyna1dtzo2",
+"one"
+],
+[
+"136fk41lc3g",
+"two"
+],
+[
+"1j6c3xpl32",
+"three"
+],
+[
+"rsur833cov",
+"four"
+],
+[
+"a0wz503jjw",
+"five"
+],
+[
+"r2us5ajd6d",
+"six"
+],
+[
+"13etyfx4w6j",
+"seven"
+],
+[
+"1fbvgpwb41a",
+"eight"
+],
+[
+"6rrvo4xzdd",
+"nine"
+],
+[
+"2a14dn4al9y",
+"ten"
+],
+[
+"q7sqs3xgac",
+"eleven"
+],
+[
+"1bzyqc89exi",
+"twelve"
+],
+[
+"1fd756tgz60",
+"thirteen"
+],
+[
+"18m4jpayei",
+"fourteen"
+],
+[
+"1c3oh8gnv27",
+"fifteen"
+],
+[
+"1soy1t7cx77",
+"sixteen"
+],
+[
+"1n54fzct1qi",
+"seventeen"
+],
+[
+"b0o8xkfwsf",
+"eighteen"
+],
+[
+"rs5uyr5x92",
+"nineteen"
+],
+[
+"195g7qmbhn5",
+"twenty"
+],
+[
+"soeul6puz5",
+"The gap is one block long."
+],
+[
+"1q4ghngi5wc",
+"There is room for one block more."
+],
+[
+"zjfvek8287",
+"There is room for one block."
+],
+[
+"1phvtyk473e",
+"one plus"
+],
+[
+"22ro181rwhg",
+"makes one!"
+],
+[
+"1ifria0ikyp",
+"The gap is two blocks long."
+],
+[
+"1tvykov7gr6",
+"There is room for two blocks more."
+],
+[
+"134g8cqdmyx",
+"There is room for two blocks."
+],
+[
+"1uh1sodxeg9",
+"two plus"
+],
+[
+"2bh2vr4blo2",
+"makes two!"
+],
+[
+"1uaxikliqgk",
+"The gap is three blocks long."
+],
+[
+"225f2ezjsqi",
+"There is room for three blocks more."
+],
+[
+"1huifi737e0",
+"There is room for three blocks."
+],
+[
+"29sop0od4nv",
+"three plus"
+],
+[
+"cmv6vmozxv",
+"makes three!"
+],
+[
+"n71qsz8vas",
+"The gap is four blocks long."
+],
+[
+"1pa1d2o5t98",
+"There is room for four blocks more."
+],
+[
+"3d7g5q5548",
+"There is room for four blocks."
+],
+[
+"15a7f26j6m4",
+"four plus"
+],
+[
+"18nbycoqi2b",
+"makes four!"
+],
+[
+"2bmxsmyt26g",
+"The gap is five blocks long."
+],
+[
+"1c3bedthep3",
+"There is room for five blocks more."
+],
+[
+"7vah33u6d6",
+"There is room for five blocks."
+],
+[
+"16040abd3dm",
+"five plus"
+],
+[
+"133iwuh3d21",
+"makes five!"
+],
+[
+"1np5752skgw",
+"The gap is six blocks long."
+],
+[
+"2f1685leph9",
+"There is room for six blocks more."
+],
+[
+"hjjir9pryg",
+"There is room for six blocks."
+],
+[
+"10besu4rvkd",
+"six plus"
+],
+[
+"yx0i6dshkf",
+"makes six!"
+],
+[
+"ohqvk4a1li",
+"The gap is seven blocks long."
+],
+[
+"1g3cp8uiivd",
+"There is room for seven blocks more."
+],
+[
+"2f6q2zumfhb",
+"There is room for seven blocks."
+],
+[
+"1uw5m7g2p3a",
+"seven plus"
+],
+[
+"yuz92k6xms",
+"makes seven!"
+],
+[
+"1it194hm6nl",
+"The gap is eight blocks long."
+],
+[
+"1typek7ca9p",
+"There is room for eight blocks more."
+],
+[
+"2dpaqsn2bnb",
+"There is room for eight blocks."
+],
+[
+"1pxaa8s8di7",
+"eight plus"
+],
+[
+"t9fi5udcoj",
+"makes eight!"
+],
+[
+"dekmxzoj40",
+"The gap is nine blocks long."
+],
+[
+"16c60vcp43o",
+"There is room for nine blocks more."
+],
+[
+"eb6i1nj2n9",
+"There is room for nine blocks."
+],
+[
+"4ag41fcs0m",
+"nine plus"
+],
+[
+"1f8kislovyj",
+"makes nine!"
+],
+[
+"vjfcfnhb65",
+"The gap is ten blocks long."
+],
+[
+"2204dms0b87",
+"There is room for ten blocks more."
+],
+[
+"26rtzdl6zwe",
+"There is room for ten blocks."
+],
+[
+"c2qoh37wsa",
+"ten plus"
+],
+[
+"1kfrln8oi80",
+"makes ten!"
+],
+[
+"174zfez2nqx",
+"The gap is eleven blocks long."
+],
+[
+"3gfplc2nfx",
+"There is room for eleven blocks more."
+],
+[
+"1cjthqjeejh",
+"There is room for eleven blocks."
+],
+[
+"o101nxsd00",
+"eleven plus"
+],
+[
+"1wsba8zwixi",
+"makes eleven!"
+],
+[
+"1x1qgkwltz3",
+"The gap is twelve blocks long."
+],
+[
+"1xlz1z053s1",
+"There is room for twelve blocks more."
+],
+[
+"vxpfyd2ve8",
+"There is room for twelve blocks."
+],
+[
+"th0jj6i227",
+"twelve plus"
+],
+[
+"1i1xi5sna5x",
+"makes twelve!"
+],
+[
+"pavlo6yxm5",
+"The gap is thirteen blocks long."
+],
+[
+"9xp16mvn5k",
+"There is room for thirteen blocks more."
+],
+[
+"2d2n3unp4uj",
+"There is room for thirteen blocks."
+],
+[
+"gv53mghak8",
+"thirteen plus"
+],
+[
+"uyiajti7jv",
+"makes thirteen!"
+],
+[
+"1q32bt7peq5",
+"The gap is fourteen blocks long."
+],
+[
+"1poeuf0a1kt",
+"There is room for fourteen blocks more."
+],
+[
+"jyhma4nvvt",
+"There is room for fourteen blocks."
+],
+[
+"1g9en0ne6nc",
+"fourteen plus"
+],
+[
+"268q3550bk4",
+"makes fourteen!"
+],
+[
+"23gaa78znjs",
+"The gap is fifteen blocks long."
+],
+[
+"1aq5jkmu5qa",
+"There is room for fifteen blocks more."
+],
+[
+"1tm0cnfcqco",
+"There is room for fifteen blocks."
+],
+[
+"19dff4qjghh",
+"fifteen plus"
+],
+[
+"u6mwxk6ajt",
+"makes fifteen!"
+],
+[
+"14s2toqzcfs",
+"The gap is sixteen blocks long."
+],
+[
+"1rreyfit5vh",
+"There is room for sixteen blocks more."
+],
+[
+"m1nfsrh5ni",
+"There is room for sixteen blocks."
+],
+[
+"21oo2u79qig",
+"sixteen plus"
+],
+[
+"l0t0bio8k0",
+"makes sixteen!"
+],
+[
+"1o7n3bi141i",
+"The gap is seventeen blocks long."
+],
+[
+"j3ra8mndrr",
+"There is room for seventeen blocks more."
+],
+[
+"h68dxm1ka3",
+"There is room for seventeen blocks."
+],
+[
+"1smzld2nv1a",
+"seventeen plus"
+],
+[
+"esn3npu35o",
+"makes seventeen!"
+],
+[
+"dv474xqlr6",
+"The gap is eighteen blocks long."
+],
+[
+"173q85h13dp",
+"There is room for eighteen blocks more."
+],
+[
+"t66o9hf72x",
+"There is room for eighteen blocks."
+],
+[
+"1dw02cj306r",
+"eighteen plus"
+],
+[
+"15j7shgqx3p",
+"makes eighteen!"
+],
+[
+"8eyaokda6h",
+"The gap is nineteen blocks long."
+],
+[
+"1fipf1429f1",
+"There is room for nineteen blocks more."
+],
+[
+"2cmdd18l8yf",
+"There is room for nineteen blocks."
+],
+[
+"21ggld4jbe2",
+"nineteen plus"
+],
+[
+"21b41o1ce6v",
+"makes nineteen!"
+],
+[
+"2aji3is9alx",
+"The gap is twenty blocks long."
+],
+[
+"28aqlme4wg2",
+"There is room for twenty blocks more."
+],
+[
+"a2cqjiz46d",
+"There is room for twenty blocks."
+],
+[
+"1394kclx60e",
+"twenty plus"
+],
+[
+"9z5p0auio2",
+"makes twenty!"
+],
+[
+"1msu3foyskf",
+"Add pieces that fill it exactly."
+],
+[
+"1dqxnl2omp7",
+"Too long!"
+],
+[
+"1mxy771j8ce",
+"You built ten bridges!"
+],
+[
+"1ajrlh9n9a0",
+"Bridge Builders"
+]
+]
+},
+"bloop-garden": {
+"bg": [
+[
+"1ri50l87psf",
+"кактус"
+],
+[
+"6d1f54oqw2",
+"Порасна кактус! Сложи растението в кошницата."
+],
+[
+"16134lorysz",
+"Браво! Ти отгледа кактус!"
+],
+[
+"1htwxlj1e3n",
+"слънчоглед"
+],
+[
+"mp6v33w5ht",
+"Порасна слънчоглед! Сложи растението в кошницата."
+],
+[
+"1526nou7mhe",
+"Браво! Ти отгледа слънчоглед!"
+],
+[
+"1566jcs9gzu",
+"гъба"
+],
+[
+"1ktiup6fud9",
+"Порасна гъба! Сложи растението в кошницата."
+],
+[
+"2d2fygeohze",
+"Браво! Ти отгледа гъба!"
+],
+[
+"y4u2b51cn7",
+"лале"
+],
+[
+"xd45d56b5s",
+"Порасна лале! Сложи растението в кошницата."
+],
+[
+"1ix6pi5w8re",
+"Браво! Ти отгледа лале!"
+],
+[
+"178ga9fgi8y",
+"домат"
+],
+[
+"uo4i2da0j3",
+"Порасна домат! Сложи растението в кошницата."
+],
+[
+"29ej44qyw5l",
+"Браво! Ти отгледа домат!"
+],
+[
+"10ckl570rl2",
+"детелина"
+],
+[
+"1zdlsjvwxlp",
+"Порасна детелина! Сложи растението в кошницата."
+],
+[
+"2dx8q3snx6y",
+"Браво! Ти отгледа детелина!"
+],
+[
+"s9rkubv62c",
+"една капка"
+],
+[
+"zv5stoas1b",
+"едно слънце"
+],
+[
+"2dtnuwvly6w",
+"две капки"
+],
+[
+"bq9zknppm0",
+"две слънца"
+],
+[
+"21ak23jfxq4",
+"три капки"
+],
+[
+"y6homt8db7",
+"три слънца"
+],
+[
+"tiovlgye2o",
+"Избери семенце за саксията."
+],
+[
+"1wp91vo0935",
+"Жаден съм! Искам повече вода."
+],
+[
+"1e42k41huqr",
+"Много е мокро! Искам по-малко вода."
+],
+[
+"hol6skvl7u",
+"Тъмно ми е! Искам повече слънце."
+],
+[
+"1ve5008nmve",
+"Горещо ми е! Искам по-малко слънце."
+],
+[
+"1y0x63ixd3x",
+"Тук ми харесва! Раста! Натисни луната."
+],
+[
+"1bgjkry6eex",
+"Колко вода и колко слънце обича? Опитай и натисни луната."
+],
+[
+"aqjk4nrtaj",
+"Събра всички растения в градината!"
+],
+[
+"27yit2uk90b",
+"Здравей пак! Докато те нямаше, в градината мина една нощ."
+],
+[
+"1qb4lar3aq6",
+"Градината на Блуп"
+]
+],
+"en": [
+[
+"1819z3ot7hr",
+"cactus"
+],
+[
+"1tq9ykruuj4",
+"The cactus is fully grown! Put it in the basket."
+],
+[
+"iv67e53ize",
+"Well done! You grew a cactus!"
+],
+[
+"20gs6vwq331",
+"sunflower"
+],
+[
+"1ot3pi844op",
+"The sunflower is fully grown! Put it in the basket."
+],
+[
+"a12n3rzjs9",
+"Well done! You grew a sunflower!"
+],
+[
+"122znzsqp4a",
+"mushroom"
+],
+[
+"1n86wo6ry6u",
+"The mushroom is fully grown! Put it in the basket."
+],
+[
+"17aw6c5pwci",
+"Well done! You grew a mushroom!"
+],
+[
+"coec00s426",
+"tulip"
+],
+[
+"231o67f402a",
+"The tulip is fully grown! Put it in the basket."
+],
+[
+"13vj6zvx02i",
+"Well done! You grew a tulip!"
+],
+[
+"fjiml20x9n",
+"tomato"
+],
+[
+"1dnfcaqtnve",
+"The tomato is fully grown! Put it in the basket."
+],
+[
+"25ia4bujcdl",
+"Well done! You grew a tomato!"
+],
+[
+"147sgairu9q",
+"clover"
+],
+[
+"o2d413e7jp",
+"The clover is fully grown! Put it in the basket."
+],
+[
+"htskv4uy3n",
+"Well done! You grew a clover!"
+],
+[
+"570t1c8kwz",
+"one drop"
+],
+[
+"14jtrw1rjb8",
+"one sun"
+],
+[
+"18t6thmmcv4",
+"two drops"
+],
+[
+"d1i70x6oic",
+"two suns"
+],
+[
+"1uo4krh1q48",
+"three drops"
+],
+[
+"1c04yq2ow7u",
+"three suns"
+],
+[
+"1026yuj3u85",
+"Choose a seed for the pot."
+],
+[
+"2f9zcozrzf8",
+"I'm thirsty! I want more water."
+],
+[
+"1zba0o3hm5k",
+"It's too wet! I want less water."
+],
+[
+"doqndq10ts",
+"It's too dark! I want more sun."
+],
+[
+"2dr3196te53",
+"It's too hot! I want less sun."
+],
+[
+"1u11xrfi4j7",
+"I like it here! I am growing! Press the moon."
+],
+[
+"1vtvy54kfbu",
+"How much water and sun does it like? Try, then press the moon."
+],
+[
+"1mxk3wi5j5z",
+"You collected every plant in the garden!"
+],
+[
+"pfpjak3vrf",
+"Hello again! While you were away, a night passed in the garden."
+],
+[
+"1877j5fcrne",
+"Bloop Garden"
+]
+]
+},
+"echo-cave": {
+"bg": [
+[
+"1lmyhx1kkiv",
+"Сега ти!"
+],
+[
+"xhn3i2o7ox",
+"Записвам! Свири по кристалите. Натисни пак, за да спреш."
+],
+[
+"1xs5jvr4y3",
+"Слушай и повтори."
+],
+[
+"2aisu038lww",
+"Почти! Слушай пак."
+],
+[
+"26yhoqfsr7o",
+"Браво! Точно така!"
+],
+[
+"1a31wduubyu",
+"Повтори най-дългата мелодия!"
+],
+[
+"n5uhzv2c3b",
+"Това е твоята мелодия!"
+],
+[
+"tnp4q8pezb",
+"Пещерата на ехото"
+]
+],
+"en": [
+[
+"1b12r8vhpgc",
+"Your turn!"
+],
+[
+"2eibsscigp2",
+"Recording! Play the crystals. Press again to stop."
+],
+[
+"owxgl3kiuk",
+"Listen, then play it back."
+],
+[
+"1gwc7o5ka",
+"Nearly! Listen again."
+],
+[
+"19rdd0xhaqh",
+"Well done! Just right!"
+],
+[
+"zrc5d7c8dx",
+"You played the longest tune!"
+],
+[
+"2bz11r96isl",
+"That is your tune!"
+],
+[
+"1mnh5e68lft",
+"Echo Cave"
+]
+]
+},
+"clock-town": {
+"bg": [
+[
+"x4qqmt2m0h",
+"дванайсет часа"
+],
+[
+"7xrs7bxv14",
+"Часовникът показва дванайсет часа."
+],
+[
+"a5pydxz8ds",
+"Трябва ни дванайсет часа."
+],
+[
+"ugn09toeif",
+"дванайсет и пет"
+],
+[
+"2bl3zun1ytp",
+"Часовникът показва дванайсет и пет."
+],
+[
+"2bbcpvkjhpv",
+"Трябва ни дванайсет и пет."
+],
+[
+"1s90yg0c5sk",
+"дванайсет и десет"
+],
+[
+"u3mob6mygr",
+"Часовникът показва дванайсет и десет."
+],
+[
+"1gp36ean05w",
+"Трябва ни дванайсет и десет."
+],
+[
+"1pcf6044lgu",
+"дванайсет и петнайсет"
+],
+[
+"233brnz3n18",
+"Часовникът показва дванайсет и петнайсет."
+],
+[
+"1it1srzva33",
+"Трябва ни дванайсет и петнайсет."
+],
+[
+"14a7dn013i9",
+"дванайсет и двайсет"
+],
+[
+"8yfoqkl2b4",
+"Часовникът показва дванайсет и двайсет."
+],
+[
+"nr16zcqwga",
+"Трябва ни дванайсет и двайсет."
+],
+[
+"1m9zljx27xp",
+"дванайсет и двайсет и пет"
+],
+[
+"2a8ww8wm2ud",
+"Часовникът показва дванайсет и двайсет и пет."
+],
+[
+"ja2didv9qy",
+"Трябва ни дванайсет и двайсет и пет."
+],
+[
+"1ixgaaujoja",
+"дванайсет и половина"
+],
+[
+"bbuublil82",
+"Часовникът показва дванайсет и половина."
+],
+[
+"1mufa1n5s7b",
+"Трябва ни дванайсет и половина."
+],
+[
+"1uxqiybgj56",
+"един без двайсет и пет"
+],
+[
+"7w1zj7efq8",
+"Часовникът показва един без двайсет и пет."
+],
+[
+"1de8xfp49kq",
+"Трябва ни един без двайсет и пет."
+],
+[
+"dldex9e01b",
+"един без двайсет"
+],
+[
+"jde2u0yzwq",
+"Часовникът показва един без двайсет."
+],
+[
+"h9fnlc9kw6",
+"Трябва ни един без двайсет."
+],
+[
+"exsbpcav4z",
+"един без петнайсет"
+],
+[
+"sdy8azzqbt",
+"Часовникът показва един без петнайсет."
+],
+[
+"1i9yf0h3hvv",
+"Трябва ни един без петнайсет."
+],
+[
+"13tn7oquli6",
+"един без десет"
+],
+[
+"1dkf9qp08re",
+"Часовникът показва един без десет."
+],
+[
+"10w8zh4nanf",
+"Трябва ни един без десет."
+],
+[
+"1qbwol4wwju",
+"един без пет"
+],
+[
+"1py7i03fyji",
+"Часовникът показва един без пет."
+],
+[
+"7t3l5yofke",
+"Трябва ни един без пет."
+],
+[
+"2fw3tawdtpq",
+"един час"
+],
+[
+"4e43lm32k0",
+"Часовникът показва един час."
+],
+[
+"g7o5gb8jni",
+"Трябва ни един час."
+],
+[
+"4dckufw0pw",
+"един и пет"
+],
+[
+"sdqf9fx3e2",
+"Часовникът показва един и пет."
+],
+[
+"1wuh1ffj8lu",
+"Трябва ни един и пет."
+],
+[
+"pizeq7ffl5",
+"един и десет"
+],
+[
+"o1qxi6ig28",
+"Часовникът показва един и десет."
+],
+[
+"hkd6g278id",
+"Трябва ни един и десет."
+],
+[
+"1adk8i8n1yz",
+"един и петнайсет"
+],
+[
+"1khuitbf7gq",
+"Часовникът показва един и петнайсет."
+],
+[
+"1r7rqjf1hnd",
+"Трябва ни един и петнайсет."
+],
+[
+"263c22oozpx",
+"един и двайсет"
+],
+[
+"1yuixgfqc78",
+"Часовникът показва един и двайсет."
+],
+[
+"ugtjqjspyx",
+"Трябва ни един и двайсет."
+],
+[
+"1ij561nyoft",
+"един и двайсет и пет"
+],
+[
+"awc2ypz0gu",
+"Часовникът показва един и двайсет и пет."
+],
+[
+"2os137t68y",
+"Трябва ни един и двайсет и пет."
+],
+[
+"1ox0lnt1rxt",
+"един и половина"
+],
+[
+"1g2eaqsnffw",
+"Часовникът показва един и половина."
+],
+[
+"x8lloc7mcp",
+"Трябва ни един и половина."
+],
+[
+"ryqbxl0sfz",
+"два без двайсет и пет"
+],
+[
+"2aiew8nikqw",
+"Часовникът показва два без двайсет и пет."
+],
+[
+"2fcg8ttd9lf",
+"Трябва ни два без двайсет и пет."
+],
+[
+"1bkmzjyhhvc",
+"два без двайсет"
+],
+[
+"21t0faw6zw6",
+"Часовникът показва два без двайсет."
+],
+[
+"4izwrx3zws",
+"Трябва ни два без двайсет."
+],
+[
+"jujh4aoh01",
+"два без петнайсет"
+],
+[
+"1557gi74d0u",
+"Часовникът показва два без петнайсет."
+],
+[
+"1v2tamrsg1k",
+"Трябва ни два без петнайсет."
+],
+[
+"17t9cv4bnwn",
+"два без десет"
+],
+[
+"2fkeith1hvj",
+"Часовникът показва два без десет."
+],
+[
+"ftbcfx0scf",
+"Трябва ни два без десет."
+],
+[
+"bwq4mvneim",
+"два без пет"
+],
+[
+"walwizglf2",
+"Часовникът показва два без пет."
+],
+[
+"1spchj7sw5b",
+"Трябва ни два без пет."
+],
+[
+"1i2xzy5um2d",
+"два часа"
+],
+[
+"24o1stmsdon",
+"Часовникът показва два часа."
+],
+[
+"1c41sxa3ebw",
+"Трябва ни два часа."
+],
+[
+"1en95mau1ft",
+"два и пет"
+],
+[
+"148mouc0a3m",
+"Часовникът показва два и пет."
+],
+[
+"1ugff7gt2bp",
+"Трябва ни два и пет."
+],
+[
+"1173rt6jmuy",
+"два и десет"
+],
+[
+"8jjqcea48b",
+"Часовникът показва два и десет."
+],
+[
+"c7feu1dlmg",
+"Трябва ни два и десет."
+],
+[
+"1pzg0riyd34",
+"два и петнайсет"
+],
+[
+"pbhnfcb9t4",
+"Часовникът показва два и петнайсет."
+],
+[
+"re3fz1ec48",
+"Трябва ни два и петнайсет."
+],
+[
+"1z7125m9fgr",
+"два и двайсет"
+],
+[
+"14ysqyykvv3",
+"Часовникът показва два и двайсет."
+],
+[
+"1dev4fe9gwp",
+"Трябва ни два и двайсет."
+],
+[
+"1s8bkmkx6x4",
+"два и двайсет и пет"
+],
+[
+"1j0aj8eb3cq",
+"Часовникът показва два и двайсет и пет."
+],
+[
+"1vb7zqj3yer",
+"Трябва ни два и двайсет и пет."
+],
+[
+"1b6leib5o4f",
+"два и половина"
+],
+[
+"2wtlu013lz",
+"Часовникът показва два и половина."
+],
+[
+"1y39nqkx5mg",
+"Трябва ни два и половина."
+],
+[
+"ki1hkfci7u",
+"три без двайсет и пет"
+],
+[
+"35iz4akevc",
+"Часовникът показва три без двайсет и пет."
+],
+[
+"1patfos9vdm",
+"Трябва ни три без двайсет и пет."
+],
+[
+"krt470t8kx",
+"три без двайсет"
+],
+[
+"rifhmgsv5f",
+"Часовникът показва три без двайсет."
+],
+[
+"2esxm5p8320",
+"Трябва ни три без двайсет."
+],
+[
+"110wkmtgyl0",
+"три без петнайсет"
+],
+[
+"xa4ncxa73c",
+"Часовникът показва три без петнайсет."
+],
+[
+"26sjlxa1p6c",
+"Трябва ни три без петнайсет."
+],
+[
+"1dse4j82d2d",
+"три без десет"
+],
+[
+"1l44nkbt0vt",
+"Часовникът показва три без десет."
+],
+[
+"fg5mxffxh1",
+"Трябва ни три без десет."
+],
+[
+"6rng6jni4b",
+"три без пет"
+],
+[
+"1ejk93v6v6i",
+"Часовникът показва три без пет."
+],
+[
+"1elyfcpe2p0",
+"Трябва ни три без пет."
+],
+[
+"naqhbj3jh5",
+"три часа"
+],
+[
+"28qfsqtztqj",
+"Часовникът показва три часа."
+],
+[
+"1m40avj2cvn",
+"Трябва ни три часа."
+],
+[
+"23i2um87c",
+"три и пет"
+],
+[
+"1rfj0ocqxry",
+"Часовникът показва три и пет."
+],
+[
+"2cvn2ufhulc",
+"Трябва ни три и пет."
+],
+[
+"2srop16zw4",
+"три и десет"
+],
+[
+"1l6lhmcsyxj",
+"Часовникът показва три и десет."
+],
+[
+"hzkzda9s0g",
+"Трябва ни три и десет."
+],
+[
+"c0by7k0th0",
+"три и петнайсет"
+],
+[
+"23arpwsl4ul",
+"Часовникът показва три и петнайсет."
+],
+[
+"1y1nvg1p0ya",
+"Трябва ни три и петнайсет."
+],
+[
+"1n9vc8yo0lh",
+"три и двайсет"
+],
+[
+"1rynnzhymi5",
+"Часовникът показва три и двайсет."
+],
+[
+"1aqg0qbml08",
+"Трябва ни три и двайсет."
+],
+[
+"1ofw8y6hlvx",
+"три и двайсет и пет"
+],
+[
+"2i48h3e3cs",
+"Часовникът показва три и двайсет и пет."
+],
+[
+"1tnojxmwtay",
+"Трябва ни три и двайсет и пет."
+],
+[
+"276sf1vopui",
+"три и половина"
+],
+[
+"owxr19g4uq",
+"Часовникът показва три и половина."
+],
+[
+"j2i73xkd59",
+"Трябва ни три и половина."
+],
+[
+"j52hfvbzgv",
+"четири без двайсет и пет"
+],
+[
+"185vmiavp8j",
+"Часовникът показва четири без двайсет и пет."
+],
+[
+"53mbn3isvv",
+"Трябва ни четири без двайсет и пет."
+],
+[
+"cmm6gppxv",
+"четири без двайсет"
+],
+[
+"jvb4cofjow",
+"Часовникът показва четири без двайсет."
+],
+[
+"jf4r9g6sig",
+"Трябва ни четири без двайсет."
+],
+[
+"18f54un86qm",
+"четири без петнайсет"
+],
+[
+"12tfr93y601",
+"Часовникът показва четири без петнайсет."
+],
+[
+"1jw7y0nt2s2",
+"Трябва ни четири без петнайсет."
+],
+[
+"zbnlsla18p",
+"четири без десет"
+],
+[
+"11ezm9zjsjb",
+"Часовникът показва четири без десет."
+],
+[
+"o6k35ag1jm",
+"Трябва ни четири без десет."
+],
+[
+"150i57zumb3",
+"четири без пет"
+],
+[
+"1vseaatpgzz",
+"Часовникът показва четири без пет."
+],
+[
+"230jsx9sp8n",
+"Трябва ни четири без пет."
+],
+[
+"1ny1a7vve6h",
+"четири часа"
+],
+[
+"tcvqxj41or",
+"Часовникът показва четири часа."
+],
+[
+"x46oj6c0ch",
+"Трябва ни четири часа."
+],
+[
+"2crbdvj3bhd",
+"четири и пет"
+],
+[
+"2aqiv0hhhf0",
+"Часовникът показва четири и пет."
+],
+[
+"1zam0zt6d4s",
+"Трябва ни четири и пет."
+],
+[
+"1vy7o5kmmxe",
+"четири и десет"
+],
+[
+"1dm9spu59q2",
+"Часовникът показва четири и десет."
+],
+[
+"2bp5zjb4d4y",
+"Трябва ни четири и десет."
+],
+[
+"3ng1ujl8t6",
+"четири и петнайсет"
+],
+[
+"18xy8pg8k2",
+"Часовникът показва четири и петнайсет."
+],
+[
+"1hvs3ve3svt",
+"Трябва ни четири и петнайсет."
+],
+[
+"nwp4c4nert",
+"четири и двайсет"
+],
+[
+"12315nmvtsx",
+"Часовникът показва четири и двайсет."
+],
+[
+"lzlz1ir4dy",
+"Трябва ни четири и двайсет."
+],
+[
+"x80w952406",
+"четири и двайсет и пет"
+],
+[
+"206fg2ds1ps",
+"Часовникът показва четири и двайсет и пет."
+],
+[
+"11w9mbqt6z6",
+"Трябва ни четири и двайсет и пет."
+],
+[
+"2eprbxb221k",
+"четири и половина"
+],
+[
+"ngqaw8gmhp",
+"Часовникът показва четири и половина."
+],
+[
+"ygm8zbpoht",
+"Трябва ни четири и половина."
+],
+[
+"11l43lw9s2s",
+"пет без двайсет и пет"
+],
+[
+"1od7w06gezq",
+"Часовникът показва пет без двайсет и пет."
+],
+[
+"1utpdqgbuyo",
+"Трябва ни пет без двайсет и пет."
+],
+[
+"215rcragrsk",
+"пет без двайсет"
+],
+[
+"24j4ece3en",
+"Часовникът показва пет без двайсет."
+],
+[
+"o0y357j5p6",
+"Трябва ни пет без двайсет."
+],
+[
+"dxrs1ny8wf",
+"пет без петнайсет"
+],
+[
+"2f5fa2iqlyo",
+"Часовникът показва пет без петнайсет."
+],
+[
+"91plgcoge2",
+"Трябва ни пет без петнайсет."
+],
+[
+"avugsfez06",
+"пет без десет"
+],
+[
+"3zxvs7g0o0",
+"Часовникът показва пет без десет."
+],
+[
+"8vkfdjonxm",
+"Трябва ни пет без десет."
+],
+[
+"1nxldqlaogs",
+"пет без пет"
+],
+[
+"27163fhxe0b",
+"Часовникът показва пет без пет."
+],
+[
+"1j52p35an",
+"Трябва ни пет без пет."
+],
+[
+"1gcycyfo8an",
+"пет часа"
+],
+[
+"l6u112p4sk",
+"Часовникът показва пет часа."
+],
+[
+"20gwv4ow7x7",
+"Трябва ни пет часа."
+],
+[
+"2bh5e068tei",
+"пет и пет"
+],
+[
+"gf6sezzglu",
+"Часовникът показва пет и пет."
+],
+[
+"18g7ywpq8xy",
+"Трябва ни пет и пет."
+],
+[
+"1dad1z5ptdp",
+"пет и десет"
+],
+[
+"2ftygecvml9",
+"Часовникът показва пет и десет."
+],
+[
+"vz9st6c9pu",
+"Трябва ни пет и десет."
+],
+[
+"9168ozqwn",
+"пет и петнайсет"
+],
+[
+"ldbph1858z",
+"Часовникът показва пет и петнайсет."
+],
+[
+"246d2uvw7bm",
+"Трябва ни пет и петнайсет."
+],
+[
+"1hoocm20aft",
+"пет и двайсет"
+],
+[
+"2akiq7qm87",
+"Часовникът показва пет и двайсет."
+],
+[
+"933quqi7q5",
+"Трябва ни пет и двайсет."
+],
+[
+"5qthp0g5t8",
+"пет и двайсет и пет"
+],
+[
+"2c6cl8k77m6",
+"Часовникът показва пет и двайсет и пет."
+],
+[
+"2aqcjyoctxo",
+"Трябва ни пет и двайсет и пет."
+],
+[
+"jezone1q8k",
+"пет и половина"
+],
+[
+"2b527mbwba2",
+"Часовникът показва пет и половина."
+],
+[
+"1sv8c51f97r",
+"Трябва ни пет и половина."
+],
+[
+"13raosaa343",
+"шест без двайсет и пет"
+],
+[
+"ewogmpeu10",
+"Часовникът показва шест без двайсет и пет."
+],
+[
+"e706ofrimh",
+"Трябва ни шест без двайсет и пет."
+],
+[
+"17qxzgd2zb1",
+"шест без двайсет"
+],
+[
+"18qfuwy7d0i",
+"Часовникът показва шест без двайсет."
+],
+[
+"201bysupm9q",
+"Трябва ни шест без двайсет."
+],
+[
+"c8y6aog3kj",
+"шест без петнайсет"
+],
+[
+"felzszondd",
+"Часовникът показва шест без петнайсет."
+],
+[
+"wkfbu9gd0",
+"Трябва ни шест без петнайсет."
+],
+[
+"j7pc807tp",
+"шест без десет"
+],
+[
+"1slw77x286m",
+"Часовникът показва шест без десет."
+],
+[
+"1v5uyfh2z5w",
+"Трябва ни шест без десет."
+],
+[
+"5q4lld7ydk",
+"шест без пет"
+],
+[
+"ad24o01sps",
+"Часовникът показва шест без пет."
+],
+[
+"1nq5pmngbs8",
+"Трябва ни шест без пет."
+],
+[
+"14yzkaevnn6",
+"шест часа"
+],
+[
+"t5fj0zwn0f",
+"Часовникът показва шест часа."
+],
+[
+"uny9xo8nwu",
+"Трябва ни шест часа."
+],
+[
+"1crftlacj09",
+"шест и пет"
+],
+[
+"2brrmp5ocqs",
+"Часовникът показва шест и пет."
+],
+[
+"15ufqyo30f4",
+"Трябва ни шест и пет."
+],
+[
+"a4ozkikwnj",
+"шест и десет"
+],
+[
+"2e1zrtk37ju",
+"Часовникът показва шест и десет."
+],
+[
+"coa1d4b7jb",
+"Трябва ни шест и десет."
+],
+[
+"1xwpof43m6b",
+"шест и петнайсет"
+],
+[
+"117hqjxt9hj",
+"Часовникът показва шест и петнайсет."
+],
+[
+"1dmjuh44org",
+"Трябва ни шест и петнайсет."
+],
+[
+"1h5boqayd7b",
+"шест и двайсет"
+],
+[
+"2cvgif82jp3",
+"Часовникът показва шест и двайсет."
+],
+[
+"2929rysefn0",
+"Трябва ни шест и двайсет."
+],
+[
+"ksy3ic8jod",
+"шест и двайсет и пет"
+],
+[
+"23o50lkxq4a",
+"Часовникът показва шест и двайсет и пет."
+],
+[
+"uxn365w9p7",
+"Трябва ни шест и двайсет и пет."
+],
+[
+"nlewvjiql3",
+"шест и половина"
+],
+[
+"101jiembp70",
+"Часовникът показва шест и половина."
+],
+[
+"22igd9lvygh",
+"Трябва ни шест и половина."
+],
+[
+"u8nk8ygk8h",
+"седем без двайсет и пет"
+],
+[
+"1vu0gje6ptn",
+"Часовникът показва седем без двайсет и пет."
+],
+[
+"1iy4hsbgvwg",
+"Трябва ни седем без двайсет и пет."
+],
+[
+"18dmio553n8",
+"седем без двайсет"
+],
+[
+"1aopkly5p1s",
+"Часовникът показва седем без двайсет."
+],
+[
+"4u38plhc1s",
+"Трябва ни седем без двайсет."
+],
+[
+"2d3m2wgxg33",
+"седем без петнайсет"
+],
+[
+"12yp3jfex33",
+"Часовникът показва седем без петнайсет."
+],
+[
+"22il7nkf6co",
+"Трябва ни седем без петнайсет."
+],
+[
+"tgo0dt22oq",
+"седем без десет"
+],
+[
+"146vcbenap9",
+"Часовникът показва седем без десет."
+],
+[
+"jbxolwmnbe",
+"Трябва ни седем без десет."
+],
+[
+"1byaqzvsrms",
+"седем без пет"
+],
+[
+"1vrerxt960b",
+"Часовникът показва седем без пет."
+],
+[
+"1spynb9bv3k",
+"Трябва ни седем без пет."
+],
+[
+"1q8pb4l1wxu",
+"седем часа"
+],
+[
+"1sr308vcsm9",
+"Часовникът показва седем часа."
+],
+[
+"1azza7pm5fx",
+"Трябва ни седем часа."
+],
+[
+"28txd60v49t",
+"седем и пет"
+],
+[
+"3trvax6p49",
+"Часовникът показва седем и пет."
+],
+[
+"5dk8wpffyy",
+"Трябва ни седем и пет."
+],
+[
+"s6reexxi3o",
+"седем и десет"
+],
+[
+"2319rkev4nx",
+"Часовникът показва седем и десет."
+],
+[
+"7fftv51g1e",
+"Трябва ни седем и десет."
+],
+[
+"1nkrnefqdi9",
+"седем и петнайсет"
+],
+[
+"1rvsyqukys9",
+"Часовникът показва седем и петнайсет."
+],
+[
+"10ig7xnmd3w",
+"Трябва ни седем и петнайсет."
+],
+[
+"cyj9rwo4bc",
+"седем и двайсет"
+],
+[
+"9kyl1kczgc",
+"Часовникът показва седем и двайсет."
+],
+[
+"1zls0ff98pq",
+"Трябва ни седем и двайсет."
+],
+[
+"1s98j0mcfwi",
+"седем и двайсет и пет"
+],
+[
+"tc3xc85vmo",
+"Часовникът показва седем и двайсет и пет."
+],
+[
+"13lilsjulzj",
+"Трябва ни седем и двайсет и пет."
+],
+[
+"81uz9tv365",
+"седем и половина"
+],
+[
+"1l698cdwf1f",
+"Часовникът показва седем и половина."
+],
+[
+"1tw2vz2kzg4",
+"Трябва ни седем и половина."
+],
+[
+"24odwbexoxz",
+"осем без двайсет и пет"
+],
+[
+"1wv2nnhzumb",
+"Часовникът показва осем без двайсет и пет."
+],
+[
+"juidayd1l8",
+"Трябва ни осем без двайсет и пет."
+],
+[
+"sj41kmzo25",
+"осем без двайсет"
+],
+[
+"2c3hwv0jysl",
+"Часовникът показва осем без двайсет."
+],
+[
+"13kdht19e46",
+"Трябва ни осем без двайсет."
+],
+[
+"1qzidwcvleo",
+"осем без петнайсет"
+],
+[
+"wzwtw02lp2",
+"Часовникът показва осем без петнайсет."
+],
+[
+"m3n499jeot",
+"Трябва ни осем без петнайсет."
+],
+[
+"129v04du04",
+"осем без десет"
+],
+[
+"cr6cqfpe1h",
+"Часовникът показва осем без десет."
+],
+[
+"2b0l8jsb0iw",
+"Трябва ни осем без десет."
+],
+[
+"2apsi6wj6vf",
+"осем без пет"
+],
+[
+"anv5pa6wf",
+"Часовникът показва осем без пет."
+],
+[
+"gkd4wizbio",
+"Трябва ни осем без пет."
+],
+[
+"1hi1u12xd85",
+"осем часа"
+],
+[
+"2dn1db7zh79",
+"Часовникът показва осем часа."
+],
+[
+"453ndc5dsy",
+"Трябва ни осем часа."
+],
+[
+"28f5g07o3li",
+"осем и пет"
+],
+[
+"29fk0qmojap",
+"Часовникът показва осем и пет."
+],
+[
+"1lay3ofvmjq",
+"Трябва ни осем и пет."
+],
+[
+"cw23r7imol",
+"осем и десет"
+],
+[
+"23g4k0xli3j",
+"Часовникът показва осем и десет."
+],
+[
+"1swnsy3002e",
+"Трябва ни осем и десет."
+],
+[
+"1txk8190v69",
+"осем и петнайсет"
+],
+[
+"1ng91kfb8sq",
+"Часовникът показва осем и петнайсет."
+],
+[
+"2cd08ugtjz0",
+"Трябва ни осем и петнайсет."
+],
+[
+"mn9wruj6ha",
+"осем и двайсет"
+],
+[
+"27x7grlwm5p",
+"Часовникът показва осем и двайсет."
+],
+[
+"gxeh8p4y7p",
+"Трябва ни осем и двайсет."
+],
+[
+"ryaww3aivi",
+"осем и двайсет и пет"
+],
+[
+"26pimi5xjfv",
+"Часовникът показва осем и двайсет и пет."
+],
+[
+"ujbf9hiutm",
+"Трябва ни осем и двайсет и пет."
+],
+[
+"axw8uunb7b",
+"осем и половина"
+],
+[
+"tqkzdq4zwq",
+"Часовникът показва осем и половина."
+],
+[
+"1p9jassrzs9",
+"Трябва ни осем и половина."
+],
+[
+"1am8g3i4c1j",
+"девет без двайсет и пет"
+],
+[
+"mh1orxm7ea",
+"Часовникът показва девет без двайсет и пет."
+],
+[
+"27na2jcznnt",
+"Трябва ни девет без двайсет и пет."
+],
+[
+"1osublsbsbz",
+"девет без двайсет"
+],
+[
+"1vbv9dz738u",
+"Часовникът показва девет без двайсет."
+],
+[
+"1e8zsgottl4",
+"Трябва ни девет без двайсет."
+],
+[
+"tzbssr9mvi",
+"девет без петнайсет"
+],
+[
+"12a8gxncng4",
+"Часовникът показва девет без петнайсет."
+],
+[
+"yiyekna9bj",
+"Трябва ни девет без петнайсет."
+],
+[
+"jsgfhsx5ks",
+"девет без десет"
+],
+[
+"u4yeqxkicr",
+"Часовникът показва девет без десет."
+],
+[
+"28c9poitbnr",
+"Трябва ни девет без десет."
+],
+[
+"4il3yi1mol",
+"девет без пет"
+],
+[
+"4i9mwsdc7c",
+"Часовникът показва девет без пет."
+],
+[
+"1wgdvdio2zy",
+"Трябва ни девет без пет."
+],
+[
+"1s0i3yzsxg3",
+"девет часа"
+],
+[
+"1kg34zl03wn",
+"Часовникът показва девет часа."
+],
+[
+"he16qim49v",
+"Трябва ни девет часа."
+],
+[
+"x99vecmv6g",
+"девет и пет"
+],
+[
+"iwo443l9dp",
+"Часовникът показва девет и пет."
+],
+[
+"163bgdd5uo8",
+"Трябва ни девет и пет."
+],
+[
+"1zapzcxb1mz",
+"девет и десет"
+],
+[
+"1h7suhu4txm",
+"Часовникът показва девет и десет."
+],
+[
+"2gl9ethsi0k",
+"Трябва ни девет и десет."
+],
+[
+"ct3ixnljli",
+"девет и петнайсет"
+],
+[
+"obc6cw2kqz",
+"Часовникът показва девет и петнайсет."
+],
+[
+"21zg2oqz69w",
+"Трябва ни девет и петнайсет."
+],
+[
+"rdrt9bhkjd",
+"девет и двайсет"
+],
+[
+"c4e2hgx2vz",
+"Часовникът показва девет и двайсет."
+],
+[
+"16bopcw7n8y",
+"Трябва ни девет и двайсет."
+],
+[
+"1g6lfdjjyud",
+"девет и двайсет и пет"
+],
+[
+"1qforq1jhye",
+"Часовникът показва девет и двайсет и пет."
+],
+[
+"1if5o44ftcr",
+"Трябва ни девет и двайсет и пет."
+],
+[
+"1y0pazv0y0d",
+"девет и половина"
+],
+[
+"pgsq9g27yp",
+"Часовникът показва девет и половина."
+],
+[
+"1fav087z0l9",
+"Трябва ни девет и половина."
+],
+[
+"wadrmd8fjf",
+"десет без двайсет и пет"
+],
+[
+"7w8awkwmym",
+"Часовникът показва десет без двайсет и пет."
+],
+[
+"4q7boa6do0",
+"Трябва ни десет без двайсет и пет."
+],
+[
+"5fkprqc805",
+"десет без двайсет"
+],
+[
+"4x4skfre2k",
+"Часовникът показва десет без двайсет."
+],
+[
+"1634dnhwbm5",
+"Трябва ни десет без двайсет."
+],
+[
+"psl9iv7lq7",
+"десет без петнайсет"
+],
+[
+"1647ozvoqjo",
+"Часовникът показва десет без петнайсет."
+],
+[
+"25g72cy510v",
+"Трябва ни десет без петнайсет."
+],
+[
+"1gbvaxwti90",
+"десет без десет"
+],
+[
+"v43ku5scdr",
+"Часовникът показва десет без десет."
+],
+[
+"1b2i7526yky",
+"Трябва ни десет без десет."
+],
+[
+"1x2qs0k1gfh",
+"десет без пет"
+],
+[
+"11wupeho7za",
+"Часовникът показва десет без пет."
+],
+[
+"2ck25bqp1ii",
+"Трябва ни десет без пет."
+],
+[
+"19hfd27cibc",
+"десет часа"
+],
+[
+"v38hq08jcr",
+"Часовникът показва десет часа."
+],
+[
+"gtvqx8s358",
+"Трябва ни десет часа."
+],
+[
+"172orcsry0z",
+"десет и пет"
+],
+[
+"1yecfkg2egn",
+"Часовникът показва десет и пет."
+],
+[
+"1h2vddi24y",
+"Трябва ни десет и пет."
+],
+[
+"e4rz2ergii",
+"десет и десет"
+],
+[
+"29h3uv6m24i",
+"Часовникът показва десет и десет."
+],
+[
+"2bskun27p8o",
+"Трябва ни десет и десет."
+],
+[
+"2bsmxpyv5a0",
+"десет и петнайсет"
+],
+[
+"fd3xystxng",
+"Часовникът показва десет и петнайсет."
+],
+[
+"8r57moujmy",
+"Трябва ни десет и петнайсет."
+],
+[
+"1ikgmxbccxl",
+"десет и двайсет"
+],
+[
+"1niytlx2mn",
+"Часовникът показва десет и двайсет."
+],
+[
+"26n85jke822",
+"Трябва ни десет и двайсет."
+],
+[
+"1jarz0wzzue",
+"десет и двайсет и пет"
+],
+[
+"mhtfk4m3rz",
+"Часовникът показва десет и двайсет и пет."
+],
+[
+"22mu1mfk1dh",
+"Трябва ни десет и двайсет и пет."
+],
+[
+"1k0arnw5lnt",
+"десет и половина"
+],
+[
+"2fbpht8z2xk",
+"Часовникът показва десет и половина."
+],
+[
+"13ahekv8l1x",
+"Трябва ни десет и половина."
+],
+[
+"26t613x5q1d",
+"единайсет без двайсет и пет"
+],
+[
+"1tbwg8mrdnz",
+"Часовникът показва единайсет без двайсет и пет."
+],
+[
+"46kwhpruuc",
+"Трябва ни единайсет без двайсет и пет."
+],
+[
+"125n8qsl060",
+"единайсет без двайсет"
+],
+[
+"3qbdjhrnh1",
+"Часовникът показва единайсет без двайсет."
+],
+[
+"1nu6mmdq7j6",
+"Трябва ни единайсет без двайсет."
+],
+[
+"5gctvnmhfg",
+"единайсет без петнайсет"
+],
+[
+"1or5m6iki53",
+"Часовникът показва единайсет без петнайсет."
+],
+[
+"2d89nn0jqfk",
+"Трябва ни единайсет без петнайсет."
+],
+[
+"lzhutzz97d",
+"единайсет без десет"
+],
+[
+"7kdnjl0e29",
+"Часовникът показва единайсет без десет."
+],
+[
+"2edqc939ziz",
+"Трябва ни единайсет без десет."
+],
+[
+"1ajcdofst36",
+"единайсет без пет"
+],
+[
+"wx3fkm82x1",
+"Часовникът показва единайсет без пет."
+],
+[
+"26nabmwgtlr",
+"Трябва ни единайсет без пет."
+],
+[
+"23se0mhkj9w",
+"единайсет часа"
+],
+[
+"gsvybnx8n3",
+"Часовникът показва единайсет часа."
+],
+[
+"2e8e2aibd5m",
+"Трябва ни единайсет часа."
+],
+[
+"117vakm3yww",
+"единайсет и пет"
+],
+[
+"rxx6a3s9r",
+"Часовникът показва единайсет и пет."
+],
+[
+"onx0h34bjb",
+"Трябва ни единайсет и пет."
+],
+[
+"20ohqkmvjtd",
+"единайсет и десет"
+],
+[
+"oggz8x6psy",
+"Часовникът показва единайсет и десет."
+],
+[
+"17sqo09mnom",
+"Трябва ни единайсет и десет."
+],
+[
+"1fqsqvreck7",
+"единайсет и петнайсет"
+],
+[
+"2b2nd2bdvjo",
+"Часовникът показва единайсет и петнайсет."
+],
+[
+"pim1si5bem",
+"Трябва ни единайсет и петнайсет."
+],
+[
+"usyy4azvj8",
+"единайсет и двайсет"
+],
+[
+"2brrejim6bu",
+"Часовникът показва единайсет и двайсет."
+],
+[
+"1081cv3xl14",
+"Трябва ни единайсет и двайсет."
+],
+[
+"6cya0xsqis",
+"единайсет и двайсет и пет"
+],
+[
+"11g4njwvrvo",
+"Часовникът показва единайсет и двайсет и пет."
+],
+[
+"n0t1t2x5p5",
+"Трябва ни единайсет и двайсет и пет."
+],
+[
+"4rwkfieh5l",
+"единайсет и половина"
+],
+[
+"etxz7lgipa",
+"Часовникът показва единайсет и половина."
+],
+[
+"142fid15yve",
+"Трябва ни единайсет и половина."
+],
+[
+"1oprp7kbyph",
+"дванайсет без двайсет и пет"
+],
+[
+"arxm6udt5",
+"Часовникът показва дванайсет без двайсет и пет."
+],
+[
+"1xc0j2lefxf",
+"Трябва ни дванайсет без двайсет и пет."
+],
+[
+"28oo978iwrp",
+"дванайсет без двайсет"
+],
+[
+"3lc0yt234o",
+"Часовникът показва дванайсет без двайсет."
+],
+[
+"8wxjlww2e3",
+"Трябва ни дванайсет без двайсет."
+],
+[
+"ldto0xdnv8",
+"дванайсет без петнайсет"
+],
+[
+"zic377o14s",
+"Часовникът показва дванайсет без петнайсет."
+],
+[
+"1hf45u0cuyv",
+"Трябва ни дванайсет без петнайсет."
+],
+[
+"1u26hvausgt",
+"дванайсет без десет"
+],
+[
+"2f9z9s8gk7o",
+"Часовникът показва дванайсет без десет."
+],
+[
+"udgcws6my9",
+"Трябва ни дванайсет без десет."
+],
+[
+"lgtchs11ij",
+"дванайсет без пет"
+],
+[
+"21bj8k9umpk",
+"Часовникът показва дванайсет без пет."
+],
+[
+"2d3r7fmekr1",
+"Трябва ни дванайсет без пет."
+],
+[
+"27kkfsubadq",
+"Пекарната е отворена! Мирише на кифли!"
+],
+[
+"15zzblmpcna",
+"Пекарната отваря в шест часа."
+],
+[
+"1n77fm6esq7",
+"Пекарната отваря в шест и пет."
+],
+[
+"1qsa6slpj79",
+"Пекарната отваря в шест и десет."
+],
+[
+"ujoxyl6kso",
+"Пекарната отваря в шест и петнайсет."
+],
+[
+"dngr5vpsuh",
+"Пекарната отваря в шест и двайсет."
+],
+[
+"8x0wwb69h0",
+"Пекарната отваря в шест и двайсет и пет."
+],
+[
+"182md2mt69z",
+"Пекарната отваря в шест и половина."
+],
+[
+"eqr3snojeg",
+"Пекарната отваря в седем без двайсет и пет."
+],
+[
+"1rq7gd044sr",
+"Пекарната отваря в седем без двайсет."
+],
+[
+"4qiem25ir5",
+"Пекарната отваря в седем без петнайсет."
+],
+[
+"zv6q7sz3tm",
+"Пекарната отваря в седем без десет."
+],
+[
+"lws82qz09t",
+"Пекарната отваря в седем без пет."
+],
+[
+"41xkfr0a11",
+"Пекарната отваря в седем часа."
+],
+[
+"1li474c8x4i",
+"Пекарната отваря в седем и пет."
+],
+[
+"206timbqcnq",
+"Пекарната отваря в седем и десет."
+],
+[
+"z1nbnarq79",
+"Пекарната отваря в седем и петнайсет."
+],
+[
+"1khzil9eiid",
+"Пекарната отваря в седем и двайсет."
+],
+[
+"uq8qne1o3w",
+"Пекарната отваря в седем и двайсет и пет."
+],
+[
+"1l4njqhqwb9",
+"Пекарната отваря в седем и половина."
+],
+[
+"w9cfvk98hz",
+"Пекарната отваря в осем без двайсет и пет."
+],
+[
+"2fr1bnkg4ae",
+"Пекарната отваря в осем без двайсет."
+],
+[
+"24thcocluoa",
+"Пекарната отваря в осем без петнайсет."
+],
+[
+"15yjxo5v8c8",
+"Пекарната отваря в осем без десет."
+],
+[
+"2f9p36sbkga",
+"Пекарната отваря в осем без пет."
+],
+[
+"dluvh5gitv",
+"Пекарната отваря в осем часа."
+],
+[
+"2gg2vnoyiss",
+"Пекарната отваря в осем и пет."
+],
+[
+"1kziy07zng0",
+"Пекарната отваря в осем и десет."
+],
+[
+"1tss5c4rpg1",
+"Пекарната отваря в осем и петнайсет."
+],
+[
+"24sb30gkjbh",
+"Пекарната отваря в осем и двайсет."
+],
+[
+"52mczdk252",
+"Пекарната отваря в осем и двайсет и пет."
+],
+[
+"1bq86oxzed3",
+"Пекарната отваря в осем и половина."
+],
+[
+"1vvfeu81jqg",
+"Пекарната отваря в девет без двайсет и пет."
+],
+[
+"1zhrf9yke2r",
+"Пекарната отваря в девет без двайсет."
+],
+[
+"tn4rsdih8m",
+"Пекарната отваря в девет без петнайсет."
+],
+[
+"23jkqgydmm7",
+"Пекарната отваря в девет без десет."
+],
+[
+"fmlgqzcx2g",
+"Пекарната отваря в девет без пет."
+],
+[
+"eg2umh6jl8",
+"Пекарната отваря в девет часа."
+],
+[
+"1ztco2bfaba",
+"Пекарната отваря в девет и пет."
+],
+[
+"16r5qwxwqsc",
+"Пекарната отваря в девет и десет."
+],
+[
+"597mctwcqs",
+"Пекарната отваря в девет и петнайсет."
+],
+[
+"2brcbmfwo7u",
+"Пекарната отваря в девет и двайсет."
+],
+[
+"a65aeokuf3",
+"Пекарната отваря в девет и двайсет и пет."
+],
+[
+"23f1d2qrg5n",
+"Пекарната отваря в девет и половина."
+],
+[
+"hd0arqpc7m",
+"Пекарната отваря в десет без двайсет и пет."
+],
+[
+"smdx5w4s78",
+"Пекарната отваря в десет без двайсет."
+],
+[
+"2598s2r2pv5",
+"Пекарната отваря в десет без петнайсет."
+],
+[
+"9dc2m2kbv2",
+"Пекарната отваря в десет без десет."
+],
+[
+"1lpl4oog7ua",
+"Пекарната отваря в десет без пет."
+],
+[
+"1soilkzzcu6",
+"Звънецът би! Час е!"
+],
+[
+"2e2oyanyb79",
+"Училището започва в осем часа."
+],
+[
+"1kt3c69jk3v",
+"Училището започва в осем и пет."
+],
+[
+"lvxxnxm0p7",
+"Училището започва в осем и десет."
+],
+[
+"17daczxvv2y",
+"Училището започва в осем и петнайсет."
+],
+[
+"20j8r7bcg1",
+"Училището започва в осем и двайсет."
+],
+[
+"19r8tdobqkx",
+"Училището започва в осем и двайсет и пет."
+],
+[
+"27k2j1e1wzh",
+"Училището започва в осем и половина."
+],
+[
+"uxlqm5afv",
+"Училището започва в девет без двайсет и пет."
+],
+[
+"2cmgaoig52t",
+"Училището започва в девет без двайсет."
+],
+[
+"2azf38h05ai",
+"Училището започва в девет без петнайсет."
+],
+[
+"cbfmbxw0ee",
+"Училището започва в девет без десет."
+],
+[
+"1mjxaaja60k",
+"Училището започва в девет без пет."
+],
+[
+"293bmfornaw",
+"Училището започва в девет часа."
+],
+[
+"8v1l59l0c8",
+"Училището започва в девет и пет."
+],
+[
+"22pg64o6w2p",
+"Училището започва в девет и десет."
+],
+[
+"9q6r2uw7yo",
+"Училището започва в девет и петнайсет."
+],
+[
+"1mjwrt85bp2",
+"Училището започва в девет и двайсет."
+],
+[
+"1c44a6y0vn0",
+"Училището започва в девет и двайсет и пет."
+],
+[
+"1hyeymveuim",
+"Училището започва в девет и половина."
+],
+[
+"1u8jctxt56c",
+"Училището започва в десет без двайсет и пет."
+],
+[
+"18q4dbcram9",
+"Училището започва в десет без двайсет."
+],
+[
+"1z1ibcu6bcr",
+"Училището започва в десет без петнайсет."
+],
+[
+"1mdarc8xoxc",
+"Училището започва в десет без десет."
+],
+[
+"6107aq1az4",
+"Училището започва в десет без пет."
+],
+[
+"dnxrsjcpsx",
+"Училището започва в десет часа."
+],
+[
+"173i0ea60yu",
+"Училището започва в десет и пет."
+],
+[
+"1ldriah3f33",
+"Училището започва в десет и десет."
+],
+[
+"1vtmdwfw2ta",
+"Училището започва в десет и петнайсет."
+],
+[
+"13goy5qorpc",
+"Училището започва в десет и двайсет."
+],
+[
+"1nl3b1nqczi",
+"Училището започва в десет и двайсет и пет."
+],
+[
+"7yctft13ek",
+"Училището започва в десет и половина."
+],
+[
+"20sufir7ta7",
+"Училището започва в единайсет без двайсет и пет."
+],
+[
+"rpb4stea39",
+"Училището започва в единайсет без двайсет."
+],
+[
+"4b5yp4xhph",
+"Училището започва в единайсет без петнайсет."
+],
+[
+"tixuqufrj1",
+"Училището започва в единайсет без десет."
+],
+[
+"1fsivutw3u",
+"Училището започва в единайсет без пет."
+],
+[
+"1iz53xwkob5",
+"Училището започва в единайсет часа."
+],
+[
+"7yhvlumdkl",
+"Училището започва в единайсет и пет."
+],
+[
+"sgq1h1cmkj",
+"Училището започва в единайсет и десет."
+],
+[
+"1wgos1g2uoz",
+"Училището започва в единайсет и петнайсет."
+],
+[
+"mq68ga48hb",
+"Училището започва в единайсет и двайсет."
+],
+[
+"mjalpajybd",
+"Училището започва в единайсет и двайсет и пет."
+],
+[
+"2fby55pubs",
+"Училището започва в единайсет и половина."
+],
+[
+"1eiqak2atiq",
+"Училището започва в дванайсет без двайсет и пет."
+],
+[
+"1wpuwmwwm1",
+"Училището започва в дванайсет без двайсет."
+],
+[
+"y7lb7ivxjt",
+"Училището започва в дванайсет без петнайсет."
+],
+[
+"27665d9rofa",
+"Училището започва в дванайсет без десет."
+],
+[
+"1rtrgkxk2v4",
+"Училището започва в дванайсет без пет."
+],
+[
+"1waf6w0o954",
+"Супата е готова! Добър апетит!"
+],
+[
+"1kvjjjy4pul",
+"Обядът е в дванайсет часа."
+],
+[
+"ibbmiowwls",
+"Обядът е в дванайсет и пет."
+],
+[
+"21vzy0qmke4",
+"Обядът е в дванайсет и десет."
+],
+[
+"126y2rknjoo",
+"Обядът е в дванайсет и петнайсет."
+],
+[
+"28da842a4yz",
+"Обядът е в дванайсет и двайсет."
+],
+[
+"hq871dvglz",
+"Обядът е в дванайсет и двайсет и пет."
+],
+[
+"unq9vncyvk",
+"Обядът е в дванайсет и половина."
+],
+[
+"2ccbatq9q9m",
+"Обядът е в един без двайсет и пет."
+],
+[
+"1473190avm3",
+"Обядът е в един без двайсет."
+],
+[
+"812pcfzz2c",
+"Обядът е в един без петнайсет."
+],
+[
+"njzblnxdli",
+"Обядът е в един без десет."
+],
+[
+"xtr2iugsqj",
+"Обядът е в един без пет."
+],
+[
+"16tkd2lw2og",
+"Обядът е в един час."
+],
+[
+"wq1xyvgerj",
+"Обядът е в един и пет."
+],
+[
+"16julds2pn7",
+"Обядът е в един и десет."
+],
+[
+"13jseof0hhf",
+"Обядът е в един и петнайсет."
+],
+[
+"ucdwpupzyf",
+"Обядът е в един и двайсет."
+],
+[
+"obpao08z0s",
+"Обядът е в един и двайсет и пет."
+],
+[
+"2eeqh4zmkpk",
+"Обядът е в един и половина."
+],
+[
+"1f4tn1oirh0",
+"Обядът е в два без двайсет и пет."
+],
+[
+"1doyepd3iwd",
+"Обядът е в два без двайсет."
+],
+[
+"1xn07nrdy1o",
+"Обядът е в два без петнайсет."
+],
+[
+"bho81tggb7",
+"Обядът е в два без десет."
+],
+[
+"1lahiwlfgbd",
+"Обядът е в два без пет."
+],
+[
+"ttibfwzrvz",
+"Обядът е в два часа."
+],
+[
+"dgw46n2qk7",
+"Обядът е в два и пет."
+],
+[
+"27yxthnveoo",
+"Обядът е в два и десет."
+],
+[
+"1lpz2ulhbzp",
+"Обядът е в два и петнайсет."
+],
+[
+"lc5m9v7arz",
+"Обядът е в два и двайсет."
+],
+[
+"28479y1kok",
+"Обядът е в два и двайсет и пет."
+],
+[
+"1bppmr8qbpt",
+"Обядът е в два и половина."
+],
+[
+"ae04mu753x",
+"Обядът е в три без двайсет и пет."
+],
+[
+"vauobrxwjp",
+"Обядът е в три без двайсет."
+],
+[
+"j1nqt6b7uk",
+"Обядът е в три без петнайсет."
+],
+[
+"7qf99f4cc2",
+"Обядът е в три без десет."
+],
+[
+"25c5zce42zx",
+"Обядът е в три без пет."
+],
+[
+"1hdmlp65rnz",
+"Ту-туу! Влакът тръгна!"
+],
+[
+"2e27fwdqc9j",
+"Влакът тръгва в десет часа."
+],
+[
+"2ajc1xa6t28",
+"Влакът тръгва в десет и пет."
+],
+[
+"22dru8p6s1u",
+"Влакът тръгва в десет и десет."
+],
+[
+"ihm0klxcx3",
+"Влакът тръгва в десет и петнайсет."
+],
+[
+"15vc560e4gt",
+"Влакът тръгва в десет и двайсет."
+],
+[
+"2dmmgtm80js",
+"Влакът тръгва в десет и двайсет и пет."
+],
+[
+"17izff2um2w",
+"Влакът тръгва в десет и половина."
+],
+[
+"2b6jum99zor",
+"Влакът тръгва в единайсет без двайсет и пет."
+],
+[
+"red4bs4opr",
+"Влакът тръгва в единайсет без двайсет."
+],
+[
+"10kxx6jvlh1",
+"Влакът тръгва в единайсет без петнайсет."
+],
+[
+"1vmaop2gu8f",
+"Влакът тръгва в единайсет без десет."
+],
+[
+"25ovdaqbbic",
+"Влакът тръгва в единайсет без пет."
+],
+[
+"11siqwq8gxp",
+"Влакът тръгва в единайсет часа."
+],
+[
+"229xjtrsue2",
+"Влакът тръгва в единайсет и пет."
+],
+[
+"hll5vsj7sq",
+"Влакът тръгва в единайсет и десет."
+],
+[
+"sa5vqqntcd",
+"Влакът тръгва в единайсет и петнайсет."
+],
+[
+"6h7q96cjd8",
+"Влакът тръгва в единайсет и двайсет."
+],
+[
+"268x0y7w79e",
+"Влакът тръгва в единайсет и двайсет и пет."
+],
+[
+"1azp8qw2nkc",
+"Влакът тръгва в единайсет и половина."
+],
+[
+"2ga8r3l5fkt",
+"Влакът тръгва в дванайсет без двайсет и пет."
+],
+[
+"1cthuziofbw",
+"Влакът тръгва в дванайсет без двайсет."
+],
+[
+"1na3ttmhbbh",
+"Влакът тръгва в дванайсет без петнайсет."
+],
+[
+"18q3ioxpuc0",
+"Влакът тръгва в дванайсет без десет."
+],
+[
+"1w7mnkrelif",
+"Влакът тръгва в дванайсет без пет."
+],
+[
+"1kk8cp8pehn",
+"Влакът тръгва в дванайсет часа."
+],
+[
+"20dx4aoe56f",
+"Влакът тръгва в дванайсет и пет."
+],
+[
+"1lmrtbi49cy",
+"Влакът тръгва в дванайсет и десет."
+],
+[
+"1g0f0rfm293",
+"Влакът тръгва в дванайсет и петнайсет."
+],
+[
+"txtelyzyjh",
+"Влакът тръгва в дванайсет и двайсет."
+],
+[
+"1t2y77iijeu",
+"Влакът тръгва в дванайсет и двайсет и пет."
+],
+[
+"fmr147n6zg",
+"Влакът тръгва в дванайсет и половина."
+],
+[
+"u2jwkuxgur",
+"Влакът тръгва в един без двайсет и пет."
+],
+[
+"e371kzcpzg",
+"Влакът тръгва в един без двайсет."
+],
+[
+"aszfosi4jx",
+"Влакът тръгва в един без петнайсет."
+],
+[
+"15e2swv8tah",
+"Влакът тръгва в един без десет."
+],
+[
+"c7w28peqt0",
+"Влакът тръгва в един без пет."
+],
+[
+"tulztgmz58",
+"Влакът тръгва в един час."
+],
+[
+"20g8q5v7zib",
+"Влакът тръгва в един и пет."
+],
+[
+"jrh0xqbadj",
+"Влакът тръгва в един и десет."
+],
+[
+"211glnutbuo",
+"Влакът тръгва в един и петнайсет."
+],
+[
+"h05r0h7uzy",
+"Влакът тръгва в един и двайсет."
+],
+[
+"1pg9ty7barx",
+"Влакът тръгва в един и двайсет и пет."
+],
+[
+"1mae2mncfzu",
+"Влакът тръгва в един и половина."
+],
+[
+"14ly35yph84",
+"Влакът тръгва в два без двайсет и пет."
+],
+[
+"1f7hq8avq2e",
+"Влакът тръгва в два без двайсет."
+],
+[
+"uo6f3vracs",
+"Влакът тръгва в два без петнайсет."
+],
+[
+"10e3t5z3bxx",
+"Влакът тръгва в два без десет."
+],
+[
+"mpnw1ycwj4",
+"Влакът тръгва в два без пет."
+],
+[
+"2d3phsi3kdp",
+"Влакът тръгва в два часа."
+],
+[
+"1l2dert8783",
+"Влакът тръгва в два и пет."
+],
+[
+"18sp3jf7o4g",
+"Влакът тръгва в два и десет."
+],
+[
+"p3s58va3lt",
+"Влакът тръгва в два и петнайсет."
+],
+[
+"n498pxi0lk",
+"Влакът тръгва в два и двайсет."
+],
+[
+"bgyyh4ru3h",
+"Влакът тръгва в два и двайсет и пет."
+],
+[
+"108blrvdrok",
+"Влакът тръгва в два и половина."
+],
+[
+"1isbibuev1m",
+"Влакът тръгва в три без двайсет и пет."
+],
+[
+"479hpkl6f7",
+"Влакът тръгва в три без двайсет."
+],
+[
+"15siuf20byd",
+"Влакът тръгва в три без петнайсет."
+],
+[
+"ka4fri5ac6",
+"Влакът тръгва в три без десет."
+],
+[
+"u8n6qrj7dt",
+"Влакът тръгва в три без пет."
+],
+[
+"fcwc50z13u",
+"Влакът тръгва в три часа."
+],
+[
+"mnfiyy10cy",
+"Влакът тръгва в три и пет."
+],
+[
+"21qgjbc3pcz",
+"Влакът тръгва в три и десет."
+],
+[
+"1oa1hy923e5",
+"Влакът тръгва в три и петнайсет."
+],
+[
+"2boiphf7yfw",
+"Влакът тръгва в три и двайсет."
+],
+[
+"81s829nwq",
+"Влакът тръгва в три и двайсет и пет."
+],
+[
+"erm2nizx0e",
+"Влакът тръгва в три и половина."
+],
+[
+"73702jt2ez",
+"Влакът тръгва в четири без двайсет и пет."
+],
+[
+"ce1rmrgz5t",
+"Влакът тръгва в четири без двайсет."
+],
+[
+"1n8qbf0t9sl",
+"Влакът тръгва в четири без петнайсет."
+],
+[
+"zh55nd1z1g",
+"Влакът тръгва в четири без десет."
+],
+[
+"27kaerpuzl1",
+"Влакът тръгва в четири без пет."
+],
+[
+"1nkpw4q5bi",
+"Влакът тръгва в четири часа."
+],
+[
+"2a7alrrghef",
+"Влакът тръгва в четири и пет."
+],
+[
+"hn8mbk59vi",
+"Влакът тръгва в четири и десет."
+],
+[
+"103sf8i1bmi",
+"Влакът тръгва в четири и петнайсет."
+],
+[
+"z2acyq4xo2",
+"Влакът тръгва в четири и двайсет."
+],
+[
+"127t05gvxun",
+"Влакът тръгва в четири и двайсет и пет."
+],
+[
+"fafdnjfpmj",
+"Влакът тръгва в четири и половина."
+],
+[
+"40vgb4csf",
+"Влакът тръгва в пет без двайсет и пет."
+],
+[
+"3fwe91d51b",
+"Влакът тръгва в пет без двайсет."
+],
+[
+"1fiy60cwcez",
+"Влакът тръгва в пет без петнайсет."
+],
+[
+"27usss21vkn",
+"Влакът тръгва в пет без десет."
+],
+[
+"1ado4o37454",
+"Влакът тръгва в пет без пет."
+],
+[
+"lpcr1tq8bj",
+"Влакът тръгва в пет часа."
+],
+[
+"1f5rhla7vaj",
+"Влакът тръгва в пет и пет."
+],
+[
+"nwrjw1q2rq",
+"Влакът тръгва в пет и десет."
+],
+[
+"9r9t5l1wym",
+"Влакът тръгва в пет и петнайсет."
+],
+[
+"ay9eny8lip",
+"Влакът тръгва в пет и двайсет."
+],
+[
+"1409jtuql7p",
+"Влакът тръгва в пет и двайсет и пет."
+],
+[
+"1wg2wpbqxv",
+"Влакът тръгва в пет и половина."
+],
+[
+"18p9xs58ku0",
+"Влакът тръгва в шест без двайсет и пет."
+],
+[
+"xrd2y29z1a",
+"Влакът тръгва в шест без двайсет."
+],
+[
+"1373lqogxji",
+"Влакът тръгва в шест без петнайсет."
+],
+[
+"463e4a37yc",
+"Влакът тръгва в шест без десет."
+],
+[
+"prtn55pguc",
+"Влакът тръгва в шест без пет."
+],
+[
+"1i15atyk6b2",
+"Влакът тръгва в шест часа."
+],
+[
+"1ve4muujl1m",
+"Влакът тръгва в шест и пет."
+],
+[
+"81dwmy5uxx",
+"Влакът тръгва в шест и десет."
+],
+[
+"19fi5lquzqd",
+"Влакът тръгва в шест и петнайсет."
+],
+[
+"1zlpj3nawpa",
+"Влакът тръгва в шест и двайсет."
+],
+[
+"1lyvkt0jrdn",
+"Влакът тръгва в шест и двайсет и пет."
+],
+[
+"14odxjcmedh",
+"Влакът тръгва в шест и половина."
+],
+[
+"tdcsi5bvoe",
+"Влакът тръгва в седем без двайсет и пет."
+],
+[
+"1kbj0498r8",
+"Влакът тръгва в седем без двайсет."
+],
+[
+"295nbpv5f5h",
+"Влакът тръгва в седем без петнайсет."
+],
+[
+"cra3t7lpwi",
+"Влакът тръгва в седем без десет."
+],
+[
+"107m7t1svpl",
+"Влакът тръгва в седем без пет."
+],
+[
+"1lhavf8ydg1",
+"Светлините угаснаха! Филмът започна!"
+],
+[
+"22y3sqiilgf",
+"Филмът започва в пет часа."
+],
+[
+"3b23omv578",
+"Филмът започва в пет и пет."
+],
+[
+"r869ybx3gc",
+"Филмът започва в пет и десет."
+],
+[
+"1wrxg5m10md",
+"Филмът започва в пет и петнайсет."
+],
+[
+"2f44s8ui0sw",
+"Филмът започва в пет и двайсет."
+],
+[
+"2dljehud6fm",
+"Филмът започва в пет и двайсет и пет."
+],
+[
+"dz2a7ybzul",
+"Филмът започва в пет и половина."
+],
+[
+"l3272e68ou",
+"Филмът започва в шест без двайсет и пет."
+],
+[
+"ebkrifo6mt",
+"Филмът започва в шест без двайсет."
+],
+[
+"gbga6it4hj",
+"Филмът започва в шест без петнайсет."
+],
+[
+"21dg18os42a",
+"Филмът започва в шест без десет."
+],
+[
+"o18wjwxvrq",
+"Филмът започва в шест без пет."
+],
+[
+"ly1ocqzft8",
+"Филмът започва в шест часа."
+],
+[
+"h8usiea20y",
+"Филмът започва в шест и пет."
+],
+[
+"2b1fq5bys8w",
+"Филмът започва в шест и десет."
+],
+[
+"1644e9u2xi",
+"Филмът започва в шест и петнайсет."
+],
+[
+"19qnkyu9uyh",
+"Филмът започва в шест и двайсет."
+],
+[
+"1lee5d6wp2k",
+"Филмът започва в шест и двайсет и пет."
+],
+[
+"10b21wwiy3k",
+"Филмът започва в шест и половина."
+],
+[
+"68sn8fnhy8",
+"Филмът започва в седем без двайсет и пет."
+],
+[
+"16edq5lc2ow",
+"Филмът започва в седем без двайсет."
+],
+[
+"1newjd22cn2",
+"Филмът започва в седем без петнайсет."
+],
+[
+"v6hqalt71x",
+"Филмът започва в седем без десет."
+],
+[
+"12pq0ekthib",
+"Филмът започва в седем без пет."
+],
+[
+"1pp4k6vrb1n",
+"Филмът започва в седем часа."
+],
+[
+"vz07wehy26",
+"Филмът започва в седем и пет."
+],
+[
+"17ed9dumwm7",
+"Филмът започва в седем и десет."
+],
+[
+"gt1gpe6ipl",
+"Филмът започва в седем и петнайсет."
+],
+[
+"1b15tlozf11",
+"Филмът започва в седем и двайсет."
+],
+[
+"d5im8718vs",
+"Филмът започва в седем и двайсет и пет."
+],
+[
+"29zsv61fzjq",
+"Филмът започва в седем и половина."
+],
+[
+"lne9xq3ccz",
+"Филмът започва в осем без двайсет и пет."
+],
+[
+"2f6c1sv4bhv",
+"Филмът започва в осем без двайсет."
+],
+[
+"fuky9vea0g",
+"Филмът започва в осем без петнайсет."
+],
+[
+"2eowbtb6tor",
+"Филмът започва в осем без десет."
+],
+[
+"1s0vz8vfcry",
+"Филмът започва в осем без пет."
+],
+[
+"2e2dfn8r07f",
+"Филмът започва в осем часа."
+],
+[
+"5zy95qorml",
+"Филмът започва в осем и пет."
+],
+[
+"148eljmwrig",
+"Филмът започва в осем и десет."
+],
+[
+"2eyyt9hw4zi",
+"Филмът започва в осем и петнайсет."
+],
+[
+"yqao7frqzr",
+"Филмът започва в осем и двайсет."
+],
+[
+"18c7zmw2sa4",
+"Филмът започва в осем и двайсет и пет."
+],
+[
+"1mfzp5vjhxt",
+"Филмът започва в осем и половина."
+],
+[
+"19no6ox8pkm",
+"Филмът започва в девет без двайсет и пет."
+],
+[
+"89c5d1utr",
+"Филмът започва в девет без двайсет."
+],
+[
+"1gzuzurssj0",
+"Филмът започва в девет без петнайсет."
+],
+[
+"1hjeu0u2b35",
+"Филмът започва в девет без десет."
+],
+[
+"11tb9kb41gv",
+"Филмът започва в девет без пет."
+],
+[
+"20579f92un4",
+"Лека нощ, Блуп!"
+],
+[
+"23znjhuzwcx",
+"Време за сън е в седем часа."
+],
+[
+"webbh3qul4",
+"Време за сън е в седем и пет."
+],
+[
+"1idkddyq32q",
+"Време за сън е в седем и десет."
+],
+[
+"1kj4esvnya5",
+"Време за сън е в седем и петнайсет."
+],
+[
+"2fn3ktamayn",
+"Време за сън е в седем и двайсет."
+],
+[
+"16px34fecjp",
+"Време за сън е в седем и двайсет и пет."
+],
+[
+"2gh4mjnumaq",
+"Време за сън е в седем и половина."
+],
+[
+"23ab1m9cvnz",
+"Време за сън е в осем без двайсет и пет."
+],
+[
+"1oipquiqkpp",
+"Време за сън е в осем без двайсет."
+],
+[
+"13cu8hucao4",
+"Време за сън е в осем без петнайсет."
+],
+[
+"1n3oudgmvy4",
+"Време за сън е в осем без десет."
+],
+[
+"1fu81rmpryp",
+"Време за сън е в осем без пет."
+],
+[
+"1kv00e8mhzo",
+"Време за сън е в осем часа."
+],
+[
+"ziq5i3ecgg",
+"Време за сън е в осем и пет."
+],
+[
+"27rvf1vf59t",
+"Време за сън е в осем и десет."
+],
+[
+"1xn0h5820l7",
+"Време за сън е в осем и петнайсет."
+],
+[
+"18r42pk95ir",
+"Време за сън е в осем и двайсет."
+],
+[
+"1jobokfrhac",
+"Време за сън е в осем и двайсет и пет."
+],
+[
+"9kpkp6h8go",
+"Време за сън е в осем и половина."
+],
+[
+"fs2dr7q4wc",
+"Време за сън е в девет без двайсет и пет."
+],
+[
+"w5xoown419",
+"Време за сън е в девет без двайсет."
+],
+[
+"1sch3yidxy0",
+"Време за сън е в девет без петнайсет."
+],
+[
+"1uw67t2l1u0",
+"Време за сън е в девет без десет."
+],
+[
+"22chmr5rzkw",
+"Време за сън е в девет без пет."
+],
+[
+"1ss12pa9mmn",
+"Време за сън е в девет часа."
+],
+[
+"2f2fca5ydx1",
+"Време за сън е в девет и пет."
+],
+[
+"179bhxy32mv",
+"Време за сън е в девет и десет."
+],
+[
+"t9uienj57z",
+"Време за сън е в девет и петнайсет."
+],
+[
+"1vw70kwxvpg",
+"Време за сън е в девет и двайсет."
+],
+[
+"1tfvwz9kog",
+"Време за сън е в девет и двайсет и пет."
+],
+[
+"t7ttx220uf",
+"Време за сън е в девет и половина."
+],
+[
+"1jy0m3uxsx5",
+"Време за сън е в десет без двайсет и пет."
+],
+[
+"emq9ue23pg",
+"Време за сън е в десет без двайсет."
+],
+[
+"22fbmsfdupo",
+"Време за сън е в десет без петнайсет."
+],
+[
+"29tqby734er",
+"Време за сън е в десет без десет."
+],
+[
+"17shmp8swte",
+"Време за сън е в десет без пет."
+],
+[
+"ntj2p9sbwp",
+"Нагласи часовника."
+],
+[
+"1o8jz6n305g",
+"Градът работи като часовник!"
+],
+[
+"15ikhjg7bkb",
+"Градът на часовника"
+]
+],
+"en": [
+[
+"yzi668ri3e",
+"twelve o'clock"
+],
+[
+"24zwsu3xawe",
+"The clock says twelve o'clock."
+],
+[
+"jkawbe3phm",
+"We need twelve o'clock."
+],
+[
+"m7vbsz0x5x",
+"five past twelve"
+],
+[
+"elfvuo1h6x",
+"The clock says five past twelve."
+],
+[
+"wviztb6891",
+"We need five past twelve."
+],
+[
+"ksxvy3g8er",
+"ten past twelve"
+],
+[
+"av5aw0yrf4",
+"The clock says ten past twelve."
+],
+[
+"13ixab1i90o",
+"We need ten past twelve."
+],
+[
+"2zlphyigry",
+"quarter past twelve"
+],
+[
+"1lnm4a0ax5z",
+"The clock says quarter past twelve."
+],
+[
+"1f7zpcsa6cf",
+"We need quarter past twelve."
+],
+[
+"dd9fqe1lar",
+"twenty past twelve"
+],
+[
+"56li5iv0bw",
+"The clock says twenty past twelve."
+],
+[
+"14eddolt538",
+"We need twenty past twelve."
+],
+[
+"1sfvl0i45lt",
+"twenty-five past twelve"
+],
+[
+"sxvklet217",
+"The clock says twenty-five past twelve."
+],
+[
+"19mns9binl6",
+"We need twenty-five past twelve."
+],
+[
+"aqbct4mk0o",
+"half past twelve"
+],
+[
+"21xo7y35d57",
+"The clock says half past twelve."
+],
+[
+"adc9owwbg8",
+"We need half past twelve."
+],
+[
+"9gg9jen81g",
+"twenty-five to one"
+],
+[
+"2ddjg9ntb4z",
+"The clock says twenty-five to one."
+],
+[
+"200q7uyms",
+"We need twenty-five to one."
+],
+[
+"1u8s8fmo1ri",
+"twenty to one"
+],
+[
+"1n1tvw2zvdd",
+"The clock says twenty to one."
+],
+[
+"1g6cabdo8lr",
+"We need twenty to one."
+],
+[
+"24xljeaklmw",
+"quarter to one"
+],
+[
+"fit5f423do",
+"The clock says quarter to one."
+],
+[
+"t2oclqinr1",
+"We need quarter to one."
+],
+[
+"159r84z30e7",
+"ten to one"
+],
+[
+"zd20dd3v90",
+"The clock says ten to one."
+],
+[
+"1l92vjsm2qx",
+"We need ten to one."
+],
+[
+"1f1cor2l81x",
+"five to one"
+],
+[
+"fr53q6tgq9",
+"The clock says five to one."
+],
+[
+"17ngbvj78uq",
+"We need five to one."
+],
+[
+"1b1cc6s00ag",
+"one o'clock"
+],
+[
+"91ejknwtdf",
+"The clock says one o'clock."
+],
+[
+"1j1416pyw4g",
+"We need one o'clock."
+],
+[
+"2dh537u3we6",
+"five past one"
+],
+[
+"1o2s9x0f3j0",
+"The clock says five past one."
+],
+[
+"1650hd7z0ux",
+"We need five past one."
+],
+[
+"zankzdbfxw",
+"ten past one"
+],
+[
+"1p7xi1ti83s",
+"The clock says ten past one."
+],
+[
+"49i06pzyri",
+"We need ten past one."
+],
+[
+"1unbrva9p27",
+"quarter past one"
+],
+[
+"owoxmwmt6r",
+"The clock says quarter past one."
+],
+[
+"29k9p220e70",
+"We need quarter past one."
+],
+[
+"iimbxacqpr",
+"twenty past one"
+],
+[
+"1zo8yvffejg",
+"The clock says twenty past one."
+],
+[
+"1wspkgsigr6",
+"We need twenty past one."
+],
+[
+"19mzkqh2eah",
+"twenty-five past one"
+],
+[
+"1mizqq36lvv",
+"The clock says twenty-five past one."
+],
+[
+"1nxeszfa3uw",
+"We need twenty-five past one."
+],
+[
+"1rnuv3708w6",
+"half past one"
+],
+[
+"19l6w0kqdq5",
+"The clock says half past one."
+],
+[
+"1l39g9ww9p0",
+"We need half past one."
+],
+[
+"1jvycjhbquv",
+"twenty-five to two"
+],
+[
+"21ewekajq3j",
+"The clock says twenty-five to two."
+],
+[
+"2dv9h0bghs1",
+"We need twenty-five to two."
+],
+[
+"1j93xfr4h1b",
+"twenty to two"
+],
+[
+"yukb86ibkk",
+"The clock says twenty to two."
+],
+[
+"1p8y06404x7",
+"We need twenty to two."
+],
+[
+"jl3r4fxmej",
+"quarter to two"
+],
+[
+"1lhx2dst9wj",
+"The clock says quarter to two."
+],
+[
+"18bsy7p6xd7",
+"We need quarter to two."
+],
+[
+"2f5vv3rsgcs",
+"ten to two"
+],
+[
+"27w230hgt2y",
+"The clock says ten to two."
+],
+[
+"10iqypmg7ib",
+"We need ten to two."
+],
+[
+"1b62xxyb0pv",
+"five to two"
+],
+[
+"1s2gdg6fr2n",
+"The clock says five to two."
+],
+[
+"26zfeyf6yzo",
+"We need five to two."
+],
+[
+"1scmrq5favl",
+"two o'clock"
+],
+[
+"1vejzuppiv0",
+"The clock says two o'clock."
+],
+[
+"1zclld6khd6",
+"We need two o'clock."
+],
+[
+"rwl0akng2t",
+"five past two"
+],
+[
+"2213y6c2m9e",
+"The clock says five past two."
+],
+[
+"1zo2giq8hg5",
+"We need five past two."
+],
+[
+"1k5gckxj235",
+"ten past two"
+],
+[
+"2b2s65mj2mq",
+"The clock says ten past two."
+],
+[
+"xffxisjex7",
+"We need ten past two."
+],
+[
+"fhhb25imtt",
+"quarter past two"
+],
+[
+"4zyzmnswka",
+"The clock says quarter past two."
+],
+[
+"1487n8gi3c0",
+"We need quarter past two."
+],
+[
+"1ce8ayxu1ld",
+"twenty past two"
+],
+[
+"xtbp0rgeg1",
+"The clock says twenty past two."
+],
+[
+"1umq5ouzsln",
+"We need twenty past two."
+],
+[
+"1h1613xwpsm",
+"twenty-five past two"
+],
+[
+"5szol3bn0s",
+"The clock says twenty-five past two."
+],
+[
+"1z62baof5zc",
+"We need twenty-five past two."
+],
+[
+"khurokz6gl",
+"half past two"
+],
+[
+"1khfzevtrmg",
+"The clock says half past two."
+],
+[
+"1petpsy1n0j",
+"We need half past two."
+],
+[
+"luouqv3bff",
+"twenty-five to three"
+],
+[
+"14rm701jv34",
+"The clock says twenty-five to three."
+],
+[
+"16i6fic4qcx",
+"We need twenty-five to three."
+],
+[
+"14eaxjnrst8",
+"twenty to three"
+],
+[
+"c0xx6bju9z",
+"The clock says twenty to three."
+],
+[
+"zcnbg3yozn",
+"We need twenty to three."
+],
+[
+"gfxnld0n5e",
+"quarter to three"
+],
+[
+"rv9ninn7g2",
+"The clock says quarter to three."
+],
+[
+"ngl9cty8eo",
+"We need quarter to three."
+],
+[
+"1brvsz0jni4",
+"ten to three"
+],
+[
+"1rb52d9eono",
+"The clock says ten to three."
+],
+[
+"23gpkmedrcj",
+"We need ten to three."
+],
+[
+"19fxlxfsol",
+"five to three"
+],
+[
+"1sct64o6p8j",
+"The clock says five to three."
+],
+[
+"xxkigt85kn",
+"We need five to three."
+],
+[
+"1qouwvnu6bj",
+"three o'clock"
+],
+[
+"1kbp5mmhkai",
+"The clock says three o'clock."
+],
+[
+"1wegngdkgho",
+"We need three o'clock."
+],
+[
+"144hzuqf6vi",
+"five past three"
+],
+[
+"1k8ok4a9c9q",
+"The clock says five past three."
+],
+[
+"m78957ckid",
+"We need five past three."
+],
+[
+"2cgkcpvtlaj",
+"ten past three"
+],
+[
+"1i2w659sg8t",
+"The clock says ten past three."
+],
+[
+"vztsskb1rm",
+"We need ten past three."
+],
+[
+"16lxasyno6t",
+"quarter past three"
+],
+[
+"w0dl4n5sjh",
+"The clock says quarter past three."
+],
+[
+"1ttsbofnzg0",
+"We need quarter past three."
+],
+[
+"18y2ktgarb9",
+"twenty past three"
+],
+[
+"c7723op8xz",
+"The clock says twenty past three."
+],
+[
+"1no1ojjs8u",
+"We need twenty past three."
+],
+[
+"1dgltchxim3",
+"twenty-five past three"
+],
+[
+"1hwy391nwwy",
+"The clock says twenty-five past three."
+],
+[
+"1x5eoq7pfnx",
+"We need twenty-five past three."
+],
+[
+"7045ne7s9g",
+"half past three"
+],
+[
+"1o5ff2q9a79",
+"The clock says half past three."
+],
+[
+"wpgczj1j24",
+"We need half past three."
+],
+[
+"10wa0fj5osu",
+"twenty-five to four"
+],
+[
+"9m7klymum9",
+"The clock says twenty-five to four."
+],
+[
+"ymmlz1riz6",
+"We need twenty-five to four."
+],
+[
+"2b59ax2x9w9",
+"twenty to four"
+],
+[
+"fns24ldn39",
+"The clock says twenty to four."
+],
+[
+"243qv6u86bf",
+"We need twenty to four."
+],
+[
+"1wjj8ffuk0v",
+"quarter to four"
+],
+[
+"2g4n4sdtw75",
+"The clock says quarter to four."
+],
+[
+"1ah4b3ub961",
+"We need quarter to four."
+],
+[
+"68i19bpvyd",
+"ten to four"
+],
+[
+"1pcks6ubh2n",
+"The clock says ten to four."
+],
+[
+"1nrmlb94o90",
+"We need ten to four."
+],
+[
+"22cxo7sl1jq",
+"five to four"
+],
+[
+"1lggqe2vy0t",
+"The clock says five to four."
+],
+[
+"2dthgsdrcn4",
+"We need five to four."
+],
+[
+"h0i8o8rywc",
+"four o'clock"
+],
+[
+"1l4uxzdw5jg",
+"The clock says four o'clock."
+],
+[
+"wtewwoo94z",
+"We need four o'clock."
+],
+[
+"1vofps9k01v",
+"five past four"
+],
+[
+"447r794gjs",
+"The clock says five past four."
+],
+[
+"6ufnvfk25r",
+"We need five past four."
+],
+[
+"2du0rf6bziv",
+"ten past four"
+],
+[
+"u5cu86ptew",
+"The clock says ten past four."
+],
+[
+"1p5db2huobc",
+"We need ten past four."
+],
+[
+"1hlq7v6scwd",
+"quarter past four"
+],
+[
+"1ajzwl07rnv",
+"The clock says quarter past four."
+],
+[
+"o2szvxs123",
+"We need quarter past four."
+],
+[
+"lqp7s0bzxn",
+"twenty past four"
+],
+[
+"2dsbr17lkms",
+"The clock says twenty past four."
+],
+[
+"1dytfyi8ad2",
+"We need twenty past four."
+],
+[
+"1564t1kdr2d",
+"twenty-five past four"
+],
+[
+"1uvmwoikju8",
+"The clock says twenty-five past four."
+],
+[
+"1u62o4f1rr0",
+"We need twenty-five past four."
+],
+[
+"bs7ho83pa2",
+"half past four"
+],
+[
+"1z1s2xo82by",
+"The clock says half past four."
+],
+[
+"tjejbh9rmx",
+"We need half past four."
+],
+[
+"26fw632h2q7",
+"twenty-five to five"
+],
+[
+"v100nk81y3",
+"The clock says twenty-five to five."
+],
+[
+"1lhma2dlsbt",
+"We need twenty-five to five."
+],
+[
+"y81prukfdl",
+"twenty to five"
+],
+[
+"2dmrid041fm",
+"The clock says twenty to five."
+],
+[
+"vzv1m18qqf",
+"We need twenty to five."
+],
+[
+"2a0xvijqlhv",
+"quarter to five"
+],
+[
+"1nyu307u36c",
+"The clock says quarter to five."
+],
+[
+"1obo698ov83",
+"We need quarter to five."
+],
+[
+"finzgkxtis",
+"ten to five"
+],
+[
+"1iusatprxhd",
+"The clock says ten to five."
+],
+[
+"7stwvgtqsx",
+"We need ten to five."
+],
+[
+"1c8ji0gmpf2",
+"five to five"
+],
+[
+"13cjgf9ybqd",
+"The clock says five to five."
+],
+[
+"2ahw18nepqr",
+"We need five to five."
+],
+[
+"1cb6an0fte5",
+"five o'clock"
+],
+[
+"16tc6877xbs",
+"The clock says five o'clock."
+],
+[
+"1oaked9fi31",
+"We need five o'clock."
+],
+[
+"1npy19jvmxz",
+"five past five"
+],
+[
+"11v6yrmyb5y",
+"The clock says five past five."
+],
+[
+"1cjo8gdadnx",
+"We need five past five."
+],
+[
+"1zdsvis2134",
+"ten past five"
+],
+[
+"m52nzb5vg",
+"The clock says ten past five."
+],
+[
+"a65e1rfcfg",
+"We need ten past five."
+],
+[
+"4ktk56rslr",
+"quarter past five"
+],
+[
+"15tfq2qpc25",
+"The clock says quarter past five."
+],
+[
+"uufqi3ldly",
+"We need quarter past five."
+],
+[
+"22y9fpn3u37",
+"twenty past five"
+],
+[
+"16b7cvn17w2",
+"The clock says twenty past five."
+],
+[
+"12618pbhgps",
+"We need twenty past five."
+],
+[
+"10jr6arw22l",
+"twenty-five past five"
+],
+[
+"28rnns41fa8",
+"The clock says twenty-five past five."
+],
+[
+"od1ndug8nz",
+"We need twenty-five past five."
+],
+[
+"1r231370pbd",
+"half past five"
+],
+[
+"230x0daqi6t",
+"The clock says half past five."
+],
+[
+"268nekd3s1z",
+"We need half past five."
+],
+[
+"d240vrlzis",
+"twenty-five to six"
+],
+[
+"18duqbg9azl",
+"The clock says twenty-five to six."
+],
+[
+"vn7c1udj9z",
+"We need twenty-five to six."
+],
+[
+"1o41ci5up4t",
+"twenty to six"
+],
+[
+"dr8cok8lps",
+"The clock says twenty to six."
+],
+[
+"1r2mrva63bu",
+"We need twenty to six."
+],
+[
+"wikoem97su",
+"quarter to six"
+],
+[
+"8lny0hu05g",
+"The clock says quarter to six."
+],
+[
+"1cfsqcpdz2j",
+"We need quarter to six."
+],
+[
+"c4c3c2sdkf",
+"ten to six"
+],
+[
+"1qk5qggwswq",
+"The clock says ten to six."
+],
+[
+"wr758wnio8",
+"We need ten to six."
+],
+[
+"4gdzi612j3",
+"five to six"
+],
+[
+"zadwx5pnc3",
+"The clock says five to six."
+],
+[
+"14eixn5bhwz",
+"We need five to six."
+],
+[
+"27bnyefne1c",
+"six o'clock"
+],
+[
+"62gbxfvx1x",
+"The clock says six o'clock."
+],
+[
+"392s08u3cg",
+"We need six o'clock."
+],
+[
+"2b1vxl0lyxg",
+"five past six"
+],
+[
+"3y2n4wvkti",
+"The clock says five past six."
+],
+[
+"23jf3jeiiev",
+"We need five past six."
+],
+[
+"10s8f37kdso",
+"ten past six"
+],
+[
+"546jfebygi",
+"The clock says ten past six."
+],
+[
+"2gaasnv054l",
+"We need ten past six."
+],
+[
+"xna73cgo7c",
+"quarter past six"
+],
+[
+"29qdwlzqs6g",
+"The clock says quarter past six."
+],
+[
+"1qqs0fq846g",
+"We need quarter past six."
+],
+[
+"11pzyasveu",
+"twenty past six"
+],
+[
+"ogeo1gu8ip",
+"The clock says twenty past six."
+],
+[
+"gvz7xtwzn6",
+"We need twenty past six."
+],
+[
+"mdjcsm9lln",
+"twenty-five past six"
+],
+[
+"swlbm2s63l",
+"The clock says twenty-five past six."
+],
+[
+"1rhdf5royr0",
+"We need twenty-five past six."
+],
+[
+"1paq0khhr0q",
+"half past six"
+],
+[
+"vexz256q7c",
+"The clock says half past six."
+],
+[
+"zubj3c6ctg",
+"We need half past six."
+],
+[
+"24m16pfxtan",
+"twenty-five to seven"
+],
+[
+"gmhqpy1faa",
+"The clock says twenty-five to seven."
+],
+[
+"1lpxap4q337",
+"We need twenty-five to seven."
+],
+[
+"1ykb7nu09sn",
+"twenty to seven"
+],
+[
+"2ci3lnipc4t",
+"The clock says twenty to seven."
+],
+[
+"1py6e2zcx3n",
+"We need twenty to seven."
+],
+[
+"24ja7k65hie",
+"quarter to seven"
+],
+[
+"1yc6rmblb02",
+"The clock says quarter to seven."
+],
+[
+"ucjfqn5729",
+"We need quarter to seven."
+],
+[
+"1pkzpwi403c",
+"ten to seven"
+],
+[
+"qwwy7w0o4p",
+"The clock says ten to seven."
+],
+[
+"9mazpxbcb",
+"We need ten to seven."
+],
+[
+"ma16tnbyd1",
+"five to seven"
+],
+[
+"4ol80m38y4",
+"The clock says five to seven."
+],
+[
+"17dz2dgq6tp",
+"We need five to seven."
+],
+[
+"2bj23px2biz",
+"seven o'clock"
+],
+[
+"28ee4q61vuy",
+"The clock says seven o'clock."
+],
+[
+"29kr2d5clz7",
+"We need seven o'clock."
+],
+[
+"ul7mshkx4h",
+"five past seven"
+],
+[
+"izvtdu6qi9",
+"The clock says five past seven."
+],
+[
+"pwd1bfegf9",
+"We need five past seven."
+],
+[
+"d8tr4aunjt",
+"ten past seven"
+],
+[
+"13n0jk2xm5o",
+"The clock says ten past seven."
+],
+[
+"28h587xf4zy",
+"We need ten past seven."
+],
+[
+"gwesaa413o",
+"quarter past seven"
+],
+[
+"yuiu6vcdxt",
+"The clock says quarter past seven."
+],
+[
+"143tyspg5xe",
+"We need quarter past seven."
+],
+[
+"24rdmupelud",
+"twenty past seven"
+],
+[
+"1nks4xd94td",
+"The clock says twenty past seven."
+],
+[
+"1bjug36yts9",
+"We need twenty past seven."
+],
+[
+"24thzz8u5k8",
+"twenty-five past seven"
+],
+[
+"16ashd3ubww",
+"The clock says twenty-five past seven."
+],
+[
+"2bbhwdt047g",
+"We need twenty-five past seven."
+],
+[
+"lyu4kykm2t",
+"half past seven"
+],
+[
+"23fb2z3gk9r",
+"The clock says half past seven."
+],
+[
+"11b9fmqas5g",
+"We need half past seven."
+],
+[
+"23mxdev50rj",
+"twenty-five to eight"
+],
+[
+"dx2w9av7tp",
+"The clock says twenty-five to eight."
+],
+[
+"13w5tyaledx",
+"We need twenty-five to eight."
+],
+[
+"s7dpqgvcyy",
+"twenty to eight"
+],
+[
+"9659jp41fy",
+"The clock says twenty to eight."
+],
+[
+"b7slwduixh",
+"We need twenty to eight."
+],
+[
+"2dcovzl2rhn",
+"quarter to eight"
+],
+[
+"21mnqujj9d8",
+"The clock says quarter to eight."
+],
+[
+"voliji31a",
+"We need quarter to eight."
+],
+[
+"crd43eqzrk",
+"ten to eight"
+],
+[
+"7ouu2too4k",
+"The clock says ten to eight."
+],
+[
+"agccpq6tun",
+"We need ten to eight."
+],
+[
+"sqc5k14iox",
+"five to eight"
+],
+[
+"f77ttk7129",
+"The clock says five to eight."
+],
+[
+"20qlpw5mvm",
+"We need five to eight."
+],
+[
+"2dgzhtkgcoe",
+"eight o'clock"
+],
+[
+"27nj2n3rjz2",
+"The clock says eight o'clock."
+],
+[
+"bctbd12kt2",
+"We need eight o'clock."
+],
+[
+"1n4pz8002nh",
+"five past eight"
+],
+[
+"23idyzz3ndh",
+"The clock says five past eight."
+],
+[
+"12aihht998b",
+"We need five past eight."
+],
+[
+"2crk6ehaym4",
+"ten past eight"
+],
+[
+"22r353sv5ue",
+"The clock says ten past eight."
+],
+[
+"12f1vp5ttdc",
+"We need ten past eight."
+],
+[
+"26vctupzdma",
+"quarter past eight"
+],
+[
+"1h4t875h8y4",
+"The clock says quarter past eight."
+],
+[
+"821bi2b2ha",
+"We need quarter past eight."
+],
+[
+"ygwsgp9dls",
+"twenty past eight"
+],
+[
+"1qlmhb3nbzs",
+"The clock says twenty past eight."
+],
+[
+"920fru9y2u",
+"We need twenty past eight."
+],
+[
+"2czz677jpke",
+"twenty-five past eight"
+],
+[
+"1nzcy87mjpg",
+"The clock says twenty-five past eight."
+],
+[
+"z3uwwqpp4x",
+"We need twenty-five past eight."
+],
+[
+"1fo03jfbf96",
+"half past eight"
+],
+[
+"1rz61kxaskb",
+"The clock says half past eight."
+],
+[
+"1i03jy4at7s",
+"We need half past eight."
+],
+[
+"1x95u81i5py",
+"twenty-five to nine"
+],
+[
+"1oqb2u3hac9",
+"The clock says twenty-five to nine."
+],
+[
+"dckdu1vqny",
+"We need twenty-five to nine."
+],
+[
+"18q6m21p7qv",
+"twenty to nine"
+],
+[
+"24qvma8nc5p",
+"The clock says twenty to nine."
+],
+[
+"294rtqns6r8",
+"We need twenty to nine."
+],
+[
+"rpfsvn5t7r",
+"quarter to nine"
+],
+[
+"yg0nkgzmf3",
+"The clock says quarter to nine."
+],
+[
+"1ru72kuyjz7",
+"We need quarter to nine."
+],
+[
+"1oo1n8udeqh",
+"ten to nine"
+],
+[
+"sjqoguorsd",
+"The clock says ten to nine."
+],
+[
+"zdehjhym5c",
+"We need ten to nine."
+],
+[
+"1a1g4b3u80j",
+"five to nine"
+],
+[
+"exckz4vbmy",
+"The clock says five to nine."
+],
+[
+"27abgb8ep9z",
+"We need five to nine."
+],
+[
+"e87dcl41s7",
+"nine o'clock"
+],
+[
+"2apw3hxrwyc",
+"The clock says nine o'clock."
+],
+[
+"1t1s6qg0yf4",
+"We need nine o'clock."
+],
+[
+"1vqmktw26x2",
+"five past nine"
+],
+[
+"1nnj23v5vb",
+"The clock says five past nine."
+],
+[
+"zp5mlo1tqw",
+"We need five past nine."
+],
+[
+"1vpqoabgqrg",
+"ten past nine"
+],
+[
+"ri3a0wv931",
+"The clock says ten past nine."
+],
+[
+"1vpjf55s7om",
+"We need ten past nine."
+],
+[
+"w9onpk0x7v",
+"quarter past nine"
+],
+[
+"nh1ua5sbf9",
+"The clock says quarter past nine."
+],
+[
+"p4ij1bpd3n",
+"We need quarter past nine."
+],
+[
+"1jxykgxu9jh",
+"twenty past nine"
+],
+[
+"1rk8yvl9oc1",
+"The clock says twenty past nine."
+],
+[
+"271vulkqrpc",
+"We need twenty past nine."
+],
+[
+"2d21w5hyrcw",
+"twenty-five past nine"
+],
+[
+"mtyuunyj5y",
+"The clock says twenty-five past nine."
+],
+[
+"okolk22l9k",
+"We need twenty-five past nine."
+],
+[
+"15uluppxfla",
+"half past nine"
+],
+[
+"9mdkbp64vf",
+"The clock says half past nine."
+],
+[
+"1ovy97uzew0",
+"We need half past nine."
+],
+[
+"s75ga0qr0a",
+"twenty-five to ten"
+],
+[
+"243x0wutoc4",
+"The clock says twenty-five to ten."
+],
+[
+"1thx3j6zd90",
+"We need twenty-five to ten."
+],
+[
+"1kgpja1kaeg",
+"twenty to ten"
+],
+[
+"1x7qfitxtm7",
+"The clock says twenty to ten."
+],
+[
+"366lit1a4l",
+"We need twenty to ten."
+],
+[
+"h4mq63mna2",
+"quarter to ten"
+],
+[
+"63gaxfdq2u",
+"The clock says quarter to ten."
+],
+[
+"1x7fn1f9a86",
+"We need quarter to ten."
+],
+[
+"1n778xks788",
+"ten to ten"
+],
+[
+"ked1qd6ac6",
+"The clock says ten to ten."
+],
+[
+"13zgcdv9wjl",
+"We need ten to ten."
+],
+[
+"cjvcl0wady",
+"five to ten"
+],
+[
+"13hrg848nr0",
+"The clock says five to ten."
+],
+[
+"ycpll9zvxh",
+"We need five to ten."
+],
+[
+"1k1oaqn3cno",
+"ten o'clock"
+],
+[
+"nrmxle9sng",
+"The clock says ten o'clock."
+],
+[
+"ana09fnqy7",
+"We need ten o'clock."
+],
+[
+"1rhsowx68yh",
+"five past ten"
+],
+[
+"uvoywjf4x3",
+"The clock says five past ten."
+],
+[
+"1jfgmkjdwz0",
+"We need five past ten."
+],
+[
+"1dsh50cn9y2",
+"ten past ten"
+],
+[
+"1zndqalo6wg",
+"The clock says ten past ten."
+],
+[
+"kor9d7omlf",
+"We need ten past ten."
+],
+[
+"2727lcwz8u9",
+"quarter past ten"
+],
+[
+"1zufpdtli7d",
+"The clock says quarter past ten."
+],
+[
+"225msoof7va",
+"We need quarter past ten."
+],
+[
+"rdmrl1coiy",
+"twenty past ten"
+],
+[
+"16epthfaesb",
+"The clock says twenty past ten."
+],
+[
+"8hzxdtla04",
+"We need twenty past ten."
+],
+[
+"fhj66ibqkx",
+"twenty-five past ten"
+],
+[
+"2emlzrxfif1",
+"The clock says twenty-five past ten."
+],
+[
+"ffrslzont1",
+"We need twenty-five past ten."
+],
+[
+"158rd7zrm98",
+"half past ten"
+],
+[
+"2dct2j1hrgb",
+"The clock says half past ten."
+],
+[
+"1d1sjrdw5ge",
+"We need half past ten."
+],
+[
+"162j49gxfj",
+"twenty-five to eleven"
+],
+[
+"16wf9dib2et",
+"The clock says twenty-five to eleven."
+],
+[
+"15d56j9j029",
+"We need twenty-five to eleven."
+],
+[
+"18z3kjl9ixh",
+"twenty to eleven"
+],
+[
+"14typhyk8y4",
+"The clock says twenty to eleven."
+],
+[
+"1mb4smkxqc0",
+"We need twenty to eleven."
+],
+[
+"2apg4mwc5v7",
+"quarter to eleven"
+],
+[
+"10dcyhb83xl",
+"The clock says quarter to eleven."
+],
+[
+"m9hk557n4g",
+"We need quarter to eleven."
+],
+[
+"vebs0lw0kd",
+"ten to eleven"
+],
+[
+"bcr0iniheq",
+"The clock says ten to eleven."
+],
+[
+"1lfhs0dp1um",
+"We need ten to eleven."
+],
+[
+"298nhoffv26",
+"five to eleven"
+],
+[
+"xvh1e9gf48",
+"The clock says five to eleven."
+],
+[
+"2c6lheetvhy",
+"We need five to eleven."
+],
+[
+"9gh7zndak4",
+"eleven o'clock"
+],
+[
+"49cpn3fey3",
+"The clock says eleven o'clock."
+],
+[
+"25flghc1h9t",
+"We need eleven o'clock."
+],
+[
+"14k8d8p9564",
+"five past eleven"
+],
+[
+"25xwidffist",
+"The clock says five past eleven."
+],
+[
+"znoawy0o2t",
+"We need five past eleven."
+],
+[
+"y1bfvr2a9b",
+"ten past eleven"
+],
+[
+"106uxty3phf",
+"The clock says ten past eleven."
+],
+[
+"l87h7smga1",
+"We need ten past eleven."
+],
+[
+"d1eqyw1x5a",
+"quarter past eleven"
+],
+[
+"161nz17fn96",
+"The clock says quarter past eleven."
+],
+[
+"1axj7sz3thw",
+"We need quarter past eleven."
+],
+[
+"1la3ur7gc3m",
+"twenty past eleven"
+],
+[
+"301nzlth1d",
+"The clock says twenty past eleven."
+],
+[
+"13yl4lqg6nc",
+"We need twenty past eleven."
+],
+[
+"1en4fclerj4",
+"twenty-five past eleven"
+],
+[
+"k205bvhyxx",
+"The clock says twenty-five past eleven."
+],
+[
+"7vyswudgwi",
+"We need twenty-five past eleven."
+],
+[
+"6jazmn6uu1",
+"half past eleven"
+],
+[
+"2djbnpg0wq3",
+"The clock says half past eleven."
+],
+[
+"8wuanbvl76",
+"We need half past eleven."
+],
+[
+"1eke6zcdvq5",
+"twenty-five to twelve"
+],
+[
+"yft87efljy",
+"The clock says twenty-five to twelve."
+],
+[
+"m1r7u7mn7q",
+"We need twenty-five to twelve."
+],
+[
+"2bo1a2s8te1",
+"twenty to twelve"
+],
+[
+"1944syhw3ab",
+"The clock says twenty to twelve."
+],
+[
+"lnro9j9pw9",
+"We need twenty to twelve."
+],
+[
+"rv6x01p6bb",
+"quarter to twelve"
+],
+[
+"e9tb87ambd",
+"The clock says quarter to twelve."
+],
+[
+"186hc87eb9r",
+"We need quarter to twelve."
+],
+[
+"2fcfeczs10d",
+"ten to twelve"
+],
+[
+"137w1gaikj0",
+"The clock says ten to twelve."
+],
+[
+"es1dtvwoxj",
+"We need ten to twelve."
+],
+[
+"x279it0ody",
+"five to twelve"
+],
+[
+"2frwshuv0el",
+"The clock says five to twelve."
+],
+[
+"zfiic848h8",
+"We need five to twelve."
+],
+[
+"1tl8tf25vkp",
+"The bakery is open! Smell the buns!"
+],
+[
+"14w3xm55042",
+"The bakery opens at six o'clock."
+],
+[
+"z7y8xy8i4g",
+"The bakery opens at five past six."
+],
+[
+"1psljs38nbe",
+"The bakery opens at ten past six."
+],
+[
+"87ap91b3ze",
+"The bakery opens at quarter past six."
+],
+[
+"1z579crky1e",
+"The bakery opens at twenty past six."
+],
+[
+"aph3siq4c1",
+"The bakery opens at twenty-five past six."
+],
+[
+"14d8ffb0rew",
+"The bakery opens at half past six."
+],
+[
+"28ve1oreekq",
+"The bakery opens at twenty-five to seven."
+],
+[
+"ouhvtjpzpv",
+"The bakery opens at twenty to seven."
+],
+[
+"1z3pb8zb04y",
+"The bakery opens at quarter to seven."
+],
+[
+"25jm0eg5vcn",
+"The bakery opens at ten to seven."
+],
+[
+"1yc1kte3gnc",
+"The bakery opens at five to seven."
+],
+[
+"2iz8iydza",
+"The bakery opens at seven o'clock."
+],
+[
+"kz2srzwqcy",
+"The bakery opens at five past seven."
+],
+[
+"194igqbj3xf",
+"The bakery opens at ten past seven."
+],
+[
+"1503jj67sod",
+"The bakery opens at quarter past seven."
+],
+[
+"so9aqdla19",
+"The bakery opens at twenty past seven."
+],
+[
+"ah6f4q72lz",
+"The bakery opens at twenty-five past seven."
+],
+[
+"kqjbaaea8e",
+"The bakery opens at half past seven."
+],
+[
+"2f3jdhtooz9",
+"The bakery opens at twenty-five to eight."
+],
+[
+"1w5q6tv4zff",
+"The bakery opens at twenty to eight."
+],
+[
+"1t342tttdqp",
+"The bakery opens at quarter to eight."
+],
+[
+"2didwpzh3yi",
+"The bakery opens at ten to eight."
+],
+[
+"13eyz9q4io4",
+"The bakery opens at five to eight."
+],
+[
+"15qvx4or6fs",
+"The bakery opens at eight o'clock."
+],
+[
+"1asc0781592",
+"The bakery opens at five past eight."
+],
+[
+"18tmouz8yrw",
+"The bakery opens at ten past eight."
+],
+[
+"jw4wnkqffa",
+"The bakery opens at quarter past eight."
+],
+[
+"24pnabfrx58",
+"The bakery opens at twenty past eight."
+],
+[
+"18hho17lzda",
+"The bakery opens at twenty-five past eight."
+],
+[
+"1lfbptnlf9c",
+"The bakery opens at half past eight."
+],
+[
+"219tki4k48e",
+"The bakery opens at twenty-five to nine."
+],
+[
+"s6achjp0pi",
+"The bakery opens at twenty to nine."
+],
+[
+"tlgevl5v72",
+"The bakery opens at quarter to nine."
+],
+[
+"1t0tia3b3oh",
+"The bakery opens at ten to nine."
+],
+[
+"vmlid018iq",
+"The bakery opens at five to nine."
+],
+[
+"2fw6gn0yo2y",
+"The bakery opens at nine o'clock."
+],
+[
+"20z2mcgr1vl",
+"The bakery opens at five past nine."
+],
+[
+"jc4v83ar1h",
+"The bakery opens at ten past nine."
+],
+[
+"sr0dmk0u4g",
+"The bakery opens at quarter past nine."
+],
+[
+"1cmna65pryz",
+"The bakery opens at twenty past nine."
+],
+[
+"20wp81e43qz",
+"The bakery opens at twenty-five past nine."
+],
+[
+"25mfbagb5nv",
+"The bakery opens at half past nine."
+],
+[
+"98d9532t5j",
+"The bakery opens at twenty-five to ten."
+],
+[
+"kvjvv0z3pc",
+"The bakery opens at twenty to ten."
+],
+[
+"edu4bi80ja",
+"The bakery opens at quarter to ten."
+],
+[
+"lw6uezgn1i",
+"The bakery opens at ten to ten."
+],
+[
+"13t9o6d4xkw",
+"The bakery opens at five to ten."
+],
+[
+"v8xb0ouguv",
+"The bell rings! Time for class!"
+],
+[
+"1j657vg2orj",
+"School starts at eight o'clock."
+],
+[
+"s1xh5el7xa",
+"School starts at five past eight."
+],
+[
+"1shbd65i6zi",
+"School starts at ten past eight."
+],
+[
+"2d7zl6difwj",
+"School starts at quarter past eight."
+],
+[
+"ptlpsp4p1y",
+"School starts at twenty past eight."
+],
+[
+"2tcdp2ozs3",
+"School starts at twenty-five past eight."
+],
+[
+"1k48qtcuvge",
+"School starts at half past eight."
+],
+[
+"2bb96p09m14",
+"School starts at twenty-five to nine."
+],
+[
+"q6ba28u066",
+"School starts at twenty to nine."
+],
+[
+"27uyvm0jq8l",
+"School starts at quarter to nine."
+],
+[
+"1wtbqd67d4w",
+"School starts at ten to nine."
+],
+[
+"14u9pry3dpe",
+"School starts at five to nine."
+],
+[
+"9r8h9t63yn",
+"School starts at nine o'clock."
+],
+[
+"rb13qfeg8t",
+"School starts at five past nine."
+],
+[
+"14sxwlveu57",
+"School starts at ten past nine."
+],
+[
+"2g69rhrnlas",
+"School starts at quarter past nine."
+],
+[
+"19jdjvr6y8c",
+"School starts at twenty past nine."
+],
+[
+"116x7qduen4",
+"School starts at twenty-five past nine."
+],
+[
+"20mr4bnodp2",
+"School starts at half past nine."
+],
+[
+"8bl4qvya7l",
+"School starts at twenty-five to ten."
+],
+[
+"1a59fl0lkve",
+"School starts at twenty to ten."
+],
+[
+"hiuodeqczm",
+"School starts at quarter to ten."
+],
+[
+"8bo876yt91",
+"School starts at ten to ten."
+],
+[
+"qkxcioqwlp",
+"School starts at five to ten."
+],
+[
+"26837wk9dpi",
+"School starts at ten o'clock."
+],
+[
+"1uvorps824z",
+"School starts at five past ten."
+],
+[
+"1ir40phpe3y",
+"School starts at ten past ten."
+],
+[
+"2asxhle6rz4",
+"School starts at quarter past ten."
+],
+[
+"1jwkeyx9mio",
+"School starts at twenty past ten."
+],
+[
+"61fmcogadb",
+"School starts at twenty-five past ten."
+],
+[
+"2ckz6d4t9yd",
+"School starts at half past ten."
+],
+[
+"1z44e890l3k",
+"School starts at twenty-five to eleven."
+],
+[
+"1z5dh1gktq5",
+"School starts at twenty to eleven."
+],
+[
+"1913xbj639i",
+"School starts at quarter to eleven."
+],
+[
+"12fam5we8l6",
+"School starts at ten to eleven."
+],
+[
+"1bo6jwfms9l",
+"School starts at five to eleven."
+],
+[
+"1dau8h9jdir",
+"School starts at eleven o'clock."
+],
+[
+"2gfu5hwff0f",
+"School starts at five past eleven."
+],
+[
+"tfr9ekfyse",
+"School starts at ten past eleven."
+],
+[
+"24asiyof1zq",
+"School starts at quarter past eleven."
+],
+[
+"1fm3cczgcu5",
+"School starts at twenty past eleven."
+],
+[
+"1v1j59ynao5",
+"School starts at twenty-five past eleven."
+],
+[
+"l92nrmt0b6",
+"School starts at half past eleven."
+],
+[
+"1d1huvlq5u5",
+"School starts at twenty-five to twelve."
+],
+[
+"21p8sw2oxt9",
+"School starts at twenty to twelve."
+],
+[
+"4d20hl02vi",
+"School starts at quarter to twelve."
+],
+[
+"19sjdgymvw9",
+"School starts at ten to twelve."
+],
+[
+"1d38uwdeevt",
+"School starts at five to twelve."
+],
+[
+"1kuwf3tlwt5",
+"The soup is ready! Enjoy!"
+],
+[
+"1t1vpin883q",
+"Lunch is at twelve o'clock."
+],
+[
+"1nksjqujmln",
+"Lunch is at five past twelve."
+],
+[
+"1u5p3shzevo",
+"Lunch is at ten past twelve."
+],
+[
+"42k88beggg",
+"Lunch is at quarter past twelve."
+],
+[
+"23p7b8rd9b4",
+"Lunch is at twenty past twelve."
+],
+[
+"13ytdlrsnku",
+"Lunch is at twenty-five past twelve."
+],
+[
+"1hsdc0axjx8",
+"Lunch is at half past twelve."
+],
+[
+"1jeh3o69sdf",
+"Lunch is at twenty-five to one."
+],
+[
+"1fu3enqojtp",
+"Lunch is at twenty to one."
+],
+[
+"27g1d26tedy",
+"Lunch is at quarter to one."
+],
+[
+"1js5tqp4gpr",
+"Lunch is at ten to one."
+],
+[
+"10v21cpsk7q",
+"Lunch is at five to one."
+],
+[
+"td3fklzkgt",
+"Lunch is at one o'clock."
+],
+[
+"123pv3wuqlb",
+"Lunch is at five past one."
+],
+[
+"uwv2soecgx",
+"Lunch is at ten past one."
+],
+[
+"2cqff1k1cpt",
+"Lunch is at quarter past one."
+],
+[
+"1ckye6f5hqa",
+"Lunch is at twenty past one."
+],
+[
+"2ace0wabk15",
+"Lunch is at twenty-five past one."
+],
+[
+"1a2gknq5aw0",
+"Lunch is at half past one."
+],
+[
+"vbvgl67qhz",
+"Lunch is at twenty-five to two."
+],
+[
+"x91ydz2qll",
+"Lunch is at twenty to two."
+],
+[
+"7m9d7itsob",
+"Lunch is at quarter to two."
+],
+[
+"1p2edbbu3qv",
+"Lunch is at ten to two."
+],
+[
+"1gxl0nc4zs8",
+"Lunch is at five to two."
+],
+[
+"nbkoh8w1ep",
+"Lunch is at two o'clock."
+],
+[
+"28r6i34htmz",
+"Lunch is at five past two."
+],
+[
+"1sv3g8jpdp4",
+"Lunch is at ten past two."
+],
+[
+"2wd6ol3bqs",
+"Lunch is at quarter past two."
+],
+[
+"1mvhrt6ytzu",
+"Lunch is at twenty past two."
+],
+[
+"7neikw7i9i",
+"Lunch is at twenty-five past two."
+],
+[
+"3aspo684dm",
+"Lunch is at half past two."
+],
+[
+"1yhvfk5ham0",
+"Lunch is at twenty-five to three."
+],
+[
+"dcvpbx28m2",
+"Lunch is at twenty to three."
+],
+[
+"aw8d2simef",
+"Lunch is at quarter to three."
+],
+[
+"1j2oa7pz7h2",
+"Lunch is at ten to three."
+],
+[
+"1a7s4sug4tu",
+"Lunch is at five to three."
+],
+[
+"2asvzmexalg",
+"Choo choo! Off goes the train!"
+],
+[
+"11raku5vn6t",
+"The train leaves at ten o'clock."
+],
+[
+"1v2qj90bmny",
+"The train leaves at five past ten."
+],
+[
+"qm7ui1ckdk",
+"The train leaves at ten past ten."
+],
+[
+"5ddnrw2s59",
+"The train leaves at quarter past ten."
+],
+[
+"189fnyeqjeu",
+"The train leaves at twenty past ten."
+],
+[
+"qitak102jq",
+"The train leaves at twenty-five past ten."
+],
+[
+"1xvw69lpjg0",
+"The train leaves at half past ten."
+],
+[
+"1te2izpusqi",
+"The train leaves at twenty-five to eleven."
+],
+[
+"1i47y4ethug",
+"The train leaves at twenty to eleven."
+],
+[
+"xhscuf3w4o",
+"The train leaves at quarter to eleven."
+],
+[
+"1jujqri1oua",
+"The train leaves at ten to eleven."
+],
+[
+"23qixn2f8mo",
+"The train leaves at five to eleven."
+],
+[
+"vt833s731r",
+"The train leaves at eleven o'clock."
+],
+[
+"20nirvp10uu",
+"The train leaves at five past eleven."
+],
+[
+"pn6u5q0ibo",
+"The train leaves at ten past eleven."
+],
+[
+"1mjlv7w7myl",
+"The train leaves at quarter past eleven."
+],
+[
+"240xdfm7iqp",
+"The train leaves at twenty past eleven."
+],
+[
+"21nf555sghy",
+"The train leaves at twenty-five past eleven."
+],
+[
+"a5zml94g28",
+"The train leaves at half past eleven."
+],
+[
+"2ge7w0potcr",
+"The train leaves at twenty-five to twelve."
+],
+[
+"14msphao7ns",
+"The train leaves at twenty to twelve."
+],
+[
+"1vsomwvrjb2",
+"The train leaves at quarter to twelve."
+],
+[
+"2e52akbz9r8",
+"The train leaves at ten to twelve."
+],
+[
+"4y970jmhqn",
+"The train leaves at five to twelve."
+],
+[
+"1pvgl1xjhkn",
+"The train leaves at twelve o'clock."
+],
+[
+"2cuhkw3kzzl",
+"The train leaves at five past twelve."
+],
+[
+"a5rx3bh7ne",
+"The train leaves at ten past twelve."
+],
+[
+"1nety3406j0",
+"The train leaves at quarter past twelve."
+],
+[
+"1uvfjlgp7gs",
+"The train leaves at twenty past twelve."
+],
+[
+"vg5jzxaoiv",
+"The train leaves at twenty-five past twelve."
+],
+[
+"1b34eaulg2f",
+"The train leaves at half past twelve."
+],
+[
+"2emzfyee5yn",
+"The train leaves at twenty-five to one."
+],
+[
+"20e9tu5mwc2",
+"The train leaves at twenty to one."
+],
+[
+"1hu4pjnyrhc",
+"The train leaves at quarter to one."
+],
+[
+"131kyo6zoih",
+"The train leaves at ten to one."
+],
+[
+"1oslscnpql3",
+"The train leaves at five to one."
+],
+[
+"18epmkr5o8e",
+"The train leaves at one o'clock."
+],
+[
+"azmdgpe5mp",
+"The train leaves at five past one."
+],
+[
+"1bf6k2bvkpo",
+"The train leaves at ten past one."
+],
+[
+"2c2xpyp7ger",
+"The train leaves at quarter past one."
+],
+[
+"ctu3snudpn",
+"The train leaves at twenty past one."
+],
+[
+"r44vbmulam",
+"The train leaves at twenty-five past one."
+],
+[
+"g4zfxgnfa6",
+"The train leaves at half past one."
+],
+[
+"1isfhj6nxr9",
+"The train leaves at twenty-five to two."
+],
+[
+"1kialc2hizf",
+"The train leaves at twenty to two."
+],
+[
+"u12cw0tks8",
+"The train leaves at quarter to two."
+],
+[
+"lqoy4g95mz",
+"The train leaves at ten to two."
+],
+[
+"uq0qiovmcz",
+"The train leaves at five to two."
+],
+[
+"oks1jj4qn9",
+"The train leaves at two o'clock."
+],
+[
+"1kwetr6cbwy",
+"The train leaves at five past two."
+],
+[
+"2fms6ja8ix6",
+"The train leaves at ten past two."
+],
+[
+"1z94bukl04f",
+"The train leaves at quarter past two."
+],
+[
+"1ehmpse90yk",
+"The train leaves at twenty past two."
+],
+[
+"141hlu7duih",
+"The train leaves at twenty-five past two."
+],
+[
+"wpz8ac0eew",
+"The train leaves at half past two."
+],
+[
+"6qd9m79oju",
+"The train leaves at twenty-five to three."
+],
+[
+"f9zfcsij6o",
+"The train leaves at twenty to three."
+],
+[
+"124jwnloogg",
+"The train leaves at quarter to three."
+],
+[
+"1g9j719j2h8",
+"The train leaves at ten to three."
+],
+[
+"wfmesurehx",
+"The train leaves at five to three."
+],
+[
+"3swyw5c91",
+"The train leaves at three o'clock."
+],
+[
+"nrgn1qtrlr",
+"The train leaves at five past three."
+],
+[
+"nioszbgt73",
+"The train leaves at ten past three."
+],
+[
+"2bpth7bueb4",
+"The train leaves at quarter past three."
+],
+[
+"12o8ge2mvfx",
+"The train leaves at twenty past three."
+],
+[
+"1kyweod8oq5",
+"The train leaves at twenty-five past three."
+],
+[
+"23tbnxtmjiy",
+"The train leaves at half past three."
+],
+[
+"dqq6lr8mc1",
+"The train leaves at twenty-five to four."
+],
+[
+"uzg1mgko9z",
+"The train leaves at twenty to four."
+],
+[
+"1ggh1vh18m6",
+"The train leaves at quarter to four."
+],
+[
+"20qbmp18fa1",
+"The train leaves at ten to four."
+],
+[
+"22kzqvg04n5",
+"The train leaves at five to four."
+],
+[
+"1r8y6plntmo",
+"The train leaves at four o'clock."
+],
+[
+"1cai6d62xyv",
+"The train leaves at five past four."
+],
+[
+"23n8scy0tv3",
+"The train leaves at ten past four."
+],
+[
+"owwmmjr9be",
+"The train leaves at quarter past four."
+],
+[
+"4hmjtuj02t",
+"The train leaves at twenty past four."
+],
+[
+"ai3cfb1ah9",
+"The train leaves at twenty-five past four."
+],
+[
+"c9dkp6q0yy",
+"The train leaves at half past four."
+],
+[
+"173osofsp6j",
+"The train leaves at twenty-five to five."
+],
+[
+"2400yadd7tx",
+"The train leaves at twenty to five."
+],
+[
+"21kr5qvhsp2",
+"The train leaves at quarter to five."
+],
+[
+"2bx2nyv9fvq",
+"The train leaves at ten to five."
+],
+[
+"74662vhk6t",
+"The train leaves at five to five."
+],
+[
+"103jkdxeclh",
+"The train leaves at five o'clock."
+],
+[
+"ky0bguycds",
+"The train leaves at five past five."
+],
+[
+"29xle31laek",
+"The train leaves at ten past five."
+],
+[
+"efaunivvga",
+"The train leaves at quarter past five."
+],
+[
+"13kndqugkjj",
+"The train leaves at twenty past five."
+],
+[
+"26twss336s8",
+"The train leaves at twenty-five past five."
+],
+[
+"1auohs8bgux",
+"The train leaves at half past five."
+],
+[
+"1b548sdk86t",
+"The train leaves at twenty-five to six."
+],
+[
+"gaxwnoam1l",
+"The train leaves at twenty to six."
+],
+[
+"2d7y24ntoln",
+"The train leaves at quarter to six."
+],
+[
+"1ws721d6icx",
+"The train leaves at ten to six."
+],
+[
+"1bbv7r4lcxw",
+"The train leaves at five to six."
+],
+[
+"yx4zcraeik",
+"The train leaves at six o'clock."
+],
+[
+"iiyojaabp9",
+"The train leaves at five past six."
+],
+[
+"1135ryb1vxo",
+"The train leaves at ten past six."
+],
+[
+"19mqzjomi5b",
+"The train leaves at quarter past six."
+],
+[
+"x59ml3ou1k",
+"The train leaves at twenty past six."
+],
+[
+"r9vd9lobh2",
+"The train leaves at twenty-five past six."
+],
+[
+"2bsgg3b7dhm",
+"The train leaves at half past six."
+],
+[
+"p055z7yh9b",
+"The train leaves at twenty-five to seven."
+],
+[
+"1kh20k8wghr",
+"The train leaves at twenty to seven."
+],
+[
+"s8zcoachi7",
+"The train leaves at quarter to seven."
+],
+[
+"1r264hxee5u",
+"The train leaves at ten to seven."
+],
+[
+"189avjc9si5",
+"The train leaves at five to seven."
+],
+[
+"11u0i36267",
+"Lights out! The film begins!"
+],
+[
+"1g04h0fcjon",
+"The film starts at five o'clock."
+],
+[
+"29bbqddyzpe",
+"The film starts at five past five."
+],
+[
+"mzqrcxhyca",
+"The film starts at ten past five."
+],
+[
+"1fumpfbmlpd",
+"The film starts at quarter past five."
+],
+[
+"24fsgo0ed16",
+"The film starts at twenty past five."
+],
+[
+"1p35zzrjw95",
+"The film starts at twenty-five past five."
+],
+[
+"o46oc4i9f5",
+"The film starts at half past five."
+],
+[
+"85go5jaz6f",
+"The film starts at twenty-five to six."
+],
+[
+"156oz31efy8",
+"The film starts at twenty to six."
+],
+[
+"1vz39uageip",
+"The film starts at quarter to six."
+],
+[
+"drjnkpzuy6",
+"The film starts at ten to six."
+],
+[
+"280lxc7gcxq",
+"The film starts at five to six."
+],
+[
+"29h45yxgj5d",
+"The film starts at six o'clock."
+],
+[
+"jqehwkza69",
+"The film starts at five past six."
+],
+[
+"10p67z7tytz",
+"The film starts at ten past six."
+],
+[
+"g852jc72fg",
+"The film starts at quarter past six."
+],
+[
+"eseuzlr1n1",
+"The film starts at twenty past six."
+],
+[
+"1q5ivt5e0fr",
+"The film starts at twenty-five past six."
+],
+[
+"1tsui8daw3y",
+"The film starts at half past six."
+],
+[
+"1r21x651534",
+"The film starts at twenty-five to seven."
+],
+[
+"h3wy1iilnc",
+"The film starts at twenty to seven."
+],
+[
+"1uzf3lnuws6",
+"The film starts at quarter to seven."
+],
+[
+"1gha48ndwan",
+"The film starts at ten to seven."
+],
+[
+"e1fr24dvmu",
+"The film starts at five to seven."
+],
+[
+"w47kbyr36q",
+"The film starts at seven o'clock."
+],
+[
+"11n3wrgmi5a",
+"The film starts at five past seven."
+],
+[
+"1fdwbmvuh5m",
+"The film starts at ten past seven."
+],
+[
+"i9ijqyfehr",
+"The film starts at quarter past seven."
+],
+[
+"2cw7lo4u9hf",
+"The film starts at twenty past seven."
+],
+[
+"123x7uhlujy",
+"The film starts at twenty-five past seven."
+],
+[
+"1m28idsxj",
+"The film starts at half past seven."
+],
+[
+"pnbhm2ni50",
+"The film starts at twenty-five to eight."
+],
+[
+"1ynnywiybds",
+"The film starts at twenty to eight."
+],
+[
+"25wgyqvreym",
+"The film starts at quarter to eight."
+],
+[
+"1o0xryfhwad",
+"The film starts at ten to eight."
+],
+[
+"10jdo2z3wj1",
+"The film starts at five to eight."
+],
+[
+"1kfyivdmurh",
+"The film starts at eight o'clock."
+],
+[
+"1b3e4arx2za",
+"The film starts at five past eight."
+],
+[
+"357num0phz",
+"The film starts at ten past eight."
+],
+[
+"1hsl2d9ur05",
+"The film starts at quarter past eight."
+],
+[
+"1c0gv94d0wp",
+"The film starts at twenty past eight."
+],
+[
+"7dc0jzpcnl",
+"The film starts at twenty-five past eight."
+],
+[
+"7i2ey6g1zd",
+"The film starts at half past eight."
+],
+[
+"eskup73qtc",
+"The film starts at twenty-five to nine."
+],
+[
+"11deoxy7vrm",
+"The film starts at twenty to nine."
+],
+[
+"1ghj02xcady",
+"The film starts at quarter to nine."
+],
+[
+"gtfb0rnjlf",
+"The film starts at ten to nine."
+],
+[
+"2cweh696tui",
+"The film starts at five to nine."
+],
+[
+"b04sxt0gck",
+"Good night, Bloop!"
+],
+[
+"iuvhh5ial1",
+"Bedtime is at seven o'clock."
+],
+[
+"1e5m06a90qv",
+"Bedtime is at five past seven."
+],
+[
+"13b9w415ela",
+"Bedtime is at ten past seven."
+],
+[
+"anpkw3glfb",
+"Bedtime is at quarter past seven."
+],
+[
+"k76fdmeqty",
+"Bedtime is at twenty past seven."
+],
+[
+"8a11r0qezr",
+"Bedtime is at twenty-five past seven."
+],
+[
+"23u2ghd1a4z",
+"Bedtime is at half past seven."
+],
+[
+"1l3x6pe6bn3",
+"Bedtime is at twenty-five to eight."
+],
+[
+"1z2yi62sae7",
+"Bedtime is at twenty to eight."
+],
+[
+"1t41nkpzbq9",
+"Bedtime is at quarter to eight."
+],
+[
+"2a5ft66dwm8",
+"Bedtime is at ten to eight."
+],
+[
+"vf92ofb5qb",
+"Bedtime is at five to eight."
+],
+[
+"1r4wzjyhca8",
+"Bedtime is at eight o'clock."
+],
+[
+"2en4c8hiig9",
+"Bedtime is at five past eight."
+],
+[
+"14pwtizypc3",
+"Bedtime is at ten past eight."
+],
+[
+"1e9dqmo8k15",
+"Bedtime is at quarter past eight."
+],
+[
+"1san2fspc0f",
+"Bedtime is at twenty past eight."
+],
+[
+"jrlozw4v2g",
+"Bedtime is at twenty-five past eight."
+],
+[
+"ns9w6k469k",
+"Bedtime is at half past eight."
+],
+[
+"kx0uq0svb2",
+"Bedtime is at twenty-five to nine."
+],
+[
+"1i0f62q0f7b",
+"Bedtime is at twenty to nine."
+],
+[
+"2a2cqkyrzru",
+"Bedtime is at quarter to nine."
+],
+[
+"223m8ri0lib",
+"Bedtime is at ten to nine."
+],
+[
+"282o7cag1xw",
+"Bedtime is at five to nine."
+],
+[
+"wjudsd6xy",
+"Bedtime is at nine o'clock."
+],
+[
+"1bhq6lfvd9l",
+"Bedtime is at five past nine."
+],
+[
+"1f4923wxcx3",
+"Bedtime is at ten past nine."
+],
+[
+"224lp7rl4r9",
+"Bedtime is at quarter past nine."
+],
+[
+"1m0wisgtioc",
+"Bedtime is at twenty past nine."
+],
+[
+"cya3mco6qf",
+"Bedtime is at twenty-five past nine."
+],
+[
+"ixs4wha8ku",
+"Bedtime is at half past nine."
+],
+[
+"1kiskf861nu",
+"Bedtime is at twenty-five to ten."
+],
+[
+"vol71tsq4b",
+"Bedtime is at twenty to ten."
+],
+[
+"198pfk8dx41",
+"Bedtime is at quarter to ten."
+],
+[
+"1zbwaayc7wt",
+"Bedtime is at ten to ten."
+],
+[
+"2e9p1a76jx6",
+"Bedtime is at five to ten."
+],
+[
+"1twjxzjfm8k",
+"Set the clock."
+],
+[
+"lr3silq7qa",
+"The town runs like clockwork!"
+],
+[
+"w1c8163q79",
+"Clock Town"
+]
+]
+}
+}
